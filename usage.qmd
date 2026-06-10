@@ -1,0 +1,1090 @@
+---
+title: "Pixture shortcode usage"
+subtitle: "Generate image galleries in Quarto"
+date: last-modified
+date-format: "DD-MMM-YYYY"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-overflow: wrap
+    page-layout: full
+pixture:
+  default-gallery:
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+  record-paths:
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night sky"
+      - src: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest path"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Blue water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+  vector-captions:
+    layout: "grid"
+    caption-valign: "below"
+    caption-halign: "left"
+    path:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+    caption:
+      - "Night"
+      - "Forest"
+      - "Water"
+      - "Palms"
+  caption-top:
+    caption-valign: "top"
+    caption-halign: "left"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Caption at top"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Left aligned"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Overlay"
+  caption-center:
+    caption-valign: "center"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Centered"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Middle overlay"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Centered text"
+  caption-bottom:
+    caption-valign: "bottom"
+    caption-halign: "right"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Bottom right"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Overlay"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Caption"
+  caption-below:
+    caption-valign: "below"
+    caption-halign: "left"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Below left"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Overlay"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Caption"
+  caption-none:
+    caption-valign: "none"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Hidden on thumbnail"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Still available to lightbox"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+  disabled-links:
+    link: false
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No link"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No lightbox"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Static thumbnail"
+  custom-links:
+    link:
+      - "https://en.wikipedia.org/wiki/Milky_Way"
+      - "https://en.wikipedia.org/wiki/Forest"
+      - "https://en.wikipedia.org/wiki/Ocean"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Milky Way"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Ocean"
+  per-image-links:
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Opens source image"
+        link: true
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Opens custom page"
+        link: "https://en.wikipedia.org/wiki/Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Opens custom page"
+        link: "https://en.wikipedia.org/wiki/Ocean"
+  no-lightbox-caption:
+    caption-valign: "below"
+    caption-lightbox: false
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Shown below only"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No lightbox caption"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No lightbox caption"
+  custom-lightbox-caption:
+    caption-valign: "below"
+    caption-lightbox:
+      - "The night sky over distant mountains"
+      - "A quiet path through dense forest"
+      - "Clear blue water from above"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+  per-image-lightbox-caption:
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+        caption-lightbox: "Custom lightbox text for night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+        caption-lightbox: false
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+        caption-lightbox: "Custom lightbox text for water"
+  lightbox-options:
+    lightbox:
+      loop: true
+      touchNavigation: true
+      keyboardNavigation: true
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Loop enabled"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Touch enabled"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Keyboard enabled"
+  dimensions-height:
+    layout: "grid"
+    h: "90px"
+    w: "180px"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+  dimensions-width:
+    layout: "grid"
+    h: "150px"
+    w: "120px"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+  gap-radius:
+    gap: "20px"
+    border-radius: "14px"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+  widget-size-id:
+    layout: "scroll"
+    h: "130px"
+    w: "190px"
+    width: "100%"
+    height: "190px"
+    element-id: "custom-pixture-scroll"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+  shuffle-gallery:
+    shuffle: true
+    caption-valign: "below"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+  layout-grid:
+    layout: "grid"
+    h: "160px"
+    w: "190px"
+    gap: "8px"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+  layout-fixed:
+    layout: "fixed"
+    h: "145px"
+    w: "145px"
+    gap: "10px"
+    border-radius: "50%"
+    caption-valign: "center"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+  layout-mosaic:
+    layout: "mosaic"
+    h: "130px"
+    w: "160px"
+    gap: "7px"
+    caption-valign: "bottom"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+  layout-masonry:
+    layout: "masonry"
+    w: "180px"
+    gap: "8px"
+    border-radius: "8px"
+    caption-valign: "below"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+  layout-justified:
+    layout: "justified"
+    h: "135px"
+    gap: "8px"
+    border-radius: "6px"
+    caption-valign: "bottom"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+  layout-scroll:
+    layout: "scroll"
+    h: "150px"
+    w: "210px"
+    gap: "8px"
+    border-radius: "8px"
+    caption-valign: "below"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+  layout-elastic:
+    layout: "elastic"
+    h: "210px"
+    gap: "7px"
+    border-radius: "8px"
+    shuffle: true
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+  layout-rhombus:
+    layout: "rhombus"
+    h: "140px"
+    gap: "5px"
+    border-radius: "10px"
+    caption-valign: "center"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+  layout-hexagon:
+    layout: "hexagon"
+    h: "125px"
+    gap: "5px"
+    border-radius: "8px"
+    caption-valign: "top"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+---
+
+This is a usage guide for the `pixture` Quarto shortcode extension. It creates HTML image galleries optionally with captions and lightbox. Define one or more galleries under the document-level `pixture` metadata key, then insert a gallery with a shortcode.
+
+```yaml
+pixture:
+  gallery-name:
+    layout: "grid"
+    paths:
+      - path: "image-1.jpg"
+        caption: "Image one"
+      - path: "image-2.jpg"
+        caption: "Image two"
+```
+
+```markdown
+{{{< pixture gallery-name >}}}
+```
+
+The shortcode renders only for HTML output with JavaScript support.
+
+## Default gallery
+
+The only required input is one or more image paths or URLs.
+
+```yaml
+pixture:
+  default-gallery:
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+```
+
+{{< pixture default-gallery >}}
+
+## Image input forms
+
+`paths` can be a list of records. Each record may use `path` or `src` and may include per-image options.
+
+```yaml
+pixture:
+  record-paths:
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night sky"
+      - src: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest path"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Blue water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+```
+
+{{< pixture record-paths >}}
+
+`path` and `caption` can also be lists of strings.
+
+```yaml
+pixture:
+  vector-captions:
+    layout: "grid"
+    h: "160px"
+    w: "200px"
+    caption-valign: "below"
+    caption-halign: "left"
+    path:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+    caption:
+      - "Night"
+      - "Forest"
+      - "Water"
+      - "Palms"
+```
+
+{{< pixture vector-captions >}}
+
+## Caption settings
+
+Captions can be displayed over thumbnails or below them. By default, captions are also displayed in the lightbox.
+
+Vertical position options are:
+
+ - `caption-valign: "top"`: top of the thumbnail
+ - `caption-valign: "center"`: vertical center of the thumbnail
+ - `caption-valign: "bottom"`: bottom of the thumbnail
+ - `caption-valign: "below"`: below the thumbnail
+ - `caption-valign: "none"` hides captions from thumbnails
+
+Horizontal position options are:
+
+ - `caption-halign: "left"`: left-aligned caption text
+ - `caption-halign: "center"`: centered caption text
+ - `caption-halign: "right"`: right-aligned caption text
+
+Display of captions in the lightbox is controlled separately with `caption-lightbox`.
+
+- `caption-lightbox: false` hides captions from the lightbox
+
+::: {.callout-tip}
+More on lightbox caption settings in the section further below.
+:::
+
+```yaml
+pixture:
+  caption-top:
+    caption-valign: "top"
+    caption-halign: "left"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Caption at top"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Left aligned"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Overlay"
+```
+
+{{< pixture caption-top >}}
+
+```yaml
+pixture:
+  caption-center:
+    caption-valign: "center"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Centered"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Middle overlay"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Centered text"
+```
+
+{{< pixture caption-center >}}
+
+```yaml
+pixture:
+  caption-bottom:
+    caption-valign: "bottom"
+    caption-halign: "right"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Bottom right"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Overlay"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Caption"
+```
+
+{{< pixture caption-bottom >}}
+
+```yaml
+pixture:
+  caption-below:
+    caption-valign: "below"
+    caption-halign: "left"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Below left"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Overlay"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Caption"
+```
+
+{{< pixture caption-below >}}
+
+```yaml
+pixture:
+  caption-none:
+    caption-valign: "none"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Hidden on thumbnail"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Still available to lightbox"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+```
+
+{{< pixture caption-none >}}
+
+## Link
+
+By default, clicking a thumbnail opens the image in a lightbox.
+
+Set `link: false` to disable thumbnail links.
+
+```yaml
+pixture:
+  disabled-links:
+    link: false
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No link"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No lightbox"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Static thumbnail"
+```
+
+{{< pixture disabled-links >}}
+
+Set `link` to a URL list to open custom destinations. URL lists must match the number of images.
+
+```yaml
+pixture:
+  custom-links:
+    link:
+      - "https://en.wikipedia.org/wiki/Milky_Way"
+      - "https://en.wikipedia.org/wiki/Forest"
+      - "https://en.wikipedia.org/wiki/Ocean"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Milky Way"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Ocean"
+```
+
+{{< pixture custom-links >}}
+
+You can also set `link` inside individual image records. Per-image values can be `true` or a URL. Use gallery-level `link: false` when every item should be disabled.
+
+```yaml
+pixture:
+  per-image-links:
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Opens source image"
+        link: true
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Opens custom page"
+        link: "https://en.wikipedia.org/wiki/Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Opens custom page"
+        link: "https://en.wikipedia.org/wiki/Ocean"
+```
+
+{{< pixture per-image-links >}}
+
+## Lightbox caption
+
+By default, lightbox captions use `caption`. Set `caption-lightbox: false` to remove captions from the lightbox.
+
+```yaml
+pixture:
+  no-lightbox-caption:
+    caption-valign: "below"
+    caption-lightbox: false
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Shown below only"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No lightbox caption"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No lightbox caption"
+```
+
+{{< pixture no-lightbox-caption >}}
+
+Set `caption-lightbox` to a list of strings to use custom lightbox captions.
+
+```yaml
+pixture:
+  custom-lightbox-caption:
+    caption-valign: "below"
+    caption-lightbox:
+      - "The night sky over distant mountains"
+      - "A quiet path through dense forest"
+      - "Clear blue water from above"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+```
+
+{{< pixture custom-lightbox-caption >}}
+
+Per-image `caption-lightbox` values are also accepted.
+
+```yaml
+pixture:
+  per-image-lightbox-caption:
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+        caption-lightbox: "Custom lightbox text for night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+        caption-lightbox: false
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+        caption-lightbox: "Custom lightbox text for water"
+```
+
+{{< pixture per-image-lightbox-caption >}}
+
+## Lightbox options
+
+The `lightbox` object is forwarded to GLightbox. The extension adds `selector: ".glightbox"` by default when no selector is provided. You can pass options to the lightbox using the `lightbox` parameter. The available options for glightbox can be found at [here](https://github.com/biati-digital/glightbox?tab=readme-ov-file#lightbox-options).
+
+```yaml
+pixture:
+  lightbox-options:
+    lightbox:
+      loop: true
+      touchNavigation: true
+      keyboardNavigation: true
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Loop enabled"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Touch enabled"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Keyboard enabled"
+```
+
+{{< pixture lightbox-options >}}
+
+
+## Dimension
+
+Use `h` and `w` with valid CSS lengths. Their effect depends on the selected layout. See section **compatibility** below for more details.
+
+```yaml
+pixture:
+  dimensions-height:
+    layout: "grid"
+    h: "90px"
+    w: "180px"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+```
+
+{{< pixture dimensions-height >}}
+
+```yaml
+pixture:
+  dimensions-width:
+    layout: "grid"
+    h: "150px"
+    w: "120px"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+```
+
+{{< pixture dimensions-width >}}
+
+## Gap and border radius
+
+`gap` controls spacing between thumbnails. `border-radius` controls thumbnail corner radius.
+
+```yaml
+pixture:
+  gap-radius:
+    gap: "20px"
+    border-radius: "14px"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+```
+
+{{< pixture gap-radius >}}
+
+## Container size and element id
+
+Use `width` and `height` to size the gallery container, and `element-id` when you need a stable HTML id for styling or scripting.
+
+```yaml
+pixture:
+  widget-size-id:
+    layout: "scroll"
+    h: "130px"
+    w: "190px"
+    width: "100%"
+    height: "190px"
+    element-id: "custom-pixture-scroll"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+```
+
+{{< pixture widget-size-id >}}
+
+## Shuffle
+
+Set `shuffle: true` to randomly reorder images. Captions, custom links, and custom lightbox captions are shuffled with their corresponding images when they have one value per image.
+
+```yaml
+pixture:
+  shuffle-gallery:
+    shuffle: true
+    caption-valign: "below"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+```
+
+{{< pixture shuffle-gallery >}}
+
+## Layout
+
+The default layout is `grid`. All supported layouts are demonstrated below.
+
+### Grid
+
+A responsive grid gallery. Width (`w`) is approximate as it fills the parent container; `h` can be set exactly.
+
+```yaml
+pixture:
+  layout-grid:
+    layout: "grid"
+    h: "160px"
+    w: "190px"
+    gap: "8px"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+```
+
+{{< pixture layout-grid >}}
+
+### Fixed
+
+A non-responsive grid with strictly fixed `h` and `w` dimensions. This example is also showing how to make circular thumbnails by adjusting `border-radius`.
+
+```yaml
+pixture:
+  layout-fixed:
+    layout: "fixed"
+    h: "145px"
+    w: "145px"
+    gap: "10px"
+    border-radius: "50%"
+    caption-valign: "center"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+```
+
+{{< pixture layout-fixed >}}
+
+### Mosaic
+
+A grid with mixed-size cells.
+
+```yaml
+pixture:
+  layout-mosaic:
+    layout: "mosaic"
+    h: "130px"
+    w: "160px"
+    gap: "7px"
+    caption-valign: "bottom"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+```
+
+{{< pixture layout-mosaic >}}
+
+### Masonry
+
+A column-wise layout where image heights flow naturally. `w` controls column width; `h` is inactive.
+
+```yaml
+pixture:
+  layout-masonry:
+    layout: "masonry"
+    w: "180px"
+    gap: "8px"
+    border-radius: "8px"
+    caption-valign: "below"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+```
+
+{{< pixture layout-masonry >}}
+
+### Justified
+
+A row-wise layout. `h` controls row/image height; `w` is inactive.
+
+```yaml
+pixture:
+  layout-justified:
+    layout: "justified"
+    h: "135px"
+    gap: "8px"
+    border-radius: "6px"
+    caption-valign: "bottom"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+```
+
+{{< pixture layout-justified >}}
+
+### Scroll
+
+A single row with horizontal scrolling. Both `h` and `w` can be set.
+
+```yaml
+pixture:
+  layout-scroll:
+    layout: "scroll"
+    h: "150px"
+    w: "210px"
+    gap: "8px"
+    border-radius: "8px"
+    caption-valign: "below"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+```
+
+{{< pixture layout-scroll >}}
+
+### Elastic
+
+A single row where images expand on hover. `h`, `gap`, `border-radius`, `link`, `caption-lightbox`, and `shuffle` apply. Thumbnail captions are not displayed.
+
+```yaml
+pixture:
+  layout-elastic:
+    layout: "elastic"
+    h: "210px"
+    gap: "7px"
+    border-radius: "8px"
+    shuffle: true
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+```
+
+{{< pixture layout-elastic >}}
+
+### Rhombus
+
+A diamond-shaped layout. `h` controls tile size. `w` and `caption-valign: below` are inactive.
+
+```yaml
+pixture:
+  layout-rhombus:
+    layout: "rhombus"
+    h: "140px"
+    gap: "5px"
+    border-radius: "10px"
+    caption-valign: "center"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+```
+
+{{< pixture layout-rhombus >}}
+
+### Hexagon
+
+A hexagon-shaped layout. `h` controls tile size. `w` and `caption-valign: below` are inactive.
+
+```yaml
+pixture:
+  layout-hexagon:
+    layout: "hexagon"
+    h: "125px"
+    gap: "5px"
+    border-radius: "8px"
+    caption-valign: "top"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Field"
+```
+
+{{< pixture layout-hexagon >}}
+
+### Compatibility
+
+::: {.column-page}
+
+| Argument | Grid | Fixed | Mosaic | Masonry | Justified | Elastic | Scroll | Rhombus | Hexagon |
+|---|---|---|---|---|---|---|---|---|---|
+| `caption` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ lightbox captions only | ✅ | ✅ | ✅ |
+| `caption-valign: top/center/bottom` | ✅ | ✅, watch long captions | ✅ | ✅ | ✅, may clip long captions | ❌ | ✅, watch long captions | ✅, may clip long captions | ✅, may clip long captions |
+| `caption-valign: below` | ✅ | ✅ | ✅, may stretch cells | ✅ | ✅, may stretch images | ❌ | ✅ | ❌ | ❌ |
+| `caption-halign` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| `link` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `caption-lightbox` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `h` | ✅, except overlay captions use fixed row behavior | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ tile size | ✅ tile size |
+| `w` | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
+| `gap` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `border-radius` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `shuffle` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `width` / `height` | container | container | container | container | container | container | container | container | container |
+| `element-id` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+:::
+

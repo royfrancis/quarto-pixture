@@ -1,0 +1,504 @@
+---
+title: "Pixture Gallery Demo"
+format:
+  html:
+    toc: true
+    page-layout: full
+pixture:
+  grid-records:
+    layout: "grid"
+    h: "180px"
+    w: "220px"
+    gap: "8px"
+    border-radius: "10px"
+    caption-valign: "below"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night sky"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest path"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Sunlit road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Mountain lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Misty valley"
+      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Coastline"
+  fixed-vector:
+    layout: "fixed"
+    h: "170px"
+    w: "170px"
+    gap: "10px"
+    border-radius: "50%"
+    caption-valign: "center"
+    caption-halign: "center"
+    caption-lightbox: false
+    path:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+    caption:
+      - "Round night"
+      - "Round forest"
+      - "Round road"
+      - "Round lake"
+  mosaic-top:
+    layout: "mosaic"
+    h: "150px"
+    w: "180px"
+    gap: "6px"
+    border-radius: "8px"
+    caption-valign: "top"
+    caption-halign: "left"
+    lightbox:
+      loop: true
+      touchNavigation: true
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night sky"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest path"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Sunlit road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Mountain lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Misty valley"
+      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Coastline"
+  masonry-custom-links:
+    layout: "masonry"
+    w: "210px"
+    gap: "9px"
+    border-radius: "6px"
+    caption-valign: "none"
+    link:
+      - "https://www.pexels.com/photo/572897/"
+      - "https://www.pexels.com/photo/7604425/"
+      - "https://www.pexels.com/photo/1563356/"
+      - "https://www.pexels.com/photo/2662116/"
+      - "https://www.pexels.com/photo/167699/"
+      - "https://www.pexels.com/photo/1376201/"
+    path:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  justified-bottom:
+    layout: "justified"
+    h: "170px"
+    gap: "8px"
+    border-radius: "4px"
+    caption-valign: "bottom"
+    caption-halign: "right"
+    caption-lightbox:
+      - "Lightbox: night"
+      - "Lightbox: forest"
+      - "Lightbox: road"
+      - "Lightbox: lake"
+      - "Lightbox: valley"
+      - "Lightbox: coast"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night sky"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest path"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Sunlit road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Mountain lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Misty valley"
+      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Coastline"
+  elastic-shuffle:
+    layout: "elastic"
+    h: "230px"
+    gap: "7px"
+    border-radius: "8px"
+    shuffle: true
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night sky"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest path"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Sunlit road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Mountain lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Misty valley"
+  scroll-disabled:
+    layout: "scroll"
+    h: "190px"
+    w: "260px"
+    gap: "8px"
+    border-radius: "8px"
+    caption-valign: "below"
+    caption-halign: "center"
+    link: false
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No click: night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No click: forest"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No click: road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No click: lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No click: valley"
+  rhombus-center:
+    layout: "rhombus"
+    h: "145px"
+    gap: "5px"
+    border-radius: "12px"
+    caption-valign: "center"
+    caption-halign: "center"
+    width: "100%"
+    height: "360px"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Valley"
+      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Coast"
+  hexagon-top:
+    layout: "hexagon"
+    h: "132px"
+    gap: "5px"
+    border-radius: "8px"
+    caption-valign: "top"
+    caption-halign: "center"
+    element-id: "custom-hexagon-gallery"
+    height: "360px"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Valley"
+      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Coast"
+---
+
+## Grid: record-style paths and captions below
+
+{{< pixture grid-records >}}
+
+## Fixed: vector-style paths, captions, and no lightbox captions
+
+{{< pixture fixed-vector >}}
+
+## Mosaic: top captions and GLightbox options
+
+{{< pixture mosaic-top >}}
+
+## Masonry: custom outbound links
+
+{{< pixture masonry-custom-links >}}
+
+## Justified: custom lightbox captions
+
+{{< pixture justified-bottom >}}
+
+## Elastic: hover expansion and shuffle
+
+{{< pixture elastic-shuffle >}}
+
+## Scroll: disabled links
+
+{{< pixture scroll-disabled >}}
+
+## Rhombus: shaped layout with centered captions
+
+{{< pixture rhombus-center >}}
+
+## Hexagon: shaped layout with custom element id
+
+{{< pixture hexagon-top >}}
+title: "Pixture Gallery Demo"
+format: html
+pixture:
+  gallery-1:
+    shuffle: false
+    caption-halign: "center"
+    gap: "5px"
+    border-radius: "0"
+    layout: "grid"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        caption: "night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        caption: "forest"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        caption: "sunrise"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        caption: "mountains"
+  gallery-2:
+    layout: "masonry"
+    gap: "8px"
+    border-radius: "5px"
+    caption-valign: "none"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+title: "Pixture Gallery Demo"
+format:
+  html:
+    toc: true
+    page-layout: full
+pixture:
+  grid-records:
+    layout: "grid"
+    h: "180px"
+    w: "220px"
+    gap: "8px"
+    border-radius: "10px"
+    caption-valign: "below"
+    caption-halign: "center"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night sky"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest path"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Sunlit road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Mountain lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Misty valley"
+      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Coastline"
+  fixed-vector:
+    layout: "fixed"
+    h: "170px"
+    w: "170px"
+    gap: "10px"
+    border-radius: "50%"
+    caption-valign: "center"
+    caption-halign: "center"
+    caption-lightbox: false
+    path:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+    caption:
+      - "Round night"
+      - "Round forest"
+      - "Round road"
+      - "Round lake"
+  mosaic-top:
+    layout: "mosaic"
+    h: "150px"
+    w: "180px"
+    gap: "6px"
+    border-radius: "8px"
+    caption-valign: "top"
+    caption-halign: "left"
+    lightbox:
+      loop: true
+      touchNavigation: true
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night sky"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest path"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Sunlit road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Mountain lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Misty valley"
+      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Coastline"
+  masonry-custom-links:
+    layout: "masonry"
+    w: "210px"
+    gap: "9px"
+    border-radius: "6px"
+    caption-valign: "none"
+    link:
+      - "https://www.pexels.com/photo/572897/"
+      - "https://www.pexels.com/photo/7604425/"
+      - "https://www.pexels.com/photo/1563356/"
+      - "https://www.pexels.com/photo/2662116/"
+      - "https://www.pexels.com/photo/167699/"
+      - "https://www.pexels.com/photo/1376201/"
+    path:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  justified-bottom:
+    layout: "justified"
+    h: "170px"
+    gap: "8px"
+    border-radius: "4px"
+    caption-valign: "bottom"
+    caption-halign: "right"
+    caption-lightbox:
+      - "Lightbox: night"
+      - "Lightbox: forest"
+      - "Lightbox: road"
+      - "Lightbox: lake"
+      - "Lightbox: valley"
+      - "Lightbox: coast"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night sky"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest path"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Sunlit road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Mountain lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Misty valley"
+      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Coastline"
+  elastic-shuffle:
+    layout: "elastic"
+    h: "230px"
+    gap: "7px"
+    border-radius: "8px"
+    shuffle: true
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night sky"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest path"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Sunlit road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Mountain lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Misty valley"
+  scroll-disabled:
+    layout: "scroll"
+    h: "190px"
+    w: "260px"
+    gap: "8px"
+    border-radius: "8px"
+    caption-valign: "below"
+    caption-halign: "center"
+    link: false
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No click: night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No click: forest"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No click: road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No click: lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "No click: valley"
+  rhombus-center:
+    layout: "rhombus"
+    h: "145px"
+    gap: "5px"
+    border-radius: "12px"
+    caption-valign: "center"
+    caption-halign: "center"
+    width: "100%"
+    height: "360px"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Valley"
+      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Coast"
+  hexagon-top:
+    layout: "hexagon"
+    h: "132px"
+    gap: "5px"
+    border-radius: "8px"
+    caption-valign: "top"
+    caption-halign: "center"
+    element-id: "custom-hexagon-gallery"
+    height: "360px"
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Road"
+      - path: "https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Lake"
+      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Valley"
+      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Coast"
+
+## Grid: record-style paths and captions below
+
+{{< pixture grid-records >}}
+
+## Fixed: vector-style paths, captions, and no lightbox captions
+
+{{< pixture fixed-vector >}}
+
+## Mosaic: top captions and GLightbox options
+
+{{< pixture mosaic-top >}}
+
+## Masonry: custom outbound links
+
+{{< pixture masonry-custom-links >}}
+
+## Justified: custom lightbox captions
+
+{{< pixture justified-bottom >}}
+
+## Elastic: hover expansion and shuffle
+
+{{< pixture elastic-shuffle >}}
+
+## Scroll: disabled links
+
+{{< pixture scroll-disabled >}}
+
+## Rhombus: shaped layout with centered captions
+
+{{< pixture rhombus-center >}}
+
+## Hexagon: shaped layout with custom element id
+
+{{< pixture hexagon-top >}}
+## Grid Layout with Captions Below
+
+{{< pixture gallery-1 >}}
+
+## Masonry Layout
+{{< pixture gallery-2 >}}

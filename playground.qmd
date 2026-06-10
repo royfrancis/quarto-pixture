@@ -1,0 +1,398 @@
+---
+title: "Pixture Playground"
+format:
+  html:
+    page-layout: full
+    toc: false
+    include-in-header:
+      text: |
+        <link rel="stylesheet" href="_extensions/pixture/assets/glightbox.min.css">
+        <link rel="stylesheet" href="_extensions/pixture/assets/pixgallery.css">
+        <script src="_extensions/pixture/assets/glightbox.min.js"></script>
+        <script src="_extensions/pixture/assets/pixgallery.js"></script>
+execute:
+  enabled: false
+  echo: false
+jupyter: false
+---
+
+<style>
+.pixture-playground {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+  margin-block: 1rem 2rem;
+}
+
+.pixture-controls,
+.pixture-preview {
+  border: 1px solid #d9dee7;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.pixture-controls {
+  position: sticky;
+  top: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  padding: 14px;
+}
+
+.pixture-preview {
+  min-height: 70vh;
+  padding: 14px;
+}
+
+.pixture-controls h2,
+.pixture-preview h2 {
+  font-size: 1rem;
+  margin: 0 0 0.75rem;
+}
+
+.pixture-controls .observablehq,
+.pixture-preview .observablehq {
+  margin: 0 0 0.85rem;
+}
+
+.pixture-controls label,
+.pixture-preview label {
+  font-size: 0.86rem;
+}
+
+.pixture-preview-shell {
+  min-height: 440px;
+}
+
+.pixture-status {
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #eef4ff;
+  color: #183252;
+  font-size: 0.88rem;
+}
+
+.pixture-error {
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #fff1f0;
+  color: #842029;
+  font-size: 0.88rem;
+}
+
+.pixture-code pre {
+  max-height: 320px;
+  overflow: auto;
+  margin: 0;
+  padding: 10px;
+  border-radius: 6px;
+  background: #f6f8fb;
+  font-size: 0.78rem;
+}
+
+.pixture-field {
+  display: grid;
+  gap: 4px;
+  margin: 0 0 0.85rem;
+}
+
+.pixture-field p {
+  margin: 0;
+}
+
+.pixture-field textarea,
+.pixture-field select,
+.pixture-field input[type="range"] {
+  width: 100%;
+}
+
+.pixture-checks {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 0.85rem;
+}
+
+.pixture-checks .form-check {
+  margin: 0;
+}
+
+.pixture-range-value {
+  color: #5c6673;
+  font-size: 0.78rem;
+}
+
+#pixture-paths {
+  color: #6c757d;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 860px) {
+  .pixture-playground {
+    grid-template-columns: 1fr;
+  }
+
+  .pixture-controls {
+    position: static;
+    max-height: none;
+  }
+}
+</style>
+
+::: {.pixture-playground}
+::: {.pixture-controls}
+## Controls
+
+<div class="pixture-field">
+  <label class="form-label" for="pixture-paths">Image paths</label>
+  <textarea class="form-control" id="pixture-paths" rows="10"></textarea>
+</div>
+
+<div class="pixture-field">
+  <label class="form-label" for="pixture-caption-mode">Use captions</label>
+  <select class="form-select" id="pixture-caption-mode">
+    <option>None</option>
+    <option>Short</option>
+    <option>Long</option>
+    <option>Custom</option>
+  </select>
+</div>
+
+<div class="pixture-field" id="pixture-custom-captions-field" hidden>
+  <label class="form-label" for="pixture-custom-captions">Caption</label>
+  <textarea class="form-control" id="pixture-custom-captions" rows="7"></textarea>
+</div>
+
+<div class="pixture-field">
+  <label class="form-label" for="pixture-caption-valign">Vertical alignment</label>
+  <select class="form-select" id="pixture-caption-valign">
+    <option>none</option>
+    <option>top</option>
+    <option>center</option>
+    <option>bottom</option>
+    <option selected>below</option>
+  </select>
+</div>
+
+<div class="pixture-field">
+  <label class="form-label" for="pixture-caption-halign">Horizontal alignment</label>
+  <select class="form-select" id="pixture-caption-halign">
+    <option>left</option>
+    <option>center</option>
+    <option>right</option>
+  </select>
+</div>
+
+<div class="pixture-field">
+  <label class="form-label" for="pixture-layout">Layout</label>
+  <select class="form-select" id="pixture-layout">
+    <option>grid</option>
+    <option>fixed</option>
+    <option>mosaic</option>
+    <option>masonry</option>
+    <option>justified</option>
+    <option>elastic</option>
+    <option>rhombus</option>
+    <option>hexagon</option>
+    <option>scroll</option>
+  </select>
+</div>
+
+<div class="pixture-field">
+  <label class="form-label" for="pixture-height">Height <span class="pixture-range-value" id="pixture-height-value"></span></label>
+  <input class="form-range" id="pixture-height" type="range" min="10" max="500" step="5" value="120">
+</div>
+
+<div class="pixture-field">
+  <label class="form-label" for="pixture-width">Width <span class="pixture-range-value" id="pixture-width-value"></span></label>
+  <input class="form-range" id="pixture-width" type="range" min="10" max="500" step="5" value="120">
+</div>
+
+<div class="pixture-field">
+  <label class="form-label" for="pixture-gap">Grid gap <span class="pixture-range-value" id="pixture-gap-value"></span></label>
+  <input class="form-range" id="pixture-gap" type="range" min="0" max="30" step="1" value="4">
+</div>
+
+<div class="pixture-field">
+  <label class="form-label" for="pixture-border-radius">Border radius <span class="pixture-range-value" id="pixture-border-radius-value"></span></label>
+  <input class="form-range" id="pixture-border-radius" type="range" min="0" max="50" step="1" value="0">
+</div>
+
+<div class="pixture-checks">
+  <div class="form-check"><input class="form-check-input" id="pixture-use-lightbox" type="checkbox" checked><label class="form-check-label" for="pixture-use-lightbox">Use lightbox</label></div>
+  <div class="form-check"><input class="form-check-input" id="pixture-use-lightbox-caption" type="checkbox" checked><label class="form-check-label" for="pixture-use-lightbox-caption">Use lightbox caption</label></div>
+  <div class="form-check"><input class="form-check-input" id="pixture-shuffle" type="checkbox"><label class="form-check-label" for="pixture-shuffle">Shuffle</label></div>
+  <div class="form-check"><input class="form-check-input" id="pixture-lightbox-loop" type="checkbox" checked><label class="form-check-label" for="pixture-lightbox-loop">Loop lightbox</label></div>
+</div>
+:::
+
+::: {.pixture-preview}
+## Preview
+
+<div class="pixture-preview-shell">
+  <div id="pixture-status" class="pixture-status"></div>
+  <div id="pixture-message"></div>
+  <div id="pixture-playground-gallery" style="width:100%;min-height:420px;"></div>
+</div>
+
+## Current config
+
+<div class="pixture-code"><pre id="pixture-config"></pre></div>
+:::
+:::
+
+<script>
+(function() {
+  var ids = [
+    "572897", "7604425", "4666748", "4932184", "4210900", "3126574", "167699",
+    "1376201", "2437291", "1679772", "1183099", "1813513", "931018", "267074",
+    "4622893", "10519597", "1717071", "1933239", "1374064", "2379653", "845619",
+    "2854416", "3540375", "1142984", "1378723", "2033994", "1582818", "1535288"
+  ];
+
+  var captionsShort = [
+    "night", "forest", "shark", "coconut trees", "flowers", "field", "misty", "leaves",
+    "mountains", "swamp", "rainstorm", "leaves", "beach", "leopard", "sunflower", "homely",
+    "countryside", "aurora", "cliff", "poppy", "swan", "aerial", "snowy", "beach",
+    "hands", "glass", "autumn", "love"
+  ];
+
+  var captionsLong = [
+    "The night sky blanketed the quiet village as stars twinkled in the peaceful darkness.",
+    "A stroll through the forest reveals nature's hidden gems and the call of wild creatures.",
+    "Snorkeling with a shark is an unforgettable experience for adventure seekers and marine life lovers.",
+    "Sipping coconut water on a hammock under swaying palms is pure tropical bliss.",
+    "Blooming flowers in the meadow create a splash of color and a perfect photo opportunity.",
+    "Children laughed and played in the vast field of golden wheat under the summer sun.",
+    "Misty mornings in the valley offer a surreal, almost dreamlike atmosphere to early risers.",
+    "Autumn leaves crunch underfoot as you hike through the serene woodland trails.",
+    "Snow-capped mountains tower majestically over the valley below, inviting explorers to their icy peaks.",
+    "The dense swamp is teeming with life, from croaking frogs to towering mangroves.",
+    "Caught in a rainstorm, we sought shelter under an old oak tree on the path.",
+    "The thick canopy of leaves shields forest walkers from the midday sun's strong rays.",
+    "Crystal-clear waters and white sands define the idyllic, unspoiled beach destination of your dreams.",
+    "A graceful leopard prowls silently, blending with the shadows of the African savannah.",
+    "Sunflowers turn their faces to the sun, creating a stunning, golden sea under the blue sky.",
+    "The homely farmhouse offered warmth and comfort during our countryside get-away from city life.",
+    "The countryside is a tranquil escape with picturesque views and a slower pace of life.",
+    "The aurora borealis paint the night sky with a mesmerizing dance of colors and light.",
+    "Standing on the cliff's edge, you can feel the powerful wind and see endless horizons.",
+    "A field of poppies sways gently in the breeze, a red tide against the green landscape.",
+    "A regal swan glides across the lake, leaving ripples in its calm, reflective surface.",
+    "An aerial view reveals the breathtaking expanse of the Grand Canyon's layered, rugged landscape.",
+    "Snowy plains stretch out beneath the blue sky, a pristine winter wonderland inviting exploration.",
+    "Sun kissed sands and azure waters make any beach visit an unforgettable escape from reality.",
+    "Hands clasped together, we felt the strong connection that makes this journey even more special.",
+    "The glass facade of modern skyscrapers reflects the amazing energy of the bustling city life.",
+    "Leaves spiral down in the crisp autumn air, covering the ground in a crunchy carpet.",
+    "Love blossoms in the most unexpected places, turning an adventure into a memorable journey."
+  ];
+
+  var pathsDefault = ids.map(function(id) {
+    return "https://images.pexels.com/photos/" + id + "/pexels-photo-" + id + ".jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940";
+  }).join("\n");
+
+  function byId(id) {
+    return document.getElementById(id);
+  }
+
+  function splitLines(text) {
+    return String(text || "").split(/\r?\n/).map(function(line) {
+      return line.trim();
+    }).filter(Boolean);
+  }
+
+  function selectedCaptions(mode) {
+    if (mode === "None") return [];
+    if (mode === "Short") return captionsShort.slice();
+    if (mode === "Long") return captionsLong.slice();
+    return splitLines(byId("pixture-custom-captions").value);
+  }
+
+  function setRangeText(id) {
+    byId(id + "-value").textContent = byId(id).value + "px";
+  }
+
+  function showMessage(message) {
+    byId("pixture-message").innerHTML = message ? '<div class="pixture-error">' + message + '</div>' : "";
+  }
+
+  function renderGallery() {
+    var paths = splitLines(byId("pixture-paths").value);
+    var captionMode = byId("pixture-caption-mode").value;
+    var captions = selectedCaptions(captionMode);
+    var layout = byId("pixture-layout").value;
+    var gallery = byId("pixture-playground-gallery");
+    var captionProblem = captionMode !== "None" && captions.length !== paths.length;
+
+    byId("pixture-custom-captions-field").hidden = captionMode !== "Custom";
+    byId("pixture-caption-valign").disabled = captionMode === "None";
+
+    var config = {
+      path: paths,
+      caption: captionMode === "None" ? [] : captions,
+      caption_valign: captionMode === "None" ? "none" : byId("pixture-caption-valign").value,
+      caption_halign: byId("pixture-caption-halign").value,
+      link: [byId("pixture-use-lightbox").checked],
+      caption_lightbox: [byId("pixture-use-lightbox-caption").checked],
+      h: byId("pixture-height").value + "px",
+      w: byId("pixture-width").value + "px",
+      gap: byId("pixture-gap").value + "px",
+      border_radius: byId("pixture-border-radius").value + "px",
+      layout: layout,
+      shuffle: byId("pixture-shuffle").checked,
+      lightbox: {selector: ".glightbox", loop: byId("pixture-lightbox-loop").checked, touchNavigation: true}
+    };
+
+    byId("pixture-status").textContent = paths.length + " image" + (paths.length === 1 ? "" : "s") + " loaded with the " + layout + " layout.";
+    byId("pixture-config").textContent = JSON.stringify(config, null, 2);
+    gallery.innerHTML = "";
+
+    if (!paths.length) {
+      showMessage("Add at least one image path.");
+      return;
+    }
+
+    if (captionProblem) {
+      showMessage("Caption count (" + captions.length + ") must match image count (" + paths.length + ").");
+      return;
+    }
+
+    if (typeof window.pixgallery_base !== "function" && typeof pixgallery_base !== "function") {
+      showMessage("pixgallery.js is not loaded.");
+      return;
+    }
+
+    showMessage("");
+    (window.pixgallery_base || pixgallery_base)(gallery, JSON.parse(JSON.stringify(config)));
+  }
+
+  function initPlayground() {
+    byId("pixture-paths").value = pathsDefault;
+    byId("pixture-custom-captions").value = captionsShort.join("\n");
+
+    ["pixture-height", "pixture-width", "pixture-gap", "pixture-border-radius"].forEach(function(id) {
+      setRangeText(id);
+      byId(id).addEventListener("input", function() {
+        setRangeText(id);
+        renderGallery();
+      });
+    });
+
+    document.querySelectorAll(".pixture-controls input, .pixture-controls select, .pixture-controls textarea").forEach(function(control) {
+      control.addEventListener("input", renderGallery);
+      control.addEventListener("change", renderGallery);
+    });
+
+    renderGallery();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initPlayground);
+  } else {
+    initPlayground();
+  }
+})();
+</script>

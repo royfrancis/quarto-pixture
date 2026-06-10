@@ -1,0 +1,6 @@
+.claude
+*/**.DS_Store
+docs
+/.quarto/
+**/*.quarto_ipynb
+*_files

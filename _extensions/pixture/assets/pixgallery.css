@@ -1,0 +1,471 @@
+/* pixgallery.css — styles for Quarto pixture extension */
+/* Adapted from the R pixture package */
+
+/* ── common ──────────────────────────────────────────────────────────────── */
+
+.pixgallery-gallery {
+  margin: 0.5em 0;
+}
+
+.pixgallery-child {
+  transition: filter 0.25s, -webkit-filter 0.25s;
+  -moz-column-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.pixgallery-child:hover,
+.pixgallery-child:focus,
+.pixgallery-child:active {
+  -webkit-filter: brightness(0.9) contrast(0.9);
+  filter: brightness(0.9) contrast(0.9);
+  transition: filter 0.25s, -webkit-filter 0.25s;
+}
+
+.pixgallery-child a.disabled {
+  pointer-events: none;
+  color: gray;
+  text-decoration: none;
+  cursor: default;
+}
+
+/* ── caption ─────────────────────────────────────────────────────────────── */
+
+.pixgallery-caption {
+  white-space: normal;
+  font-family: system-ui, sans-serif;
+  font-weight: normal;
+  padding: 1em;
+}
+
+.pixgallery-caption-top {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: start;
+  text-align: left;
+  box-sizing: border-box;
+  pointer-events: none;
+  color: white;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+}
+
+.pixgallery-caption-center {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: stretch;
+  display: grid;
+  align-content: center;
+  text-align: left;
+  box-sizing: border-box;
+  pointer-events: none;
+  color: white;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0));
+}
+
+.pixgallery-caption-bottom {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: end;
+  text-align: left;
+  box-sizing: border-box;
+  pointer-events: none;
+  color: white;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+}
+
+.pixgallery-caption-below {
+  width: 100%;
+  text-align: left;
+  box-sizing: border-box;
+  color: #1c2833;
+  background: #eaecee;
+}
+
+/* ── grid ────────────────────────────────────────────────────────────────── */
+
+.pixgallery-grid {
+  display: grid;
+}
+
+.pixgallery-grid-image {
+  object-fit: cover;
+  width: 100%;
+}
+
+.pixgallery-child-over {
+  display: grid;
+}
+
+.pixgallery-child-over a {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.pixgallery-grid-image-over {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.pixgallery-child-below {
+  display: grid;
+}
+
+.pixgallery-grid-child-below {
+  display: grid;
+  grid-template-rows: 250px auto;
+}
+
+.pixgallery-grid-image-below {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+/* ── mosaic ──────────────────────────────────────────────────────────────── */
+
+.pixgallery-mosaic {
+  display: grid;
+  grid-auto-flow: dense;
+}
+
+.pixgallery-mosaic-child-below {
+  display: grid;
+  grid-template-rows: auto min-content;
+}
+
+.pixgallery-mosaic-image {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.pixgallery-mosaic-child:nth-child(5n+1) {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.pixgallery-mosaic-child:nth-child(5n+2) {
+  grid-column: span 2;
+  grid-row: span 1;
+}
+
+.pixgallery-mosaic-child:nth-child(5n+3) {
+  grid-column: span 1;
+  grid-row: span 2;
+}
+
+.pixgallery-mosaic-child:nth-child(7n+4) {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.pixgallery-mosaic-child:nth-child(11n+5) {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+/* ── masonry ─────────────────────────────────────────────────────────────── */
+
+.pixgallery-masonry {
+  display: column;
+  column-width: 200px;
+  column-gap: 5px;
+}
+
+.pixgallery-masonry-child {
+  margin-bottom: 5px;
+}
+
+.pixgallery-masonry-image {
+  width: 100%;
+}
+
+/* ── justified ───────────────────────────────────────────────────────────── */
+
+.pixgallery-justified {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.pixgallery-justified-child {
+  flex-grow: 1;
+}
+
+.pixgallery-justified-over-child {
+  position: relative;
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+
+.pixgallery-justified-over-child a {
+  display: flex;
+}
+
+.pixgallery-justified-caption-top {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  text-align: left;
+  box-sizing: border-box;
+  pointer-events: none;
+  color: white;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+}
+
+.pixgallery-justified-caption-center {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: left;
+  box-sizing: border-box;
+  pointer-events: none;
+  color: white;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0));
+}
+
+.pixgallery-justified-caption-bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  text-align: left;
+  box-sizing: border-box;
+  pointer-events: none;
+  color: white;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+}
+
+.pixgallery-justified-over-image {
+  flex: 1;
+  object-fit: cover;
+  height: 100%;
+  width: auto;
+}
+
+.pixgallery-justified-image {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* ── elastic ─────────────────────────────────────────────────────────────── */
+
+.pixgallery-elastic {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  gap: 5px;
+}
+
+.pixgallery-elastic-child {
+  transition: all 0.3s;
+  height: 100%;
+  flex: 1;
+}
+
+.pixgallery-elastic-child:hover {
+  flex: 6;
+  transition: all 0.3s;
+}
+
+.pixgallery-elastic-child a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.pixgallery-elastic-image {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ── rhombus ─────────────────────────────────────────────────────────────── */
+
+.pixgallery-rhombus {
+  display: flex;
+}
+
+.pixgallery-rhombus .pixgallery-rhombus-container {
+  font-size: 0;
+}
+
+.pixgallery-rhombus .pixgallery-rhombus-container::before {
+  content: "";
+  float: left;
+  height: 140%;
+}
+
+.pixgallery-rhombus-child {
+  display: inline-block;
+  font-size: initial;
+  background: lightgrey;
+}
+
+.pixgallery-rhombus-child a {
+  position: absolute;
+  height: inherit;
+  width: inherit;
+  display: block;
+}
+
+.pixgallery-rhombus-image {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.pixgallery-rhombus-caption {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  pointer-events: none;
+}
+
+.pixgallery-rhombus-caption-top {
+  align-items: flex-start;
+  justify-content: center;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+}
+
+.pixgallery-rhombus-caption-center {
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0));
+}
+
+.pixgallery-rhombus-caption-bottom {
+  align-items: flex-end;
+  justify-content: center;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+}
+
+.pixgallery-rhombus-caption-inner {
+  color: white;
+  font-family: system-ui, sans-serif;
+  padding: 1em;
+  pointer-events: auto;
+}
+
+/* ── hexagon ─────────────────────────────────────────────────────────────── */
+
+.pixgallery-hexagon {
+  display: flex;
+}
+
+.pixgallery-hexagon .pixgallery-hexagon-container {
+  font-size: 0;
+}
+
+.pixgallery-hexagon .pixgallery-hexagon-container::before {
+  content: "";
+  float: left;
+  height: 140%;
+}
+
+.pixgallery-hexagon-child {
+  display: inline-block;
+  font-size: initial;
+  background: lightgrey;
+}
+
+.pixgallery-hexagon-child a {
+  position: absolute;
+  height: inherit;
+  width: inherit;
+  display: block;
+}
+
+.pixgallery-hexagon-image {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.pixgallery-hexagon-caption {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  pointer-events: none;
+}
+
+.pixgallery-hexagon-caption-top {
+  align-items: flex-start;
+  justify-content: center;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+}
+
+.pixgallery-hexagon-caption-center {
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0));
+}
+
+.pixgallery-hexagon-caption-bottom {
+  align-items: flex-end;
+  justify-content: center;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
+}
+
+.pixgallery-hexagon-caption-inner {
+  color: white;
+  font-family: system-ui, sans-serif;
+  padding: 1em;
+  pointer-events: auto;
+}
+
+/* ── scroll ──────────────────────────────────────────────────────────────── */
+
+.pixgallery-scroll {
+  display: flex;
+  gap: 5px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: grab;
+  user-select: none;
+}
+
+.pixgallery-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.pixgallery-scroll-child {
+  flex-shrink: 0;
+}
+
+.pixgallery-scroll-image {
+  object-fit: cover;
+  width: 100%;
+}
+
+.pixgallery-scroll-image-over {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.pixgallery-scroll-child-below {
+  display: grid;
+  grid-template-rows: 250px auto;
+}
+
+.pixgallery-scroll-image-below {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
