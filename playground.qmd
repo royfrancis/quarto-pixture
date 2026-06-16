@@ -1,13 +1,16 @@
 ---
-title: "Pixture Playground"
+title: "Playground"
+subtitle: "Try out pixture options interactively"
 format:
   html:
     page-layout: full
     toc: false
     include-in-header:
       text: |
+        <link rel="stylesheet" href="_extensions/pixture/assets/glider.css">
         <link rel="stylesheet" href="_extensions/pixture/assets/glightbox.min.css">
         <link rel="stylesheet" href="_extensions/pixture/assets/pixgallery.css">
+        <script src="_extensions/pixture/assets/glider.js"></script>
         <script src="_extensions/pixture/assets/glightbox.min.js"></script>
         <script src="_extensions/pixture/assets/pixgallery.js"></script>
 execute:
@@ -197,6 +200,7 @@ jupyter: false
     <option>rhombus</option>
     <option>hexagon</option>
     <option>scroll</option>
+    <option>carousel</option>
   </select>
 </div>
 
@@ -343,6 +347,14 @@ jupyter: false
       border_radius: byId("pixture-border-radius").value + "px",
       layout: layout,
       shuffle: byId("pixture-shuffle").checked,
+      fit: "cover",
+      position: "center",
+      carousel: {
+        slidesToShow: 2,
+        slidesToScroll: 1,
+        draggable: true,
+        scrollLock: true
+      },
       lightbox: {selector: ".glightbox", loop: byId("pixture-lightbox-loop").checked, touchNavigation: true}
     };
 

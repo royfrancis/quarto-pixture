@@ -1,6 +1,6 @@
 ---
-title: "Pixture shortcode usage"
-subtitle: "Generate image galleries in Quarto"
+title: "Usage"
+subtitle: "How to use pixture in your Quarto documents"
 date: last-modified
 date-format: "DD-MMM-YYYY"
 format:
@@ -382,6 +382,31 @@ pixture:
         caption: "Flowers"
       - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
         caption: "Field"
+  layout-carousel:
+    layout: "carousel"
+    h: "250px"
+    gap: "6px"
+    border-radius: "10px"
+    fit: "cover"
+    position: "center"
+    caption-valign: "bottom"
+    caption-halign: "center"
+    carousel:
+      slidesToShow: 2
+      slidesToScroll: 1
+      draggable: true
+      scrollLock: true
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
 ---
 
 This is a usage guide for the `pixture` Quarto shortcode extension. It creates HTML image galleries optionally with captions and lightbox. Define one or more galleries under the document-level `pixture` metadata key, then insert a gallery with a shortcode.
@@ -1066,25 +1091,191 @@ pixture:
 
 {{< pixture layout-hexagon >}}
 
+### Carousel
+
+A slider layout powered by Glider.js. `h` controls slide height. Use `fit` and `position` for image framing, and pass Glider options via `carousel`.
+
+```yaml
+pixture:
+  layout-carousel:
+    layout: "carousel"
+    h: "250px"
+    gap: "6px"
+    border-radius: "10px"
+    fit: "cover"
+    position: "center"
+    caption-valign: "bottom"
+    caption-halign: "center"
+    carousel:
+      slidesToShow: 2
+      slidesToScroll: 1
+      draggable: true
+      scrollLock: true
+    paths:
+      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Night"
+      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Forest"
+      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Water"
+      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Palms"
+      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+        caption: "Flowers"
+```
+
+{{< pixture layout-carousel >}}
+
 ### Compatibility
 
 ::: {.column-page}
 
-| Argument | Grid | Fixed | Mosaic | Masonry | Justified | Elastic | Scroll | Rhombus | Hexagon |
-|---|---|---|---|---|---|---|---|---|---|
-| `caption` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ lightbox captions only | ✅ | ✅ | ✅ |
-| `caption-valign: top/center/bottom` | ✅ | ✅, watch long captions | ✅ | ✅ | ✅, may clip long captions | ❌ | ✅, watch long captions | ✅, may clip long captions | ✅, may clip long captions |
-| `caption-valign: below` | ✅ | ✅ | ✅, may stretch cells | ✅ | ✅, may stretch images | ❌ | ✅ | ❌ | ❌ |
-| `caption-halign` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
-| `link` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `caption-lightbox` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `h` | ✅, except overlay captions use fixed row behavior | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ tile size | ✅ tile size |
-| `w` | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
-| `gap` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `border-radius` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `shuffle` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `width` / `height` | container | container | container | container | container | container | container | container | container |
-| `element-id` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Argument | Grid | Fixed | Mosaic | Masonry | Justified | Elastic | Scroll | Rhombus | Hexagon | Carousel |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `caption` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ lightbox captions only | ✅ | ✅ | ✅ | ✅ |
+| `caption-valign: top/center/bottom` | ✅ | ✅, watch long captions | ✅ | ✅ | ✅, may clip long captions | ❌ | ✅, watch long captions | ✅, may clip long captions | ✅, may clip long captions | ✅, may clip long captions |
+| `caption-valign: below` | ✅ | ✅ | ✅, may stretch cells | ✅ | ✅, may stretch images | ❌ | ✅ | ❌ | ❌ | ❌ |
+| `caption-halign` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| `link` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `caption-lightbox` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `h` | ✅, except overlay captions use fixed row behavior | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ tile size | ✅ tile size | ✅ |
+| `w` | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| `fit` | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| `position` | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| `carousel` | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| `gap` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `border-radius` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `shuffle` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `width` / `height` | container | container | container | container | container | container | container | container | container | container |
+| `element-id` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 :::
 
+## Inline arguments
+
+Galleries can also be defined and used completely inline without any YAML definitions. Gallery settings are passed inline as shortcode kwargs. Use JSON strings for array and object values.
+
+```markdown
+{{{< 
+  pixture 
+  layout="grid" 
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]' 
+  caption='["Night","Forest","Water"]' 
+>}}}
+```
+
+{{< 
+  pixture 
+  layout="grid" 
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]' 
+  caption='["Night","Forest","Water"]' 
+>}}
+
+```markdown
+{{{< 
+  pixture 
+  layout="masonry" 
+  h="180px" 
+  w="180px" 
+  gap="8px" 
+  border-radius="12px" 
+  caption-valign="below" 
+  caption-halign="center" 
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]' 
+  caption='["Night","Forest","Water","Palms"]' 
+>}}}
+```
+
+{{< 
+  pixture 
+  layout="masonry" 
+  h="180px" 
+  w="180px" 
+  gap="8px" 
+  border-radius="12px" 
+  caption-valign="below" 
+  caption-halign="center" 
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]' 
+  caption='["Night","Forest","Water","Palms"]' 
+>}}
+
+```markdown
+{{{< 
+  pixture 
+  layout="scroll" 
+  h="150px" 
+  w="210px" 
+  link="false" 
+  caption-lightbox="false" 
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]' 
+  caption='["Static night","Static forest","Static water"]' 
+>}}}
+```
+
+{{< 
+  pixture 
+  layout="scroll" 
+  h="150px" 
+  w="210px" 
+  link="false" 
+  caption-lightbox="false" 
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]' 
+  caption='["Static night","Static forest","Static water"]' 
+>}}
+
+```markdown
+{{{< 
+  pixture 
+  layout="carousel" 
+  h="240px" 
+  gap="6px" 
+  fit="cover" 
+  position="center" 
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}' 
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]' 
+  caption='["Night","Forest","Water","Palms"]' 
+>}}}
+```
+
+{{< 
+  pixture 
+  layout="carousel" 
+  h="240px" 
+  gap="6px" 
+  fit="cover" 
+  position="center" 
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}' 
+  path='["https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900","https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900","https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900","https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"]' 
+  caption='["Night","Forest","Water","Palms"]' 
+>}}

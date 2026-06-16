@@ -1,0 +1,4509 @@
+---
+title: "Test"
+subtitle: "Inline arguments"
+format:
+  html:
+    toc: true
+    number-sections: true
+    page-layout: full
+---
+
+This page tests pixture using inline shortcode arguments only. It mirrors the YAML matrix with inline kwargs for layouts, caption alignment pairs, link/lightbox/shuffle combinations, carousel options, input forms, container controls, and failures.
+
+## Layout values
+
+### Layout: grid
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### Layout: fixed
+
+```markdown
+{{{<
+  pixture
+  layout="fixed"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="fixed"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### Layout: mosaic
+
+```markdown
+{{{<
+  pixture
+  layout="mosaic"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="mosaic"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### Layout: masonry
+
+```markdown
+{{{<
+  pixture
+  layout="masonry"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="masonry"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### Layout: justified
+
+```markdown
+{{{<
+  pixture
+  layout="justified"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="justified"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### Layout: elastic
+
+```markdown
+{{{<
+  pixture
+  layout="elastic"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="elastic"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### Layout: scroll
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### Layout: rhombus
+
+```markdown
+{{{<
+  pixture
+  layout="rhombus"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="rhombus"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### Layout: hexagon
+
+```markdown
+{{{<
+  pixture
+  layout="hexagon"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="hexagon"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### Layout: carousel
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  fit="cover"
+  position="center"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="170px"
+  w="210px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  fit="cover"
+  position="center"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+## Caption align combinations (caption-valign x caption-halign)
+
+### none / left
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="none"
+  caption-halign="left"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="none"
+  caption-halign="left"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### none / center
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="none"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="none"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### none / right
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="none"
+  caption-halign="right"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="none"
+  caption-halign="right"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### top / left
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="top"
+  caption-halign="left"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="top"
+  caption-halign="left"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### top / center
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="top"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="top"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### top / right
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="top"
+  caption-halign="right"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="top"
+  caption-halign="right"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### center / left
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="center"
+  caption-halign="left"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="center"
+  caption-halign="left"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### center / center
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="center"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="center"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### center / right
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="center"
+  caption-halign="right"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="center"
+  caption-halign="right"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### bottom / left
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="bottom"
+  caption-halign="left"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="bottom"
+  caption-halign="left"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### bottom / center
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="bottom"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="bottom"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### bottom / right
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="bottom"
+  caption-halign="right"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="bottom"
+  caption-halign="right"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### below / left
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="below"
+  caption-halign="left"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="below"
+  caption-halign="left"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### below / center
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### below / right
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="below"
+  caption-halign="right"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  h="160px"
+  w="200px"
+  gap="7px"
+  border-radius="6px"
+  caption-valign="below"
+  caption-halign="right"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+## Link x caption-lightbox x shuffle combinations
+
+### link=true, caption-lightbox=true, shuffle=true
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="true"
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="true"
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=true, caption-lightbox=true, shuffle=false
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="true"
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="true"
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=true, caption-lightbox=false, shuffle=true
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="true"
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="true"
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=true, caption-lightbox=false, shuffle=false
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="true"
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="true"
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=true, caption-lightbox=custom, shuffle=true
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="true"
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="true"
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=true, caption-lightbox=custom, shuffle=false
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="true"
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="true"
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=false, caption-lightbox=true, shuffle=true
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="false"
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="false"
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=false, caption-lightbox=true, shuffle=false
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="false"
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="false"
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=false, caption-lightbox=false, shuffle=true
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="false"
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="false"
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=false, caption-lightbox=false, shuffle=false
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="false"
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="false"
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=false, caption-lightbox=custom, shuffle=true
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="false"
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link="false"
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=false, caption-lightbox=custom, shuffle=false
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="false"
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link="false"
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=custom, caption-lightbox=true, shuffle=true
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=custom, caption-lightbox=true, shuffle=false
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox="true"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=custom, caption-lightbox=false, shuffle=true
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=custom, caption-lightbox=false, shuffle=false
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox="false"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=custom, caption-lightbox=custom, shuffle=true
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="true"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### link=custom, caption-lightbox=custom, shuffle=false
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="165px"
+  w="215px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link='[
+    "https://www.pexels.com/photo/572897/",
+    "https://www.pexels.com/photo/7604425/",
+    "https://www.pexels.com/photo/4666748/",
+    "https://www.pexels.com/photo/4932184/",
+    "https://www.pexels.com/photo/4210900/",
+    "https://www.pexels.com/photo/3126574/",
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  caption-lightbox='[
+    "Lightbox night",
+    "Lightbox forest",
+    "Lightbox water",
+    "Lightbox palms",
+    "Lightbox flowers",
+    "Lightbox field",
+    "Lightbox sunset",
+    "Lightbox mountain"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+## Carousel fit x position combinations
+
+### fit=cover, position=center
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="cover"
+  position="center"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="cover"
+  position="center"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### fit=cover, position=top
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="cover"
+  position="top"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="cover"
+  position="top"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### fit=cover, position=left
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="cover"
+  position="left"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="cover"
+  position="left"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### fit=contain, position=center
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="contain"
+  position="center"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="contain"
+  position="center"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### fit=contain, position=top
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="contain"
+  position="top"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="contain"
+  position="top"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### fit=contain, position=left
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="contain"
+  position="left"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="contain"
+  position="left"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### fit=fill, position=center
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="fill"
+  position="center"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="fill"
+  position="center"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### fit=fill, position=top
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="fill"
+  position="top"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="fill"
+  position="top"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### fit=fill, position=left
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="fill"
+  position="left"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="fill"
+  position="left"
+  carousel='{"slidesToShow":2,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+## Carousel option object variants
+
+### slidesToShow=1
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="cover"
+  position="center"
+  carousel='{"slidesToShow":1,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="cover"
+  position="center"
+  carousel='{"slidesToShow":1,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### slidesToShow=3, slidesToScroll=2, draggable=false, scrollLock=false
+
+```markdown
+{{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="cover"
+  position="center"
+  carousel='{"slidesToShow":3,"slidesToScroll":2,"draggable":false,"scrollLock":false}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="carousel"
+  h="250px"
+  gap="6px"
+  border-radius="10px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="cover"
+  position="center"
+  carousel='{"slidesToShow":3,"slidesToScroll":2,"draggable":false,"scrollLock":false}'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+## Input forms
+
+### path + caption vectors
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Night",
+    "Forest",
+    "Water",
+    "Palms",
+    "Flowers",
+    "Field",
+    "Sunset",
+    "Mountain"
+  ]'
+>}}
+
+### paths record list with path and src
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  caption-valign="below"
+  paths='[
+    {"caption":"Night","path":"https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Forest","src":"https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Water","path":"https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Palms","src":"https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Flowers","path":"https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Field","src":"https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Sunset","path":"https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Mountain","src":"https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"}
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  caption-valign="below"
+  paths='[
+    {"caption":"Night","path":"https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Forest","src":"https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Water","path":"https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Palms","src":"https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Flowers","path":"https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Field","src":"https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Sunset","path":"https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Mountain","src":"https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"}
+  ]'
+>}}
+
+### Per-image link and caption-lightbox
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  paths='[
+    {"caption":"Night","caption-lightbox":"Lightbox night","link":true,"path":"https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Forest","caption-lightbox":false,"link":"https://www.pexels.com/photo/7604425/","path":"https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Water","caption-lightbox":"Lightbox water","link":"https://www.pexels.com/photo/4666748/","path":"https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Palms","caption-lightbox":"Lightbox palms","link":"https://www.pexels.com/photo/4932184/","path":"https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Flowers","caption-lightbox":"Lightbox flowers","link":"https://www.pexels.com/photo/4210900/","path":"https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Field","caption-lightbox":"Lightbox field","link":"https://www.pexels.com/photo/3126574/","path":"https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Sunset","caption-lightbox":"Lightbox sunset","link":"https://www.pexels.com/photo/167699/","path":"https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Mountain","caption-lightbox":"Lightbox mountain","link":"https://www.pexels.com/photo/1376201/","path":"https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"}
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  paths='[
+    {"caption":"Night","caption-lightbox":"Lightbox night","link":true,"path":"https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Forest","caption-lightbox":false,"link":"https://www.pexels.com/photo/7604425/","path":"https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Water","caption-lightbox":"Lightbox water","link":"https://www.pexels.com/photo/4666748/","path":"https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Palms","caption-lightbox":"Lightbox palms","link":"https://www.pexels.com/photo/4932184/","path":"https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Flowers","caption-lightbox":"Lightbox flowers","link":"https://www.pexels.com/photo/4210900/","path":"https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Field","caption-lightbox":"Lightbox field","link":"https://www.pexels.com/photo/3126574/","path":"https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Sunset","caption-lightbox":"Lightbox sunset","link":"https://www.pexels.com/photo/167699/","path":"https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Mountain","caption-lightbox":"Lightbox mountain","link":"https://www.pexels.com/photo/1376201/","path":"https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"}
+  ]'
+>}}
+
+## Container controls
+
+### width, height, and element-id
+
+```markdown
+{{{<
+  pixture
+  layout="scroll"
+  h="150px"
+  w="210px"
+  width="100%"
+  height="220px"
+  element-id="pixture-test-custom-id-inline"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="scroll"
+  h="150px"
+  w="210px"
+  width="100%"
+  height="220px"
+  element-id="pixture-test-custom-id-inline"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}
+
+## Failures (expected visible error blocks)
+
+### Missing paths
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+>}}
+### Invalid layout
+
+```markdown
+{{{<
+  pixture
+  layout="unknown-layout"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="unknown-layout"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}
+
+### caption length mismatch
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Only one"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+  caption='[
+    "Only one"
+  ]'
+>}}
+
+### Invalid caption-valign
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  caption-valign="middle"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  caption-valign="middle"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}
+
+### Invalid caption-halign
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  caption-halign="middle"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  caption-halign="middle"
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}
+
+### link length mismatch
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  link='[
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  link='[
+    "https://www.pexels.com/photo/167699/",
+    "https://www.pexels.com/photo/1376201/"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}
+
+### caption-lightbox length mismatch
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  caption-lightbox='[
+    "Only one"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  caption-lightbox='[
+    "Only one"
+  ]'
+  path='[
+    "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ]'
+>}}
+
+### Mixed per-image boolean link values
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  paths='[
+    {"link":true,"path":"https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":false,"path":"https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"}
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  paths='[
+    {"link":true,"path":"https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":false,"path":"https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"link":true,"path":"https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"}
+  ]'
+>}}
+
+### Image record with missing path/src
+
+```markdown
+{{{<
+  pixture
+  layout="grid"
+  paths='[
+    {"path":"https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"path":"https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"path":"https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"path":"https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Missing path field"},
+    {"path":"https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"path":"https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"path":"https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"}
+  ]'
+>}}}
+```
+
+{{<
+  pixture
+  layout="grid"
+  paths='[
+    {"path":"https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"path":"https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"path":"https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"path":"https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"caption":"Missing path field"},
+    {"path":"https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"path":"https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"},
+    {"path":"https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"}
+  ]'
+>}}
+
+## Per-Parameter Bad Value/Type Examples
+
+This section maps each parameter to an incorrect value/type example. Some parameters currently produce a visible pixture error block, while others are normalized silently and do not hard-fail yet.
+
+### Parameters That Currently Produce Rendered Failures
+
+| Parameter | Incorrect value/type example | Rendered failure example |
+|---|---|---|
+| paths / path | Missing entirely | Missing paths |
+| path / src (per image) | Image record without path or src | Image record with missing path/src |
+| caption | Length does not match image count | caption length mismatch |
+| caption-valign | Unsupported value (middle) | Invalid caption-valign |
+| caption-halign | Unsupported value (middle) | Invalid caption-halign |
+| layout | Unsupported value (unknown-layout) | Invalid layout |
+| link | List length is not 1 and not image count | link length mismatch |
+| link (per-image booleans) | Mixed true and false across images | Mixed per-image boolean link values |
+| caption-lightbox | List length is not 1 and not image count | caption-lightbox length mismatch |
+
+### Parameters That Currently Normalize Silently (No Hard Failure)
+
+```yaml
+# h (bad type/value)
+
+h: true
+
+# w (bad type/value)
+
+w: false
+
+# fit (unsupported string; passed through to CSS object-fit)
+
+fit: "not-a-fit-value"
+
+# position (unsupported string; passed through to CSS object-position)
+
+position: "not-a-position-value"
+
+# gap (non-CSS token)
+
+gap: "abc"
+
+# border-radius (non-CSS token)
+
+border-radius: "abc"
+
+# shuffle (non-boolean string; currently coerces to default false)
+
+shuffle: "maybe"
+
+# carousel (wrong type)
+
+carousel: "should-be-object"
+
+# lightbox (wrong type)
+
+lightbox: "should-be-object"
+
+# width / height (non-CSS values)
+
+width: "abc"
+height: true
+
+# element-id (non-string)
+
+element-id: 12345
+```

@@ -4,6 +4,7 @@
 
 local deps_added = false
 local gallery_counter = 0
+local ERROR_BOX_STYLE = "padding: 0.75rem 1rem; border: 1px solid #f5c6cb; border-radius: 6px; color: #721c24; background: #f8d7da;"
 local caption_valigns = { none = true, top = true, center = true, bottom = true, below = true }
 local caption_haligns = { left = true, center = true, right = true }
 local layouts = {
@@ -16,6 +17,7 @@ local layouts = {
   justified = true,
   rhombus = true,
   hexagon = true,
+  carousel = true,
 }
 
 local function escape_html_attr(s)
@@ -39,6 +41,12 @@ local function add_deps()
     stylesheets = { "assets/glightbox.min.css" },
   })
   quarto.doc.add_html_dependency({
+    name = "glider",
+    version = "1.7.4",
+    scripts = { "assets/glider.js" },
+    stylesheets = { "assets/glider.css" },
+  })
+  quarto.doc.add_html_dependency({
     name = "pixgallery",
     version = "1.0.0",
     scripts = { "assets/pixgallery.js" },
@@ -56,6 +64,47 @@ local function stringify(val)
   return pandoc.utils.stringify(val)
 end
 
+local function get_kwarg(kwargs, key)
+  if kwargs == nil then return nil end
+  local val = kwargs[key]
+  if val == nil then return nil end
+  local s = stringify(val)
+  if s == nil or s == "" then return nil end
+  s = s:gsub('^"(.*)"$', '%1'):gsub("^'(.*)'$", '%1')
+  if s == "" then return nil end
+  return s
+end
+
+local function parse_kwarg_value(s)
+  if s == nil then return nil end
+  local first = s:sub(1, 1)
+  if first == "{" or first == "[" then
+    local ok, decoded = pcall(quarto.json.decode, s)
+    if ok and decoded ~= nil then
+      return decoded
+    end
+  end
+  if s == "true" then return true end
+  if s == "false" then return false end
+  local num = tonumber(s)
+  if num then return num end
+  return s
+end
+
+local function inline_gallery_from_kwargs(kwargs)
+  local out = {}
+  local has_any = false
+  for key, _ in pairs(kwargs or {}) do
+    local s = get_kwarg(kwargs, key)
+    if s ~= nil then
+      out[key] = parse_kwarg_value(s)
+      has_any = true
+    end
+  end
+  if not has_any then return nil end
+  return out
+end
+
 local function meta_bool(val)
   if val == nil then return nil end
   if type(val) == "boolean" then return val end
@@ -69,7 +118,7 @@ end
 
 local function error_block(message)
   return pandoc.RawBlock("html",
-    '<p class="pixture-error" style="color:red;"><strong>pixture error:</strong> ' .. message .. '</p>')
+    '<div class="pixture-error" style="' .. ERROR_BOX_STYLE .. '"><strong>pixture</strong>: ' .. message .. '</div>')
 end
 
 local function is_array(tbl)
@@ -220,7 +269,7 @@ local function normalize_gallery(gallery, gallery_name)
 
   local layout = stringify(gallery.layout) or "grid"
   if not layouts[layout] then
-    return nil, "<code>layout</code> must be one of <code>grid</code>, <code>fixed</code>, <code>mosaic</code>, <code>elastic</code>, <code>masonry</code>, <code>scroll</code>, <code>justified</code>, <code>rhombus</code>, or <code>hexagon</code>"
+    return nil, "<code>layout</code> must be one of <code>grid</code>, <code>fixed</code>, <code>mosaic</code>, <code>elastic</code>, <code>masonry</code>, <code>scroll</code>, <code>justified</code>, <code>rhombus</code>, <code>hexagon</code>, or <code>carousel</code>"
   end
 
   local shuffle = meta_bool(gallery.shuffle)
@@ -288,6 +337,14 @@ local function normalize_gallery(gallery, gallery_name)
   if type(lightbox) ~= "table" or is_array(lightbox) then lightbox = {} end
   if lightbox.selector == nil then lightbox.selector = ".glightbox" end
 
+  local carousel = meta_to_plain(gallery.carousel) or {}
+  if type(carousel) ~= "table" or is_array(carousel) then carousel = {} end
+  if carousel.draggable == nil then carousel.draggable = true end
+  if carousel.scrollLock == nil then carousel.scrollLock = true end
+
+  local fit = stringify(gallery.fit) or "cover"
+  local position = stringify(gallery.position) or "center"
+
   return {
     path = paths,
     caption = has_caption and captions or {},
@@ -301,6 +358,9 @@ local function normalize_gallery(gallery, gallery_name)
     border_radius = normalize_css_value(meta_get(gallery, "border-radius", "border_radius"), "0px"),
     layout = layout,
     shuffle = shuffle,
+    fit = fit,
+    position = position,
+    carousel = carousel,
     lightbox = lightbox,
     width = normalize_css_value(gallery.width, "100%"),
     height = normalize_css_value(gallery.height, nil),
@@ -361,21 +421,34 @@ local function render_shortcode(args, kwargs, meta, raw_args, context)
     return pandoc.Null()
   end
 
-  -- Get gallery name from first positional argument
-  local gallery_name = pandoc.utils.stringify(args[1])
-  if not gallery_name or gallery_name == "" then
-    return error_block('shortcode requires a gallery name, e.g. <code>{{&lt; pixture gallery-1 &gt;}}</code>')
-  end
+  local gallery_name = stringify(args and args[1])
+  local has_inline_kwargs = kwargs ~= nil and next(kwargs) ~= nil
+  local gallery
 
-  -- Read gallery config from YAML metadata (meta.pixture.<gallery_name>)
-  local pixture_meta = meta.pixture
-  if not pixture_meta then
-    return error_block('no <code>pixture</code> key found in document metadata')
-  end
+  if has_inline_kwargs then
+    if gallery_name and gallery_name ~= "" then
+      return error_block('cannot mix YAML gallery key and inline parameters in one shortcode call; use either <code>{{&lt; pixture gallery-1 &gt;}}</code> or fully inline parameters')
+    end
+    gallery = inline_gallery_from_kwargs(kwargs)
+    if not gallery then
+      return error_block('inline shortcode call has no usable parameters')
+    end
+    gallery_name = "inline"
+  else
+    if not gallery_name or gallery_name == "" then
+      return error_block('shortcode requires either a gallery name (YAML mode) or inline parameters, e.g. <code>{{&lt; pixture gallery-1 &gt;}}</code> or <code>{{&lt; pixture path="[\"img1.jpg\",\"img2.jpg\"]" &gt;}}</code>')
+    end
 
-  local gallery = pixture_meta[gallery_name]
-  if not gallery then
-    return error_block('gallery <code>' .. escape_html_attr(gallery_name) .. '</code> not found in pixture metadata')
+    -- Read gallery config from YAML metadata (meta.pixture.<gallery_name>)
+    local pixture_meta = meta.pixture
+    if not pixture_meta then
+      return error_block('no <code>pixture</code> key found in document metadata')
+    end
+
+    gallery = pixture_meta[gallery_name]
+    if not gallery then
+      return error_block('gallery <code>' .. escape_html_attr(gallery_name) .. '</code> not found in pixture metadata')
+    end
   end
 
   add_deps()

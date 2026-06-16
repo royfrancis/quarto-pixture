@@ -44,11 +44,35 @@ Then add the shortcode where the gallery should appear:
 {{< pixture gallery-1 >}}
 ```
 
+### Fully inline shortcode
+
+All gallery settings can also be passed inline as shortcode kwargs:
+
+```markdown
+{{< pixture
+  layout="masonry"
+  h="180px"
+  gap="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='["image-1.jpg","image-2.jpg","image-3.jpg"]'
+  caption='["Night","Forest","Water"]'
+  link="true"
+  shuffle="false"
+  lightbox='{"loop":true,"selector":".glightbox"}'
+>}}
+```
+
+Use JSON strings for array/object values (for example `path`, `caption`, `link`, `caption-lightbox`, `carousel`, `lightbox`).
+
+Do not mix YAML-key mode and inline kwargs in the same shortcode call.
+
 For more examples, see the [extension docs website](https://royfrancis.github.io/quarto-pixture/) and the interactive [playground](https://royfrancis.github.io/quarto-pixture/playground.html).
 
 ## Pixture Settings
 
 These options are configured under `pixture.<gallery-key>` in YAML metadata.
+The same options are also supported as inline shortcode kwargs.
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
@@ -61,11 +85,14 @@ These options are configured under `pixture.<gallery-key>` in YAML metadata.
 | `layout` | string | `grid` | Gallery layout. See supported layouts below. |
 | `h` | CSS length | layout default | Thumbnail or row height, depending on layout. |
 | `w` | CSS length | layout default | Thumbnail or column width, depending on layout. |
+| `fit` | string | `cover` | CSS `object-fit` value used by the `carousel` layout. |
+| `position` | string | `center` | CSS `object-position` value used by the `carousel` layout. |
 | `gap` | CSS length | `5px` | Gap between images. |
 | `border-radius` | CSS length | `0px` | Image corner radius. Underscore form `border_radius` is also accepted. |
 | `link` | boolean or string array | `true` | `true` opens images in GLightbox, `false` disables links, or provide a URL list matching the number of images. |
 | `caption-lightbox` | boolean or string array | `true` | Controls lightbox captions. Use `false` to hide them or provide a custom caption list. Underscore form `caption_lightbox` is also accepted. |
 | `shuffle` | boolean | `false` | Randomizes image order when rendered. |
+| `carousel` | object | `{draggable: true, scrollLock: true}` | Options forwarded to Glider.js when using `layout: carousel`. |
 | `lightbox` | object | `{selector: ".glightbox"}` | Options forwarded to GLightbox. |
 | `width` | CSS length | `100%` | Outer gallery container width. |
 | `height` | CSS length | auto | Optional outer gallery container height. Useful when a fixed-height gallery area is needed. |
@@ -82,6 +109,7 @@ These options are configured under `pixture.<gallery-key>` in YAML metadata.
 - `scroll`
 - `rhombus`
 - `hexagon`
+- `carousel`
 
 ## Image Input Patterns
 
@@ -208,6 +236,35 @@ pixture:
 ---
 
 {{< pixture lightbox-gallery >}}
+```
+
+### Carousel options
+
+```yaml
+---
+format: html
+pixture:
+  carousel-gallery:
+    layout: carousel
+    h: "260px"
+    gap: "6px"
+    fit: cover
+    position: center
+    carousel:
+      slidesToShow: 2
+      slidesToScroll: 1
+      draggable: true
+      scrollLock: true
+    paths:
+      - path: image-1.jpg
+        caption: First slide
+      - path: image-2.jpg
+        caption: Second slide
+      - path: image-3.jpg
+        caption: Third slide
+---
+
+{{< pixture carousel-gallery >}}
 ```
 
 ## Validation and Errors

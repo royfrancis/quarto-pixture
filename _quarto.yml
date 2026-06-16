@@ -17,9 +17,6 @@ website:
       - text: Test
         aria-label: Test
         menu:
-          - href: test.qmd
-            text: Test
-            aria-label: Test
           - href: test-inline.qmd
             text: Test Inline
             aria-label: Test Inline
@@ -44,6 +41,7 @@ website:
 format:
   html:
     theme: pulse
+    css: styles.css
     toc: true
     code-overflow: wrap
     title-block-banner: true

@@ -54,6 +54,7 @@ function pixgallery_base(el, x) {
     case "rhombus":   pixgallery_rhombus(el, x);      break;
     case "scroll":    pixgallery_scroll(el, x);       break;
     case "hexagon":   pixgallery_hexagon(el, x);      break;
+    case "carousel":  pixgallery_carousel(el, x);     break;
   }
 }
 
@@ -853,6 +854,99 @@ function pixgallery_scroll(el, x) {
   }
 
   el.innerHTML = '<div class="pixgallery-gallery pixgallery-scroll" style="gap:' + gap + ';">' + newValues + '</div>';
+
+  if (link[0] === true) {
+    GLightbox(Object.assign(x.lightbox || {}));
+  }
+}
+
+/* ── carousel ───────────────────────────────────────────────────────────── */
+
+function pixgallery_carousel(el, x) {
+  var urls = x.path;
+  var src = x.path;
+  var h = x.h;
+  var caption = x.caption;
+  var captionValign = x.caption_valign;
+  var captionHalign = x.caption_halign;
+  var link = x.link;
+  var captionLightbox = x.caption_lightbox;
+  var gap = x.gap;
+  var borderRadius = x.border_radius;
+  var fit = x.fit;
+  var position = x.position;
+
+  if (typeof link[0] !== 'boolean') urls = link;
+  if (h == null) h = "400px";
+  if (gap == null) gap = "0px";
+  if (borderRadius == null) borderRadius = "0px";
+  if (fit == null || fit === "") fit = "cover";
+  if (position == null || position === "") position = "center";
+
+  var caption2;
+  if (typeof captionLightbox[0] === 'boolean') {
+    caption2 = captionLightbox[0] === true ? caption : new Array(1).fill("");
+  } else {
+    caption2 = captionLightbox;
+  }
+
+  var buttonLeft = '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 477.175 477.175" xml:space="preserve"><defs><filter id="thicken"><feMorphology operator="dilate" radius="0.5"/></filter></defs><g filter="url(#thicken)"><path d="M145.188,238.575l215.5-215.5c5.3-5.3,5.3-13.8,0-19.1s-13.8-5.3-19.1,0l-225.1,225.1c-5.3,5.3-5.3,13.8,0,19.1l225.1,225c2.6,2.6,6.1,4,9.5,4s6.9-1.3,9.5-4c5.3-5.3,5.3-13.8,0-19.1L145.188,238.575z"></path></g></svg>';
+  var buttonRight = '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 477.175 477.175" xml:space="preserve"><defs><filter id="thicken2"><feMorphology operator="dilate" radius="0.5"/></filter></defs><g filter="url(#thicken2)"><path d="M360.731,229.075l-225.1-225.1c-5.3-5.3-13.8-5.3-19.1,0s-5.3,13.8,0,19.1l215.5,215.5l-215.5,215.5c-5.3,5.3-5.3,13.8,0,19.1c2.6,2.6,6.1,4,9.5,4c3.4,0,6.9-1.3,9.5-4l225.1-225.1C365.931,242.875,365.931,234.275,360.731,229.075z"></path></g></svg>';
+
+  var temp;
+  if (caption.length === 0 || captionValign === "none" || captionValign === "below") {
+    temp = '<div id="pixcarousel-{id}-child" class="pixcarousel-child"><a href="{url}" class="glightbox" data-gallery="{id}" data-description="{caption2}"><img class="pixcarousel-image" style="height:{h};padding-right:{gap};padding-left:{gap};object-fit:{fit};-o-object-fit:{fit};object-position:{position};" src="{src}"></a></div>';
+  } else if (captionValign === "top") {
+    temp = '<div id="pixcarousel-{id}-child" class="pixcarousel-child pixcarousel-child-over"><a href="{url}" class="glightbox" data-gallery="{id}" data-description="{caption2}"><img class="pixcarousel-image" style="height:{h};padding-right:{gap};padding-left:{gap};object-fit:{fit};-o-object-fit:{fit};object-position:{position};" src="{src}"></a><div class="pixcarousel-caption pixcarousel-caption-top" style="text-align:{captionHalign};margin-right:{gap};margin-left:{gap};">{caption}</div></div>';
+  } else if (captionValign === "center") {
+    temp = '<div id="pixcarousel-{id}-child" class="pixcarousel-child pixcarousel-child-over"><a href="{url}" class="glightbox" data-gallery="{id}" data-description="{caption2}"><img class="pixcarousel-image" style="height:{h};padding-right:{gap};padding-left:{gap};object-fit:{fit};-o-object-fit:{fit};object-position:{position};" src="{src}"></a><div class="pixcarousel-caption pixcarousel-caption-center" style="text-align:{captionHalign};margin-right:{gap};margin-left:{gap};">{caption}</div></div>';
+  } else {
+    temp = '<div id="pixcarousel-{id}-child" class="pixcarousel-child pixcarousel-child-over"><a href="{url}" class="glightbox" data-gallery="{id}" data-description="{caption2}"><img class="pixcarousel-image" style="height:{h};padding-right:{gap};padding-left:{gap};object-fit:{fit};-o-object-fit:{fit};object-position:{position};" src="{src}"></a><div class="pixcarousel-caption pixcarousel-caption-bottom" style="text-align:{captionHalign};margin-right:{gap};margin-left:{gap};">{caption}</div></div>';
+  }
+
+  var newValues = '', limitItem = src.length;
+  for (var i = 0; i < limitItem; ++i) {
+    var newValue = temp.replace(/\{id\}/g, el.id).replace(/\{src\}/g, src[i]).replace(/\{h\}/g, h).replace(/\{gap\}/g, gap).replace(/\{fit\}/g, fit).replace(/\{position\}/g, position);
+
+    if (typeof link[0] !== 'boolean') {
+      newValue = newValue.replace('class="glightbox"', 'target="_blank"');
+    } else if (typeof link[0] == 'boolean' && link[0] === false) {
+      newValue = newValue.replace('href="{url}"', 'class="disabled"').replace('class="glightbox"', '');
+    }
+
+    if (caption.length !== 0) {
+      var c = (caption[i] === null || caption[i] === undefined) ? "" : caption[i];
+      newValue = newValue.replace(/\{caption\}/g, escapeHtml(c)).replace(/\{captionHalign\}/g, captionHalign);
+    }
+
+    if (caption2.length !== 0) {
+      var c2 = (caption2[i] === null || caption2[i] === undefined) ? "" : caption2[i];
+      newValue = newValue.replace(/\{caption2\}/g, escapeHtml(c2));
+    } else {
+      newValue = newValue.replace('data-description="{caption2}"', '');
+    }
+
+    newValues += newValue.replace(/\{url\}/g, urls[i]);
+  }
+
+  var html = '';
+  html += '<div class="pixcarousel glider-contain">';
+  html += '<div id="pixcarousel-' + el.id + '" class="glider" style="border-radius:' + borderRadius + ';">' + newValues + '</div>';
+  html += '<div class="pixcarousel-controls">';
+  html += '<button aria-label="Previous" id="pixcarousel-' + el.id + '-glider-prev" class="glider-prev">' + buttonLeft + '</button>';
+  html += '<div role="tablist" id="pixcarousel-' + el.id + '-dots" class="dots"></div>';
+  html += '<button aria-label="Next" id="pixcarousel-' + el.id + '-glider-next" class="glider-next">' + buttonRight + '</button>';
+  html += '</div></div>';
+  el.innerHTML = html;
+
+  var carouselDefault = Object.assign({}, x.carousel || {});
+  carouselDefault.dots = '#pixcarousel-' + el.id + '-dots';
+  carouselDefault.arrows = {
+    prev: '#pixcarousel-' + el.id + '-glider-prev',
+    next: '#pixcarousel-' + el.id + '-glider-next'
+  };
+
+  new Glider(document.querySelector('#pixcarousel-' + el.id + '.glider'), carouselDefault);
 
   if (link[0] === true) {
     GLightbox(Object.assign(x.lightbox || {}));

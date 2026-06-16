@@ -1,7 +1,6 @@
 ---
 title: pixture
-subtitle: "Image gallery widget for Quarto"
-description: "A Quarto extension to create responsive image galleries for HTML documents."
+subtitle: "Image Gallery Widget for Quarto"
 format: html
 ---
 
@@ -9,12 +8,16 @@ format: html
 
 **pixture** is a Quarto shortcode extension for adding responsive image galleries to HTML documents. Configure a gallery in YAML metadata, then render it anywhere in your document with a shortcode.
 
-- Multiple layouts, including grid, fixed, mosaic, masonry, justified, elastic, scroll, rhombus, and hexagon
+- Multiple layouts, including grid, fixed, mosaic, masonry, justified, elastic, scroll, rhombus, hexagon, and carousel
 - Thumbnail captions with top, center, bottom, below, or hidden placement
 - Optional GLightbox support for clickable full-size images
 - Per-image or gallery-level captions, links, and lightbox captions
 - YAML metadata configuration with a simple `{{{< pixture gallery-name >}}}` shortcode
 - HTML output for Quarto documents and websites
+
+::: {.callout-tip}
+For pixture R package with same functionality, go [here](https://github.com/royfrancis/pixture).
+:::
 
 ## Quick Start
 

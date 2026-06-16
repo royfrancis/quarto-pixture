@@ -1,0 +1,99 @@
+:root {
+  --pixture-main-gradient: linear-gradient(
+    90deg,
+    hsl(221deg 79% 9%) 0%,
+    hsl(214deg 77% 13%) 5%,
+    hsl(210deg 74% 16%) 11%,
+    hsl(206deg 74% 19%) 20%,
+    hsl(264deg 34% 31%) 31%,
+    hsl(327deg 62% 32%) 43%,
+    hsl(357deg 68% 38%) 56%,
+    hsl(5deg 63% 46%) 67%,
+    hsl(12deg 74% 53%) 78%,
+    hsl(17deg 99% 60%) 86%,
+    hsl(30deg 100% 58%) 93%,
+    hsl(41deg 100% 58%) 98%,
+    hsl(52deg 95% 61%) 100%
+  );
+  --pixture-dropdown-gradient: linear-gradient(
+    115deg,
+    hsl(221deg 79% 9%) 0%,
+    hsl(217deg 79% 10%) 7%,
+    hsl(215deg 78% 12%) 16%,
+    hsl(214deg 77% 13%) 28%,
+    hsl(212deg 76% 14%) 41%,
+    hsl(211deg 75% 15%) 55%,
+    hsl(210deg 74% 16%) 69%,
+    hsl(208deg 74% 17%) 82%,
+    hsl(207deg 74% 18%) 92%,
+    hsl(206deg 74% 19%) 100%
+  );
+  --pixture-contrast-text: #fff;
+  --pixture-hover-dim: brightness(80%);
+}
+
+/* Navbar colors matched to pixture pkgdown site */
+
+.navbar {
+  border-color: transparent;
+  background: var(--pixture-main-gradient);
+}
+
+.navbar .navbar-brand,
+.navbar .navbar-nav .nav-link,
+.navbar .navbar-nav .dropdown-toggle,
+.navbar .quarto-navbar-tools a,
+.navbar .quarto-navbar-tools a i,
+.navbar .navbar-toggler {
+  color: var(--pixture-contrast-text);
+}
+
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus,
+.navbar .navbar-nav .dropdown-toggle:hover,
+.navbar .navbar-nav .dropdown-toggle:focus,
+.navbar .quarto-navbar-tools a:hover,
+.navbar .quarto-navbar-tools a:focus {
+  color: var(--pixture-contrast-text);
+  filter: var(--pixture-hover-dim);
+}
+
+.navbar .dropdown-menu {
+  background-image: var(--pixture-dropdown-gradient);
+}
+
+.navbar .dropdown-menu .dropdown-item,
+.navbar .dropdown-menu .dropdown-item:visited {
+  color: var(--pixture-contrast-text);
+  background-color: transparent;
+}
+
+.navbar .dropdown-menu .dropdown-item:hover,
+.navbar .dropdown-menu .dropdown-item:focus,
+.navbar .dropdown-menu .dropdown-item.active,
+.navbar .dropdown-menu .dropdown-item:active {
+  color: var(--pixture-contrast-text);
+  background-color: transparent;
+  filter: var(--pixture-hover-dim);
+}
+
+/* Title block banner colors matched to pixture pkgdown site */
+
+.quarto-title-banner {
+  background: var(--pixture-main-gradient);
+}
+
+.quarto-title-banner,
+.quarto-title-banner .title,
+.quarto-title-banner .subtitle,
+.quarto-title-banner .description,
+.quarto-title-banner a,
+.quarto-title-banner a:visited {
+  color: var(--pixture-contrast-text);
+}
+
+.quarto-title-banner a:hover,
+.quarto-title-banner a:focus {
+  color: var(--pixture-contrast-text);
+  filter: var(--pixture-hover-dim);
+}
