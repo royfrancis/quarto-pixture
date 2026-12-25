@@ -1,0 +1,982 @@
+---
+title: "Test"
+subtitle: "RevealJS"
+format:
+  revealjs:
+    theme: simple
+    css: styles.css
+    slide-number: true
+    controls: true
+    progress: true
+    hash: true
+pixture:
+  _base: &base
+    layout: grid
+    h: "120px"
+    w: "170px"
+    gap: "8px"
+    border-radius: "8px"
+    caption-valign: below
+    caption-halign: center
+    fit: cover
+    position: center
+    carousel:
+      slidesToShow: 1
+      slidesToScroll: 1
+      draggable: true
+      scrollLock: true
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "Forest"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "Water"
+      - path: "images/pexels-photo-4932184.jpg"
+        caption: "Palms"
+      - path: "images/pexels-photo-4210900.jpg"
+        caption: "Flowers"
+      - path: "images/pexels-photo-3126574.jpg"
+        caption: "Field"
+  _carousel_base: &carousel_base
+    <<: *base
+    layout: carousel
+    h: "240px"
+    gap: "6px"
+    border-radius: "10px"
+    caption-valign: bottom
+    paths:
+      - path: "images/pexels-photo-4210900.jpg"
+        caption: "Flowers"
+      - path: "images/pexels-photo-3126574.jpg"
+        caption: "Field"
+      - path: "images/pexels-photo-4932184.jpg"
+        caption: "Sunset"
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "Forest"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "Water"
+
+  layout-grid:
+    <<: *base
+    layout: grid
+  layout-fixed:
+    <<: *base
+    layout: fixed
+  layout-mosaic:
+    <<: *base
+    layout: mosaic
+    w: "130px"
+  layout-masonry:
+    <<: *base
+    layout: masonry
+  layout-justified:
+    <<: *base
+    layout: justified
+  layout-elastic:
+    <<: *base
+    layout: elastic
+    h: "170px"
+  layout-scroll:
+    <<: *base
+    layout: scroll
+  layout-rhombus:
+    <<: *base
+    layout: rhombus
+    h: "120px"
+    gap: "5px"
+    caption-valign: center
+  layout-hexagon:
+    <<: *base
+    layout: hexagon
+    h: "120px"
+    gap: "5px"
+    caption-valign: center
+  layout-carousel:
+    <<: *carousel_base
+
+  cap-grid-none-left:
+    <<: *base
+    caption-valign: none
+    caption-halign: left
+  cap-grid-none-center:
+    <<: *base
+    caption-valign: none
+    caption-halign: center
+  cap-grid-none-right:
+    <<: *base
+    caption-valign: none
+    caption-halign: right
+  cap-grid-top-left:
+    <<: *base
+    caption-valign: top
+    caption-halign: left
+  cap-grid-top-center:
+    <<: *base
+    caption-valign: top
+    caption-halign: center
+  cap-grid-top-right:
+    <<: *base
+    caption-valign: top
+    caption-halign: right
+  cap-grid-center-left:
+    <<: *base
+    caption-valign: center
+    caption-halign: left
+  cap-grid-center-center:
+    <<: *base
+    caption-valign: center
+    caption-halign: center
+  cap-grid-center-right:
+    <<: *base
+    caption-valign: center
+    caption-halign: right
+  cap-grid-bottom-left:
+    <<: *base
+    caption-valign: bottom
+    caption-halign: left
+  cap-grid-bottom-center:
+    <<: *base
+    caption-valign: bottom
+    caption-halign: center
+  cap-grid-bottom-right:
+    <<: *base
+    caption-valign: bottom
+    caption-halign: right
+  cap-grid-below-left:
+    <<: *base
+    caption-valign: below
+    caption-halign: left
+  cap-grid-below-center:
+    <<: *base
+    caption-valign: below
+    caption-halign: center
+  cap-grid-below-right:
+    <<: *base
+    caption-valign: below
+    caption-halign: right
+
+  link-true-light-true-shuffle-true:
+    <<: *base
+    layout: scroll
+    link: true
+    caption-lightbox: true
+    shuffle: true
+  link-true-light-true-shuffle-false:
+    <<: *base
+    layout: scroll
+    link: true
+    caption-lightbox: true
+    shuffle: false
+  link-true-light-false-shuffle-true:
+    <<: *base
+    layout: scroll
+    link: true
+    caption-lightbox: false
+    shuffle: true
+  link-true-light-false-shuffle-false:
+    <<: *base
+    layout: scroll
+    link: true
+    caption-lightbox: false
+    shuffle: false
+  link-true-light-custom-shuffle-true:
+    <<: *base
+    layout: scroll
+    link: true
+    caption-lightbox:
+      - "Lightbox night"
+      - "Lightbox forest"
+      - "Lightbox water"
+      - "Lightbox palms"
+      - "Lightbox flowers"
+      - "Lightbox field"
+    shuffle: true
+  link-true-light-custom-shuffle-false:
+    <<: *base
+    layout: scroll
+    link: true
+    caption-lightbox:
+      - "Lightbox night"
+      - "Lightbox forest"
+      - "Lightbox water"
+      - "Lightbox palms"
+      - "Lightbox flowers"
+      - "Lightbox field"
+    shuffle: false
+  link-false-light-true-shuffle-true:
+    <<: *base
+    layout: scroll
+    link: false
+    caption-lightbox: true
+    shuffle: true
+  link-false-light-true-shuffle-false:
+    <<: *base
+    layout: scroll
+    link: false
+    caption-lightbox: true
+    shuffle: false
+  link-false-light-false-shuffle-true:
+    <<: *base
+    layout: scroll
+    link: false
+    caption-lightbox: false
+    shuffle: true
+  link-false-light-false-shuffle-false:
+    <<: *base
+    layout: scroll
+    link: false
+    caption-lightbox: false
+    shuffle: false
+  link-false-light-custom-shuffle-true:
+    <<: *base
+    layout: scroll
+    link: false
+    caption-lightbox:
+      - "Lightbox night"
+      - "Lightbox forest"
+      - "Lightbox water"
+      - "Lightbox palms"
+      - "Lightbox flowers"
+      - "Lightbox field"
+    shuffle: true
+  link-false-light-custom-shuffle-false:
+    <<: *base
+    layout: scroll
+    link: false
+    caption-lightbox:
+      - "Lightbox night"
+      - "Lightbox forest"
+      - "Lightbox water"
+      - "Lightbox palms"
+      - "Lightbox flowers"
+      - "Lightbox field"
+    shuffle: false
+  link-custom-light-true-shuffle-true:
+    <<: *base
+    layout: scroll
+    link:
+      - "https://www.pexels.com/photo/572897/"
+      - "https://www.pexels.com/photo/7604425/"
+      - "https://www.pexels.com/photo/4666748/"
+      - "https://www.pexels.com/photo/4932184/"
+      - "https://www.pexels.com/photo/4210900/"
+      - "https://www.pexels.com/photo/3126574/"
+    caption-lightbox: true
+    shuffle: true
+  link-custom-light-true-shuffle-false:
+    <<: *base
+    layout: scroll
+    link:
+      - "https://www.pexels.com/photo/572897/"
+      - "https://www.pexels.com/photo/7604425/"
+      - "https://www.pexels.com/photo/4666748/"
+      - "https://www.pexels.com/photo/4932184/"
+      - "https://www.pexels.com/photo/4210900/"
+      - "https://www.pexels.com/photo/3126574/"
+    caption-lightbox: true
+    shuffle: false
+  link-custom-light-false-shuffle-true:
+    <<: *base
+    layout: scroll
+    link:
+      - "https://www.pexels.com/photo/572897/"
+      - "https://www.pexels.com/photo/7604425/"
+      - "https://www.pexels.com/photo/4666748/"
+      - "https://www.pexels.com/photo/4932184/"
+      - "https://www.pexels.com/photo/4210900/"
+      - "https://www.pexels.com/photo/3126574/"
+    caption-lightbox: false
+    shuffle: true
+  link-custom-light-false-shuffle-false:
+    <<: *base
+    layout: scroll
+    link:
+      - "https://www.pexels.com/photo/572897/"
+      - "https://www.pexels.com/photo/7604425/"
+      - "https://www.pexels.com/photo/4666748/"
+      - "https://www.pexels.com/photo/4932184/"
+      - "https://www.pexels.com/photo/4210900/"
+      - "https://www.pexels.com/photo/3126574/"
+    caption-lightbox: false
+    shuffle: false
+  link-custom-light-custom-shuffle-true:
+    <<: *base
+    layout: scroll
+    link:
+      - "https://www.pexels.com/photo/572897/"
+      - "https://www.pexels.com/photo/7604425/"
+      - "https://www.pexels.com/photo/4666748/"
+      - "https://www.pexels.com/photo/4932184/"
+      - "https://www.pexels.com/photo/4210900/"
+      - "https://www.pexels.com/photo/3126574/"
+    caption-lightbox:
+      - "Lightbox night"
+      - "Lightbox forest"
+      - "Lightbox water"
+      - "Lightbox palms"
+      - "Lightbox flowers"
+      - "Lightbox field"
+    shuffle: true
+  link-custom-light-custom-shuffle-false:
+    <<: *base
+    layout: scroll
+    link:
+      - "https://www.pexels.com/photo/572897/"
+      - "https://www.pexels.com/photo/7604425/"
+      - "https://www.pexels.com/photo/4666748/"
+      - "https://www.pexels.com/photo/4932184/"
+      - "https://www.pexels.com/photo/4210900/"
+      - "https://www.pexels.com/photo/3126574/"
+    caption-lightbox:
+      - "Lightbox night"
+      - "Lightbox forest"
+      - "Lightbox water"
+      - "Lightbox palms"
+      - "Lightbox flowers"
+      - "Lightbox field"
+    shuffle: false
+
+  carousel-fit-cover-pos-center:
+    <<: *carousel_base
+    fit: cover
+    position: center
+  carousel-fit-cover-pos-top:
+    <<: *carousel_base
+    fit: cover
+    position: top
+  carousel-fit-cover-pos-left:
+    <<: *carousel_base
+    fit: cover
+    position: left
+  carousel-fit-contain-pos-center:
+    <<: *carousel_base
+    fit: contain
+    position: center
+  carousel-fit-contain-pos-top:
+    <<: *carousel_base
+    fit: contain
+    position: top
+  carousel-fit-contain-pos-left:
+    <<: *carousel_base
+    fit: contain
+    position: left
+  carousel-fit-fill-pos-center:
+    <<: *carousel_base
+    fit: fill
+    position: center
+  carousel-fit-fill-pos-top:
+    <<: *carousel_base
+    fit: fill
+    position: top
+  carousel-fit-fill-pos-left:
+    <<: *carousel_base
+    fit: fill
+    position: left
+  carousel-options-1:
+    <<: *carousel_base
+    carousel:
+      slidesToShow: 1
+      slidesToScroll: 1
+      draggable: true
+      scrollLock: true
+  carousel-options-2:
+    <<: *carousel_base
+    carousel:
+      slidesToShow: 2
+      slidesToScroll: 2
+      draggable: false
+      scrollLock: false
+      rewind: true
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "Forest"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "Water"
+      - path: "images/pexels-photo-4932184.jpg"
+        caption: "Palms"
+      - path: "images/pexels-photo-4210900.jpg"
+        caption: "Flowers"
+      - path: "images/pexels-photo-3126574.jpg"
+        caption: "Field"
+
+  input-path-list:
+    <<: *base
+    path:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+    caption:
+      - "Night"
+      - "Forest"
+      - "Water"
+      - "Palms"
+      - "Flowers"
+      - "Field"
+  input-record-list:
+    <<: *base
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+      - src: "images/pexels-photo-7604425.jpg"
+        caption: "Forest"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "Water"
+      - src: "images/pexels-photo-4932184.jpg"
+        caption: "Palms"
+      - path: "images/pexels-photo-4210900.jpg"
+        caption: "Flowers"
+      - src: "images/pexels-photo-3126574.jpg"
+        caption: "Field"
+  input-per-image-fields:
+    <<: *base
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+        link: true
+        caption-lightbox: "Lightbox night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "Forest"
+        link: "https://www.pexels.com/photo/7604425/"
+        caption-lightbox: false
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "Water"
+        link: "https://www.pexels.com/photo/4666748/"
+        caption-lightbox: "Lightbox water"
+      - path: "images/pexels-photo-4932184.jpg"
+        caption: "Palms"
+        link: "https://www.pexels.com/photo/4932184/"
+        caption-lightbox: "Lightbox palms"
+      - path: "images/pexels-photo-4210900.jpg"
+        caption: "Flowers"
+        link: "https://www.pexels.com/photo/4210900/"
+        caption-lightbox: "Lightbox flowers"
+      - path: "images/pexels-photo-3126574.jpg"
+        caption: "Field"
+        link: "https://www.pexels.com/photo/3126574/"
+        caption-lightbox: "Lightbox field"
+  container-size-and-id:
+    <<: *base
+    layout: scroll
+    width: "95%"
+    height: "180px"
+    element-id: "pixture-reveal-custom-id"
+
+  fail-missing-paths:
+    layout: grid
+  fail-invalid-layout:
+    <<: *base
+    layout: unknown-layout
+  fail-caption-length:
+    <<: *base
+    path:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+    caption:
+      - "Only one"
+  fail-invalid-caption-valign:
+    <<: *base
+    caption-valign: middle
+  fail-invalid-caption-halign:
+    <<: *base
+    caption-halign: middle
+  fail-link-length:
+    <<: *base
+    link:
+      - "https://www.pexels.com/photo/572897/"
+      - "https://www.pexels.com/photo/7604425/"
+  fail-caption-lightbox-length:
+    <<: *base
+    caption-lightbox:
+      - "Only one"
+      - "Only two"
+  fail-image-missing-path:
+    <<: *base
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+      - caption: "Missing path field"
+      - path: "images/pexels-photo-4666748.jpg"
+      - path: "images/pexels-photo-4932184.jpg"
+      - path: "images/pexels-photo-4210900.jpg"
+      - path: "images/pexels-photo-3126574.jpg"
+  input-some-fields:
+    <<: *base
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+        caption-lightbox: "Lightbox night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "Forest"
+        link: "https://www.pexels.com/photo/7604425/"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "Water"
+        link: false
+      - path: "images/pexels-photo-4932184.jpg"
+        caption: "Palms"
+  size-rem:
+    layout: hexagon
+    h: "6rem"
+    gap: "0.5rem"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  fail-unknown-option:
+    layuot: grid
+    paths:
+      - "images/pexels-photo-572897.jpg"
+---
+
+This RevealJS deck mirrors the HTML test matrix with compact galleries that fit on slides. It covers YAML gallery keys first, then inline shortcode examples that exercise the same parser in presentation output.
+
+## 1. Layout Values
+
+## Layout: grid
+
+{{< pixture layout-grid >}}
+
+## Layout: fixed
+
+{{< pixture layout-fixed >}}
+
+## Layout: mosaic
+
+{{< pixture layout-mosaic >}}
+
+## Layout: masonry
+
+{{< pixture layout-masonry >}}
+
+## Layout: justified
+
+{{< pixture layout-justified >}}
+
+## Layout: elastic
+
+{{< pixture layout-elastic >}}
+
+## Layout: scroll
+
+{{< pixture layout-scroll >}}
+
+## Layout: rhombus
+
+{{< pixture layout-rhombus >}}
+
+## Layout: hexagon
+
+{{< pixture layout-hexagon >}}
+
+## Layout: carousel
+
+{{< pixture layout-carousel >}}
+
+## 2. Caption Align Combinations
+
+## none / left
+
+{{< pixture cap-grid-none-left >}}
+
+## none / center
+
+{{< pixture cap-grid-none-center >}}
+
+## none / right
+
+{{< pixture cap-grid-none-right >}}
+
+## top / left
+
+{{< pixture cap-grid-top-left >}}
+
+## top / center
+
+{{< pixture cap-grid-top-center >}}
+
+## top / right
+
+{{< pixture cap-grid-top-right >}}
+
+## center / left
+
+{{< pixture cap-grid-center-left >}}
+
+## center / center
+
+{{< pixture cap-grid-center-center >}}
+
+## center / right
+
+{{< pixture cap-grid-center-right >}}
+
+## bottom / left
+
+{{< pixture cap-grid-bottom-left >}}
+
+## bottom / center
+
+{{< pixture cap-grid-bottom-center >}}
+
+## bottom / right
+
+{{< pixture cap-grid-bottom-right >}}
+
+## below / left
+
+{{< pixture cap-grid-below-left >}}
+
+## below / center
+
+{{< pixture cap-grid-below-center >}}
+
+## below / right
+
+{{< pixture cap-grid-below-right >}}
+
+## 3. Link x Caption-Lightbox x Shuffle
+
+## link=true, caption-lightbox=true, shuffle=true
+
+{{< pixture link-true-light-true-shuffle-true >}}
+
+## link=true, caption-lightbox=true, shuffle=false
+
+{{< pixture link-true-light-true-shuffle-false >}}
+
+## link=true, caption-lightbox=false, shuffle=true
+
+{{< pixture link-true-light-false-shuffle-true >}}
+
+## link=true, caption-lightbox=false, shuffle=false
+
+{{< pixture link-true-light-false-shuffle-false >}}
+
+## link=true, caption-lightbox=custom, shuffle=true
+
+{{< pixture link-true-light-custom-shuffle-true >}}
+
+## link=true, caption-lightbox=custom, shuffle=false
+
+{{< pixture link-true-light-custom-shuffle-false >}}
+
+## link=false, caption-lightbox=true, shuffle=true
+
+{{< pixture link-false-light-true-shuffle-true >}}
+
+## link=false, caption-lightbox=true, shuffle=false
+
+{{< pixture link-false-light-true-shuffle-false >}}
+
+## link=false, caption-lightbox=false, shuffle=true
+
+{{< pixture link-false-light-false-shuffle-true >}}
+
+## link=false, caption-lightbox=false, shuffle=false
+
+{{< pixture link-false-light-false-shuffle-false >}}
+
+## link=false, caption-lightbox=custom, shuffle=true
+
+{{< pixture link-false-light-custom-shuffle-true >}}
+
+## link=false, caption-lightbox=custom, shuffle=false
+
+{{< pixture link-false-light-custom-shuffle-false >}}
+
+## link=custom, caption-lightbox=true, shuffle=true
+
+{{< pixture link-custom-light-true-shuffle-true >}}
+
+## link=custom, caption-lightbox=true, shuffle=false
+
+{{< pixture link-custom-light-true-shuffle-false >}}
+
+## link=custom, caption-lightbox=false, shuffle=true
+
+{{< pixture link-custom-light-false-shuffle-true >}}
+
+## link=custom, caption-lightbox=false, shuffle=false
+
+{{< pixture link-custom-light-false-shuffle-false >}}
+
+## link=custom, caption-lightbox=custom, shuffle=true
+
+{{< pixture link-custom-light-custom-shuffle-true >}}
+
+## link=custom, caption-lightbox=custom, shuffle=false
+
+{{< pixture link-custom-light-custom-shuffle-false >}}
+
+## 4. Carousel Fit x Position
+
+## fit=cover, position=center
+
+{{< pixture carousel-fit-cover-pos-center >}}
+
+## fit=cover, position=top
+
+{{< pixture carousel-fit-cover-pos-top >}}
+
+## fit=cover, position=left
+
+{{< pixture carousel-fit-cover-pos-left >}}
+
+## fit=contain, position=center
+
+{{< pixture carousel-fit-contain-pos-center >}}
+
+## fit=contain, position=top
+
+{{< pixture carousel-fit-contain-pos-top >}}
+
+## fit=contain, position=left
+
+{{< pixture carousel-fit-contain-pos-left >}}
+
+## fit=fill, position=center
+
+{{< pixture carousel-fit-fill-pos-center >}}
+
+## fit=fill, position=top
+
+{{< pixture carousel-fit-fill-pos-top >}}
+
+## fit=fill, position=left
+
+{{< pixture carousel-fit-fill-pos-left >}}
+
+## 5. Carousel Option Objects
+
+## slidesToShow=1
+
+{{< pixture carousel-options-1 >}}
+
+## slidesToShow=2, slidesToScroll=2, draggable=false, scrollLock=false
+
+{{< pixture carousel-options-2 >}}
+
+## 6. Input Forms
+
+## path + caption vectors
+
+{{< pixture input-path-list >}}
+
+## paths record list with path and src
+
+{{< pixture input-record-list >}}
+
+## Per-image link and caption-lightbox
+
+{{< pixture input-per-image-fields >}}
+
+## Links and lightbox captions on some images
+
+{{< pixture input-some-fields >}}
+
+## 7. Container Controls
+
+## width, height, and element-id
+
+{{< pixture container-size-and-id >}}
+
+## Sizes in other units
+
+{{< pixture size-rem >}}
+
+## 8. Inline Examples
+
+## Inline grid with captions
+
+{{<
+  pixture
+  layout="grid"
+  h="130px"
+  w="170px"
+  gap="8px"
+  border-radius="8px"
+  caption-valign="below"
+  caption-halign="center"
+  path='[
+    "images/pexels-photo-572897.jpg",
+    "images/pexels-photo-7604425.jpg",
+    "images/pexels-photo-4666748.jpg",
+    "images/pexels-photo-4932184.jpg",
+    "images/pexels-photo-4210900.jpg",
+    "images/pexels-photo-3126574.jpg"
+  ]'
+  caption='["Night","Forest","Water","Palms","Flowers","Field"]'
+>}}
+
+## Inline top / right caption alignment
+
+{{<
+  pixture
+  layout="grid"
+  h="130px"
+  w="170px"
+  gap="8px"
+  caption-valign="top"
+  caption-halign="right"
+  path='[
+    "images/pexels-photo-572897.jpg",
+    "images/pexels-photo-7604425.jpg",
+    "images/pexels-photo-4666748.jpg",
+    "images/pexels-photo-4932184.jpg",
+    "images/pexels-photo-4210900.jpg",
+    "images/pexels-photo-3126574.jpg"
+  ]'
+  caption='["Night","Forest","Water","Palms","Flowers","Field"]'
+>}}
+
+## Inline link and caption-lightbox arrays
+
+{{<
+  pixture
+  layout="scroll"
+  h="130px"
+  w="170px"
+  gap="8px"
+  caption-valign="below"
+  caption-halign="center"
+  shuffle="false"
+  link='["https://www.pexels.com/photo/572897/","https://www.pexels.com/photo/7604425/","https://www.pexels.com/photo/4666748/","https://www.pexels.com/photo/4932184/","https://www.pexels.com/photo/4210900/","https://www.pexels.com/photo/3126574/"]'
+  caption-lightbox='["Lightbox night","Lightbox forest","Lightbox water","Lightbox palms","Lightbox flowers","Lightbox field"]'
+  path='[
+    "images/pexels-photo-572897.jpg",
+    "images/pexels-photo-7604425.jpg",
+    "images/pexels-photo-4666748.jpg",
+    "images/pexels-photo-4932184.jpg",
+    "images/pexels-photo-4210900.jpg",
+    "images/pexels-photo-3126574.jpg"
+  ]'
+  caption='["Night","Forest","Water","Palms","Flowers","Field"]'
+>}}
+
+## Inline carousel options
+
+{{<
+  pixture
+  layout="carousel"
+  h="240px"
+  gap="6px"
+  caption-valign="bottom"
+  caption-halign="center"
+  fit="contain"
+  position="top"
+  carousel='{"slidesToShow":1,"slidesToScroll":1,"draggable":true,"scrollLock":true}'
+  path='[
+    "images/pexels-photo-4210900.jpg",
+    "images/pexels-photo-3126574.jpg",
+    "images/pexels-photo-4932184.jpg",
+    "images/pexels-photo-572897.jpg",
+    "images/pexels-photo-7604425.jpg",
+    "images/pexels-photo-4666748.jpg"
+  ]'
+  caption='["Flowers","Field","Sunset","Night","Forest","Water"]'
+>}}
+
+## Inline paths records with src alias
+
+{{<
+  pixture
+  layout="grid"
+  h="130px"
+  w="170px"
+  gap="8px"
+  caption-valign="below"
+  paths='[
+    {"path":"images/pexels-photo-572897.jpg","caption":"Night"},
+    {"src":"images/pexels-photo-7604425.jpg","caption":"Forest"},
+    {"path":"images/pexels-photo-4666748.jpg","caption":"Water"},
+    {"src":"images/pexels-photo-4932184.jpg","caption":"Palms"},
+    {"path":"images/pexels-photo-4210900.jpg","caption":"Flowers"},
+    {"src":"images/pexels-photo-3126574.jpg","caption":"Field"}
+  ]'
+>}}
+
+## Inline container controls
+
+{{<
+  pixture
+  layout="scroll"
+  h="130px"
+  w="170px"
+  width="95%"
+  height="180px"
+  element-id="pixture-reveal-inline-custom-id"
+  path='[
+    "images/pexels-photo-572897.jpg",
+    "images/pexels-photo-7604425.jpg",
+    "images/pexels-photo-4666748.jpg",
+    "images/pexels-photo-4932184.jpg",
+    "images/pexels-photo-4210900.jpg",
+    "images/pexels-photo-3126574.jpg"
+  ]'
+>}}
+
+## 9. Failures (Expected Error Blocks)
+
+## Missing paths
+
+{{< pixture fail-missing-paths >}}
+
+## Invalid layout
+
+{{< pixture fail-invalid-layout >}}
+
+## caption length mismatch
+
+{{< pixture fail-caption-length >}}
+
+## Invalid caption-valign
+
+{{< pixture fail-invalid-caption-valign >}}
+
+## Invalid caption-halign
+
+{{< pixture fail-invalid-caption-halign >}}
+
+## link length mismatch
+
+{{< pixture fail-link-length >}}
+
+## caption-lightbox length mismatch
+
+{{< pixture fail-caption-lightbox-length >}}
+
+## Image record with missing path/src
+
+{{< pixture fail-image-missing-path >}}
+
+## Unknown option
+
+{{< pixture fail-unknown-option >}}
+
+## Inline invalid layout
+
+{{<
+  pixture
+  layout="unknown-layout"
+  path='[
+    "images/pexels-photo-572897.jpg",
+    "images/pexels-photo-7604425.jpg",
+    "images/pexels-photo-4666748.jpg",
+    "images/pexels-photo-4932184.jpg",
+    "images/pexels-photo-4210900.jpg",
+    "images/pexels-photo-3126574.jpg"
+  ]'
+>}}

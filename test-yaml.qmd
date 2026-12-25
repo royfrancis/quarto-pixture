@@ -6,6 +6,8 @@ format:
     toc: true
     number-sections: true
     page-layout: full
+  typst: default
+  docx: default
 pixture:
   layout-grid:
     layout: "grid"
@@ -23,22 +25,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   layout-fixed:
     layout: "fixed"
     h: "170px"
@@ -55,22 +53,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   layout-mosaic:
     layout: "mosaic"
     h: "170px"
@@ -87,22 +81,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   layout-masonry:
     layout: "masonry"
     h: "170px"
@@ -119,22 +109,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   layout-justified:
     layout: "justified"
     h: "170px"
@@ -151,22 +137,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   layout-elastic:
     layout: "elastic"
     h: "170px"
@@ -183,22 +165,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   layout-scroll:
     layout: "scroll"
     h: "170px"
@@ -215,22 +193,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   layout-rhombus:
     layout: "rhombus"
     h: "170px"
@@ -247,22 +221,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   layout-hexagon:
     layout: "hexagon"
     h: "170px"
@@ -279,22 +249,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   layout-carousel:
     layout: "carousel"
     h: "170px"
@@ -311,22 +277,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-none-left:
     layout: "grid"
     h: "160px"
@@ -336,22 +298,18 @@ pixture:
     caption-valign: "none"
     caption-halign: "left"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-none-center:
     layout: "grid"
     h: "160px"
@@ -361,22 +319,18 @@ pixture:
     caption-valign: "none"
     caption-halign: "center"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-none-right:
     layout: "grid"
     h: "160px"
@@ -386,22 +340,18 @@ pixture:
     caption-valign: "none"
     caption-halign: "right"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-top-left:
     layout: "grid"
     h: "160px"
@@ -411,22 +361,18 @@ pixture:
     caption-valign: "top"
     caption-halign: "left"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-top-center:
     layout: "grid"
     h: "160px"
@@ -436,22 +382,18 @@ pixture:
     caption-valign: "top"
     caption-halign: "center"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-top-right:
     layout: "grid"
     h: "160px"
@@ -461,22 +403,18 @@ pixture:
     caption-valign: "top"
     caption-halign: "right"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-center-left:
     layout: "grid"
     h: "160px"
@@ -486,22 +424,18 @@ pixture:
     caption-valign: "center"
     caption-halign: "left"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-center-center:
     layout: "grid"
     h: "160px"
@@ -511,22 +445,18 @@ pixture:
     caption-valign: "center"
     caption-halign: "center"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-center-right:
     layout: "grid"
     h: "160px"
@@ -536,22 +466,18 @@ pixture:
     caption-valign: "center"
     caption-halign: "right"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-bottom-left:
     layout: "grid"
     h: "160px"
@@ -561,22 +487,18 @@ pixture:
     caption-valign: "bottom"
     caption-halign: "left"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-bottom-center:
     layout: "grid"
     h: "160px"
@@ -586,22 +508,18 @@ pixture:
     caption-valign: "bottom"
     caption-halign: "center"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-bottom-right:
     layout: "grid"
     h: "160px"
@@ -611,22 +529,18 @@ pixture:
     caption-valign: "bottom"
     caption-halign: "right"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-below-left:
     layout: "grid"
     h: "160px"
@@ -636,22 +550,18 @@ pixture:
     caption-valign: "below"
     caption-halign: "left"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-below-center:
     layout: "grid"
     h: "160px"
@@ -661,22 +571,18 @@ pixture:
     caption-valign: "below"
     caption-halign: "center"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   cap-grid-below-right:
     layout: "grid"
     h: "160px"
@@ -686,22 +592,18 @@ pixture:
     caption-valign: "below"
     caption-halign: "right"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-true-light-true-shuffle-true:
     layout: "scroll"
     h: "165px"
@@ -714,22 +616,18 @@ pixture:
     link: true
     caption-lightbox: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-true-light-true-shuffle-false:
     layout: "scroll"
     h: "165px"
@@ -742,22 +640,18 @@ pixture:
     link: true
     caption-lightbox: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-true-light-false-shuffle-true:
     layout: "scroll"
     h: "165px"
@@ -770,22 +664,18 @@ pixture:
     link: true
     caption-lightbox: false
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-true-light-false-shuffle-false:
     layout: "scroll"
     h: "165px"
@@ -798,22 +688,18 @@ pixture:
     link: true
     caption-lightbox: false
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-true-light-custom-shuffle-true:
     layout: "scroll"
     h: "165px"
@@ -831,25 +717,19 @@ pixture:
       - "Lightbox palms"
       - "Lightbox flowers"
       - "Lightbox field"
-      - "Lightbox sunset"
-      - "Lightbox mountain"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-true-light-custom-shuffle-false:
     layout: "scroll"
     h: "165px"
@@ -867,25 +747,19 @@ pixture:
       - "Lightbox palms"
       - "Lightbox flowers"
       - "Lightbox field"
-      - "Lightbox sunset"
-      - "Lightbox mountain"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-false-light-true-shuffle-true:
     layout: "scroll"
     h: "165px"
@@ -898,22 +772,18 @@ pixture:
     link: false
     caption-lightbox: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-false-light-true-shuffle-false:
     layout: "scroll"
     h: "165px"
@@ -926,22 +796,18 @@ pixture:
     link: false
     caption-lightbox: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-false-light-false-shuffle-true:
     layout: "scroll"
     h: "165px"
@@ -954,22 +820,18 @@ pixture:
     link: false
     caption-lightbox: false
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-false-light-false-shuffle-false:
     layout: "scroll"
     h: "165px"
@@ -982,22 +844,18 @@ pixture:
     link: false
     caption-lightbox: false
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-false-light-custom-shuffle-true:
     layout: "scroll"
     h: "165px"
@@ -1015,25 +873,19 @@ pixture:
       - "Lightbox palms"
       - "Lightbox flowers"
       - "Lightbox field"
-      - "Lightbox sunset"
-      - "Lightbox mountain"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-false-light-custom-shuffle-false:
     layout: "scroll"
     h: "165px"
@@ -1051,25 +903,19 @@ pixture:
       - "Lightbox palms"
       - "Lightbox flowers"
       - "Lightbox field"
-      - "Lightbox sunset"
-      - "Lightbox mountain"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-custom-light-true-shuffle-true:
     layout: "scroll"
     h: "165px"
@@ -1086,26 +932,20 @@ pixture:
       - "https://www.pexels.com/photo/4932184/"
       - "https://www.pexels.com/photo/4210900/"
       - "https://www.pexels.com/photo/3126574/"
-      - "https://www.pexels.com/photo/167699/"
-      - "https://www.pexels.com/photo/1376201/"
     caption-lightbox: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-custom-light-true-shuffle-false:
     layout: "scroll"
     h: "165px"
@@ -1122,26 +962,20 @@ pixture:
       - "https://www.pexels.com/photo/4932184/"
       - "https://www.pexels.com/photo/4210900/"
       - "https://www.pexels.com/photo/3126574/"
-      - "https://www.pexels.com/photo/167699/"
-      - "https://www.pexels.com/photo/1376201/"
     caption-lightbox: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-custom-light-false-shuffle-true:
     layout: "scroll"
     h: "165px"
@@ -1158,26 +992,20 @@ pixture:
       - "https://www.pexels.com/photo/4932184/"
       - "https://www.pexels.com/photo/4210900/"
       - "https://www.pexels.com/photo/3126574/"
-      - "https://www.pexels.com/photo/167699/"
-      - "https://www.pexels.com/photo/1376201/"
     caption-lightbox: false
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-custom-light-false-shuffle-false:
     layout: "scroll"
     h: "165px"
@@ -1194,26 +1022,20 @@ pixture:
       - "https://www.pexels.com/photo/4932184/"
       - "https://www.pexels.com/photo/4210900/"
       - "https://www.pexels.com/photo/3126574/"
-      - "https://www.pexels.com/photo/167699/"
-      - "https://www.pexels.com/photo/1376201/"
     caption-lightbox: false
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-custom-light-custom-shuffle-true:
     layout: "scroll"
     h: "165px"
@@ -1230,8 +1052,6 @@ pixture:
       - "https://www.pexels.com/photo/4932184/"
       - "https://www.pexels.com/photo/4210900/"
       - "https://www.pexels.com/photo/3126574/"
-      - "https://www.pexels.com/photo/167699/"
-      - "https://www.pexels.com/photo/1376201/"
     caption-lightbox:
       - "Lightbox night"
       - "Lightbox forest"
@@ -1239,25 +1059,19 @@ pixture:
       - "Lightbox palms"
       - "Lightbox flowers"
       - "Lightbox field"
-      - "Lightbox sunset"
-      - "Lightbox mountain"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   link-custom-light-custom-shuffle-false:
     layout: "scroll"
     h: "165px"
@@ -1274,8 +1088,6 @@ pixture:
       - "https://www.pexels.com/photo/4932184/"
       - "https://www.pexels.com/photo/4210900/"
       - "https://www.pexels.com/photo/3126574/"
-      - "https://www.pexels.com/photo/167699/"
-      - "https://www.pexels.com/photo/1376201/"
     caption-lightbox:
       - "Lightbox night"
       - "Lightbox forest"
@@ -1283,25 +1095,19 @@ pixture:
       - "Lightbox palms"
       - "Lightbox flowers"
       - "Lightbox field"
-      - "Lightbox sunset"
-      - "Lightbox mountain"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   carousel-fit-cover-pos-center:
     layout: "carousel"
     h: "250px"
@@ -1317,32 +1123,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   carousel-fit-cover-pos-top:
     layout: "carousel"
     h: "250px"
@@ -1358,32 +1150,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   carousel-fit-cover-pos-left:
     layout: "carousel"
     h: "250px"
@@ -1399,32 +1177,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   carousel-fit-contain-pos-center:
     layout: "carousel"
     h: "250px"
@@ -1440,32 +1204,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   carousel-fit-contain-pos-top:
     layout: "carousel"
     h: "250px"
@@ -1481,32 +1231,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   carousel-fit-contain-pos-left:
     layout: "carousel"
     h: "250px"
@@ -1522,32 +1258,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   carousel-fit-fill-pos-center:
     layout: "carousel"
     h: "250px"
@@ -1563,32 +1285,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   carousel-fit-fill-pos-top:
     layout: "carousel"
     h: "250px"
@@ -1604,32 +1312,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   carousel-fit-fill-pos-left:
     layout: "carousel"
     h: "250px"
@@ -1645,32 +1339,18 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
   carousel-options-1:
     layout: "carousel"
     h: "250px"
@@ -1683,22 +1363,55 @@ pixture:
       draggable: true
       scrollLock: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
+  carousel-options-3:
+    layout: "carousel"
+    h: "250px"
+    carousel:
+      draggable: false
+    lightbox:
+      loop: true
+    paths:
+      - images/pexels-photo-572897.jpg
+      - images/pexels-photo-7604425.jpg
+      - images/pexels-photo-4666748.jpg
+  carousel-options-4:
+    layout: "carousel"
+    h: "250px"
+    carousel:
+      slidesToShow: auto
+      itemWidth: 200
+    paths:
+      - images/pexels-photo-572897.jpg
+      - images/pexels-photo-7604425.jpg
+      - images/pexels-photo-4666748.jpg
+      - images/pexels-photo-4932184.jpg
+      - images/pexels-photo-4210900.jpg
+      - images/pexels-photo-3126574.jpg
+  carousel-options-5:
+    layout: "carousel"
+    h: "250px"
+    carousel:
+      responsive:
+        - breakpoint: 700
+          settings:
+            slidesToShow: 3
+    paths:
+      - images/pexels-photo-572897.jpg
+      - images/pexels-photo-7604425.jpg
+      - images/pexels-photo-4666748.jpg
+      - images/pexels-photo-4932184.jpg
   carousel-options-2:
     layout: "carousel"
     h: "250px"
@@ -1712,44 +1425,28 @@ pixture:
       scrollLock: false
       rewind: true
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
 
   input-path-list:
     layout: "grid"
     path:
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
     caption:
       - "Night"
       - "Forest"
@@ -1757,65 +1454,51 @@ pixture:
       - "Palms"
       - "Flowers"
       - "Field"
-      - "Sunset"
-      - "Mountain"
 
   input-record-list:
     layout: "grid"
     caption-valign: "below"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
-      - src: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - src: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
-      - src: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - src: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
-      - src: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - src: "images/pexels-photo-3126574.jpg"
         caption: "Field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-      - src: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
 
   input-per-image-fields:
     layout: "grid"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
         caption: "Night"
         link: true
         caption-lightbox: "Lightbox night"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-7604425.jpg"
         caption: "Forest"
         link: "https://www.pexels.com/photo/7604425/"
         caption-lightbox: false
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4666748.jpg"
         caption: "Water"
         link: "https://www.pexels.com/photo/4666748/"
         caption-lightbox: "Lightbox water"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4932184.jpg"
         caption: "Palms"
         link: "https://www.pexels.com/photo/4932184/"
         caption-lightbox: "Lightbox palms"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
         caption: "Flowers"
         link: "https://www.pexels.com/photo/4210900/"
         caption-lightbox: "Lightbox flowers"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-3126574.jpg"
         caption: "Field"
         link: "https://www.pexels.com/photo/3126574/"
         caption-lightbox: "Lightbox field"
-      - path: "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Sunset"
-        link: "https://www.pexels.com/photo/572897/"
-        caption-lightbox: "Lightbox sunset"
-      - path: "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Mountain"
-        link: "https://www.pexels.com/photo/7604425/"
-        caption-lightbox: "Lightbox mountain"
 
   container-size-and-id:
     layout: "scroll"
@@ -1825,128 +1508,538 @@ pixture:
     height: "220px"
     element-id: "pixture-test-custom-id"
     paths:
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
 
   fail-missing-paths:
     layout: "grid"
   fail-invalid-layout:
     layout: "unknown-layout"
     paths:
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
   fail-caption-length:
     layout: "grid"
     path:
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
     caption:
       - "Only one"
   fail-invalid-caption-valign:
     layout: "grid"
     caption-valign: "middle"
     paths:
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  fail-invalid-slides:
+    layout: carousel
+    paths:
+      - images/pexels-photo-572897.jpg
+    carousel:
+      slidesToShow: 0
+  fail-infinite-slides:
+    layout: "carousel"
+    carousel:
+      slidesToShow: 1e999
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+  fail-missing-item-width:
+    layout: carousel
+    paths:
+      - images/pexels-photo-572897.jpg
+    carousel:
+      slidesToShow: auto
+  fail-negative-size:
+    h: "-50px"
+    paths:
+      - images/pexels-photo-572897.jpg
+  fail-size-values:
+    h: "100px 200px"
+    paths:
+      - images/pexels-photo-572897.jpg
+  fail-size-space:
+    w: "50 %"
+    paths:
+      - images/pexels-photo-572897.jpg
+  fail-carousel-flag:
+    layout: "carousel"
+    carousel:
+      draggable: maybe
+    paths:
+      - images/pexels-photo-572897.jpg
+  fail-invalid-responsive:
+    layout: carousel
+    paths:
+      - images/pexels-photo-572897.jpg
+    carousel:
+      responsive:
+        breakpoint: 700
+        settings:
+          slidesToShow: 2
   fail-invalid-caption-halign:
     layout: "grid"
     caption-halign: "middle"
     paths:
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
   fail-link-length:
     layout: "grid"
     link:
-      - "https://www.pexels.com/photo/167699/"
-      - "https://www.pexels.com/photo/1376201/"
+      - "https://www.pexels.com/photo/572897/"
+      - "https://www.pexels.com/photo/7604425/"
     paths:
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
   fail-caption-lightbox-length:
     layout: "grid"
     caption-lightbox:
       - "Only one"
     paths:
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - "https://images.pexels.com/photos/1376201/pexels-photo-1376201.jpeg?auto=compress&cs=tinysrgb&w=900"
-  fail-mixed-per-image-link-bool:
-    layout: "grid"
-    paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
-        link: true
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
-        link: false
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
-        link: true
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
-        link: true
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-        link: true
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-        link: true
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
-        link: true
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
-        link: true
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
   fail-image-missing-path:
     layout: "grid"
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - path: "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-572897.jpg"
+      - path: "images/pexels-photo-7604425.jpg"
+      - path: "images/pexels-photo-4666748.jpg"
+      - path: "images/pexels-photo-4932184.jpg"
       - caption: "Missing path field"
-      - path: "https://images.pexels.com/photos/4210900/pexels-photo-4210900.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - path: "https://images.pexels.com/photos/3126574/pexels-photo-3126574.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - path: "images/pexels-photo-4210900.jpg"
+  fail-empty-paths:
+    paths: []
+  fail-unknown-option:
+    layuot: "grid"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+  fail-unknown-image-option:
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        captoin: "Night"
+
+  input-some-fields:
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+        caption-lightbox: "Lightbox night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "Forest"
+        link: "https://www.pexels.com/photo/7604425/"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "Water"
+        link: false
+      - path: "images/pexels-photo-4932184.jpg"
+        caption: "Palms"
+  input-one-image:
+    path: "images/pexels-photo-572897.jpg"
+    caption: "A night sky above the mountains"
+    caption-valign: "below"
+
+  size-rem: &hexagon
+    layout: "hexagon"
+    h: "8rem"
+    gap: "0.5rem"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  tab-hexagon: *hexagon
+  tab-carousel:
+    layout: "carousel"
+    h: "200px"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+  narrow-grid:
+    layout: "grid"
+    w: "350px"
+    width: "300px"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  narrow-mosaic:
+    layout: "mosaic"
+    w: "350px"
+    width: "300px"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  narrow-rhombus:
+    layout: "rhombus"
+    h: "250px"
+    width: "300px"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  narrow-hexagon:
+    layout: "hexagon"
+    h: "250px"
+    width: "300px"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  percent-grid:
+    layout: "grid"
+    h: "20%"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  percent-mosaic:
+    layout: "mosaic"
+    h: "20%"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  percent-justified:
+    layout: "justified"
+    h: "20%"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  percent-carousel:
+    layout: "carousel"
+    h: "20%"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  percent-scroll:
+    layout: "scroll"
+    h: "20%"
+    w: "50%"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  percent-masonry:
+    layout: "masonry"
+    w: "30%"
+    gap: "2%"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  gap-two-values:
+    layout: "grid"
+    h: "120px"
+    w: "150px"
+    gap: "5px 30px"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  auto-mosaic:
+    layout: "mosaic"
+    h: "auto"
+    w: "150px"
+    caption-valign: "below"
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "Forest"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "Water"
+      - path: "images/pexels-photo-4932184.jpg"
+        caption: "Palms"
+      - path: "images/pexels-photo-4210900.jpg"
+        caption: "Flowers"
+      - path: "images/pexels-photo-3126574.jpg"
+        caption: "Field"
+  auto-hexagon:
+    layout: "hexagon"
+    h: "auto"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  auto-justified:
+    layout: "justified"
+    h: "auto"
+    caption-valign: "bottom"
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "Forest"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "Water"
+      - path: "images/pexels-photo-4932184.jpg"
+        caption: "Palms"
+      - path: "images/pexels-photo-4210900.jpg"
+        caption: "Flowers"
+      - path: "images/pexels-photo-3126574.jpg"
+        caption: "Field"
+  auto-elastic:
+    layout: "elastic"
+    h: "auto"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  sizes-without-unit:
+    layout: "grid"
+    h: 120
+    w: 150
+    gap: "10 20"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  round-captions:
+    layout: "fixed"
+    h: "150px"
+    w: "150px"
+    border-radius: "50%"
+    caption-valign: "bottom"
+    caption-halign: "center"
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "Forest"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "Water"
+      - path: "images/pexels-photo-4932184.jpg"
+        caption: "Palms"
+      - path: "images/pexels-photo-4210900.jpg"
+        caption: "Flowers"
+      - path: "images/pexels-photo-3126574.jpg"
+        caption: "Field"
+  carousel-auto:
+    layout: "carousel"
+    carousel:
+      slidesToShow: auto
+      slidesToScroll: auto
+      itemWidth: 150
+      responsive:
+        - breakpoint: 600
+          settings:
+            arrows: false
+            dots: false
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+  id-number:
+    layout: "rhombus"
+    h: "8rem"
+    gap: "0.5rem"
+    element-id: "1-rhombus"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+      - "images/pexels-photo-4932184.jpg"
+      - "images/pexels-photo-4210900.jpg"
+      - "images/pexels-photo-3126574.jpg"
+
+  long-mosaic: &long
+    layout: "mosaic"
+    h: "170px"
+    w: "180px"
+    gap: "8px"
+    border-radius: "8px"
+    caption-valign: "below"
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "1 Night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "2 Forest"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "3 Water"
+      - path: "images/pexels-photo-4932184.jpg"
+        caption: "4 Palms"
+      - path: "images/pexels-photo-4210900.jpg"
+        caption: "5 Flowers"
+      - path: "images/pexels-photo-3126574.jpg"
+        caption: "6 Field"
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "7 Night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "8 Forest"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "9 Water"
+      - path: "images/pexels-photo-4932184.jpg"
+        caption: "10 Palms"
+      - path: "images/pexels-photo-4210900.jpg"
+        caption: "11 Flowers"
+      - path: "images/pexels-photo-3126574.jpg"
+        caption: "12 Field"
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "13 Night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "14 Forest"
+      - path: "images/pexels-photo-4666748.jpg"
+        caption: "15 Water"
+  long-masonry:
+    <<: *long
+    layout: "masonry"
+
+  special-captions:
+    caption-valign: "below"
+    path:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
+    caption:
+      - 'Say "hello" & **goodbye**'
+      - "5 < 6 > 4, $& and {src}"
+      - "It's 10 -- 20"
+  underscore-names:
+    caption_valign: "below"
+    caption_halign: "center"
+    border_radius: "12px"
+    caption_lightbox: false
+    element_id: "underscore-names"
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "Forest"
+        caption_lightbox: "Text in the lightbox"
+  empty-values:
+    layout:
+    h:
+    gap:
+    link:
+    caption:
+    caption-valign: "below"
+    element-id:
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+        link:
+      - path: "images/pexels-photo-7604425.jpg"
+        caption:
+        link: null
+  repeated-id:
+    element-id: "repeated--id"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+  caption-priority:
+    caption-valign: "below"
+    caption: ["Night (list)", "Forest (list)"]
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+      - path: "images/pexels-photo-7604425.jpg"
+        caption: "Forest (image)"
+  links-as-written:
+    caption-valign: "below"
+    caption: ["Formatting characters", "Page of the website"]
+    link: ["https://example.com/_a_/~b/~c--d", "usage.qmd"]
+    path:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+  several-corners:
+    border-radius: "40px 0 40px 0"
+    caption-valign: "below"
+    paths:
+      - path: "images/pexels-photo-572897.jpg"
+        caption: "Night"
+      - path: "images/pexels-photo-7604425.jpg"
+  carousel-fixed-options:
+    layout: "carousel"
+    h: "200px"
+    carousel:
+      slidesToShow: 2
+      skipTrack: true
+      easing: "linear"
+    paths:
+      - "images/pexels-photo-572897.jpg"
+      - "images/pexels-photo-7604425.jpg"
+      - "images/pexels-photo-4666748.jpg"
 ---
 
-This page is an exhaustive parameter matrix for the `pixture` shortcode using YAML gallery definitions. It tests all supported `layout` values, all caption alignment combinations, link/lightbox/shuffle combinations, carousel-specific combinations, input forms, container controls, and expected failure states.
+Galleries defined in the document YAML: layouts, caption positions, links, lightbox captions, shuffle, carousel options, input forms, container size, long galleries, text with special characters, names and values, and errors.
 
-## 1. Layout values
+## Layout values
 
 ### Layout: grid
 
@@ -2028,7 +2121,7 @@ This page is an exhaustive parameter matrix for the `pixture` shortcode using YA
 
 {{< pixture layout-carousel >}}
 
-## 2. Caption align combinations (`caption-valign` x `caption-halign`)
+## Caption align combinations (`caption-valign` x `caption-halign`)
 
 ### none / left
 
@@ -2150,7 +2243,7 @@ This page is an exhaustive parameter matrix for the `pixture` shortcode using YA
 
 {{< pixture cap-grid-below-right >}}
 
-## 3. Link x caption-lightbox x shuffle combinations
+## Link x caption-lightbox x shuffle combinations
 
 ### link=true, caption-lightbox=true, shuffle=true
 
@@ -2296,7 +2389,7 @@ This page is an exhaustive parameter matrix for the `pixture` shortcode using YA
 
 {{< pixture link-custom-light-custom-shuffle-false >}}
 
-## 4. Carousel fit x position combinations
+## Carousel fit x position combinations
 
 ### fit=cover, position=center
 
@@ -2370,7 +2463,7 @@ This page is an exhaustive parameter matrix for the `pixture` shortcode using YA
 
 {{< pixture carousel-fit-fill-pos-left >}}
 
-## 5. Carousel option object variants
+## Carousel option object variants
 
 ### slidesToShow=1
 
@@ -2388,7 +2481,31 @@ This page is an exhaustive parameter matrix for the `pixture` shortcode using YA
 
 {{< pixture carousel-options-2 >}}
 
-## 6. Input forms
+### draggable=false as the only option
+
+```markdown
+{{{< pixture carousel-options-3 >}}}
+```
+
+{{< pixture carousel-options-3 >}}
+
+### slidesToShow=auto, itemWidth=200
+
+```markdown
+{{{< pixture carousel-options-4 >}}}
+```
+
+{{< pixture carousel-options-4 >}}
+
+### responsive: 3 images in windows of at least 700px
+
+```markdown
+{{{< pixture carousel-options-5 >}}}
+```
+
+{{< pixture carousel-options-5 >}}
+
+## Input forms
 
 ### `path` + `caption` vectors
 
@@ -2414,7 +2531,27 @@ This page is an exhaustive parameter matrix for the `pixture` shortcode using YA
 
 {{< pixture input-per-image-fields >}}
 
-## 7. Container controls
+### Links and lightbox captions on some images
+
+The first image opens in the lightbox with its own text. The second opens a web page. The third has no link. The fourth opens in the lightbox with its caption.
+
+```markdown
+{{{< pixture input-some-fields >}}}
+```
+
+{{< pixture input-some-fields >}}
+
+### One image
+
+The caption is shown in full.
+
+```markdown
+{{{< pixture input-one-image >}}}
+```
+
+{{< pixture input-one-image >}}
+
+## Container controls
 
 ### `width`, `height`, and `element-id`
 
@@ -2424,7 +2561,337 @@ This page is an exhaustive parameter matrix for the `pixture` shortcode using YA
 
 {{< pixture container-size-and-id >}}
 
-## 8. Failures (expected visible error blocks)
+### Sizes in other units
+
+The shapes are the same as with sizes in pixels.
+
+```markdown
+{{{< pixture size-rem >}}}
+```
+
+{{< pixture size-rem >}}
+
+### Narrow gallery: grid
+
+All images are shown, in one column, and fit into the gallery.
+
+```markdown
+{{{< pixture narrow-grid >}}}
+```
+
+{{< pixture narrow-grid >}}
+
+### Narrow gallery: mosaic
+
+All images are shown, in one column, and fit into the gallery.
+
+```markdown
+{{{< pixture narrow-mosaic >}}}
+```
+
+{{< pixture narrow-mosaic >}}
+
+### Narrow gallery: rhombus
+
+All images are shown, in one column, and fit into the gallery.
+
+```markdown
+{{{< pixture narrow-rhombus >}}}
+```
+
+{{< pixture narrow-rhombus >}}
+
+### Narrow gallery: hexagon
+
+All images are shown, in one column, and fit into the gallery.
+
+```markdown
+{{{< pixture narrow-hexagon >}}}
+```
+
+{{< pixture narrow-hexagon >}}
+
+### Height in percent: grid
+
+The height of the images is 20% of the width of the gallery.
+
+```markdown
+{{{< pixture percent-grid >}}}
+```
+
+{{< pixture percent-grid >}}
+
+### Height in percent: mosaic
+
+The height of the images is 20% of the width of the gallery.
+
+```markdown
+{{{< pixture percent-mosaic >}}}
+```
+
+{{< pixture percent-mosaic >}}
+
+### Height in percent: justified
+
+The height of the images is 20% of the width of the gallery.
+
+```markdown
+{{{< pixture percent-justified >}}}
+```
+
+{{< pixture percent-justified >}}
+
+### Height in percent: carousel
+
+The height of the images is 20% of the width of the gallery.
+
+```markdown
+{{{< pixture percent-carousel >}}}
+```
+
+{{< pixture percent-carousel >}}
+
+### Size in percent: scroll
+
+The images are half as wide as the gallery.
+
+```markdown
+{{{< pixture percent-scroll >}}}
+```
+
+{{< pixture percent-scroll >}}
+
+### Width and gap in percent: masonry
+
+There is the same space between the rows and between the columns.
+
+```markdown
+{{{< pixture percent-masonry >}}}
+```
+
+{{< pixture percent-masonry >}}
+
+### Two values in gap
+
+There is more space between the columns than between the rows.
+
+```markdown
+{{{< pixture gap-two-values >}}}
+```
+
+{{< pixture gap-two-values >}}
+
+### Natural height: mosaic
+
+The images are shown above their captions.
+
+```markdown
+{{{< pixture auto-mosaic >}}}
+```
+
+{{< pixture auto-mosaic >}}
+
+### Height auto: hexagon
+
+The hexagons have the default size.
+
+```markdown
+{{{< pixture auto-hexagon >}}}
+```
+
+{{< pixture auto-hexagon >}}
+
+### Height auto: justified
+
+The images fill the rows, and the captions are on the images.
+
+```markdown
+{{{< pixture auto-justified >}}}
+```
+
+{{< pixture auto-justified >}}
+
+### Height auto: elastic
+
+The gallery has the default height.
+
+```markdown
+{{{< pixture auto-elastic >}}}
+```
+
+{{< pixture auto-elastic >}}
+
+### Sizes without a unit
+
+Numbers are sizes in pixels.
+
+```markdown
+{{{< pixture sizes-without-unit >}}}
+```
+
+{{< pixture sizes-without-unit >}}
+
+### Round images with captions
+
+The captions are cut off at the edge of the images.
+
+```markdown
+{{{< pixture round-captions >}}}
+```
+
+{{< pixture round-captions >}}
+
+### Number of images to scroll follows the width
+
+The buttons and dots are shown and work, and a click moves by the number of images shown, also after the window changes size.
+
+```markdown
+{{{< pixture carousel-auto >}}}
+```
+
+{{< pixture carousel-auto >}}
+
+### Element id that starts with a number
+
+The gallery is shown as usual.
+
+```markdown
+{{{< pixture id-number >}}}
+```
+
+{{< pixture id-number >}}
+
+### Galleries in tabs
+
+The galleries in the second tab are drawn when it is opened.
+
+::: {.panel-tabset}
+
+#### First tab
+
+Open the second tab.
+
+#### Second tab
+
+{{< pixture tab-hexagon >}}
+
+{{< pixture tab-carousel >}}
+
+:::
+
+## Long galleries
+
+In Typst documents, long galleries continue on the next page. No image is cut by the end of a page.
+
+### Long gallery: mosaic
+
+```markdown
+{{{< pixture long-mosaic >}}}
+```
+
+{{< pixture long-mosaic >}}
+
+### Long gallery: masonry
+
+```markdown
+{{{< pixture long-masonry >}}}
+```
+
+{{< pixture long-masonry >}}
+
+## Special characters
+
+### Special characters in captions
+
+Quarto reads YAML text as Markdown, so quotes are changed to curly ones and formatting is removed.
+
+```markdown
+{{{< pixture special-captions >}}}
+```
+
+{{< pixture special-captions >}}
+
+## Names and values
+
+### Names with underscores
+
+The captions are centered below the images, which have round corners. Only the second image has a caption in the lightbox.
+
+```markdown
+{{{< pixture underscore-names >}}}
+```
+
+{{< pixture underscore-names >}}
+
+### Options without a value
+
+The defaults are used. The images open in the lightbox.
+
+```markdown
+{{{< pixture empty-values >}}}
+```
+
+{{< pixture empty-values >}}
+
+### The same `element-id` twice
+
+Both galleries are shown. The id of the second one ends with `-2`.
+
+```markdown
+{{{< pixture repeated-id >}}}
+```
+
+{{< pixture repeated-id >}}
+
+```markdown
+{{{< pixture repeated-id >}}}
+```
+
+{{< pixture repeated-id >}}
+
+### Caption of the gallery and of an image
+
+The captions are "Night (list)" and "Forest (image)".
+
+```markdown
+{{{< pixture caption-priority >}}}
+```
+
+{{< pixture caption-priority >}}
+
+### Links as written
+
+The first link has all its underscores, tildes and hyphens. The second opens the usage page.
+
+```markdown
+{{{< pixture links-as-written >}}}
+```
+
+{{< pixture links-as-written >}}
+
+### Several values in `border-radius`
+
+The top left and bottom right corners are round. The second image has no caption box.
+
+```markdown
+{{{< pixture several-corners >}}}
+```
+
+{{< pixture several-corners >}}
+
+### Carousel options that are set by the extension
+
+`skipTrack` and `easing` are ignored, and the buttons work.
+
+```markdown
+{{{< pixture carousel-fixed-options >}}}
+```
+
+{{< pixture carousel-fixed-options >}}
+
+## Errors
+
+Each of these shows an error message in place of the gallery.
 
 ### Missing `paths`
 
@@ -2482,14 +2949,6 @@ This page is an exhaustive parameter matrix for the `pixture` shortcode using YA
 
 {{< pixture fail-caption-lightbox-length >}}
 
-### Mixed per-image boolean `link` values
-
-```markdown
-{{{< pixture fail-mixed-per-image-link-bool >}}}
-```
-
-{{< pixture fail-mixed-per-image-link-bool >}}
-
 ### Image record with missing `path`/`src`
 
 ```markdown
@@ -2498,73 +2957,137 @@ This page is an exhaustive parameter matrix for the `pixture` shortcode using YA
 
 {{< pixture fail-image-missing-path >}}
 
-## 9. Per-Parameter Bad Value/Type Examples
+### Empty `paths`
 
-This section maps each parameter to an incorrect value/type example. Some parameters currently produce a visible `pixture error` block (validated), while others are normalized silently and do not hard-fail yet.
+Error: gallery `fail-empty-paths` has no images.
 
-### Parameters That Currently Produce Rendered Failures
-
-| Parameter | Incorrect value/type example | Rendered failure example |
-|---|---|---|
-| `paths` / `path` | Missing entirely | `fail-missing-paths` |
-| `path` / `src` (per image) | Image record without `path` or `src` | `fail-image-missing-path` |
-| `caption` | Length does not match image count | `fail-caption-length` |
-| `caption-valign` | Unsupported value (`middle`) | `fail-invalid-caption-valign` |
-| `caption-halign` | Unsupported value (`middle`) | `fail-invalid-caption-halign` |
-| `layout` | Unsupported value (`unknown-layout`) | `fail-invalid-layout` |
-| `link` | List length is not `1` and not image count | `fail-link-length` |
-| `link` (per-image booleans) | Mixed `true` and `false` across images | `fail-mixed-per-image-link-bool` |
-| `caption-lightbox` | List length is not `1` and not image count | `fail-caption-lightbox-length` |
-
-### Parameters That Currently Normalize Silently (No Hard Failure)
-
-These examples are intentionally incorrect, but the current Lua normalization/JS rendering path does not throw a hard `pixture error` for them.
-
-```yaml
-# h (bad type/value)
-
-h: true
-
-# w (bad type/value)
-
-w: false
-
-# fit (unsupported string; passed through to CSS object-fit)
-
-fit: "not-a-fit-value"
-
-# position (unsupported string; passed through to CSS object-position)
-
-position: "not-a-position-value"
-
-# gap (non-CSS token)
-
-gap: "abc"
-
-# border-radius (non-CSS token)
-
-border-radius: "abc"
-
-# shuffle (non-boolean string; currently coerces to default false)
-
-shuffle: "maybe"
-
-# carousel (wrong type)
-
-carousel: "should-be-object"
-
-# lightbox (wrong type)
-
-lightbox: "should-be-object"
-
-# width / height (non-CSS values)
-
-width: "abc"
-height: true
-
-# element-id (non-string)
-
-element-id: 12345
+```markdown
+{{{< pixture fail-empty-paths >}}}
 ```
 
-If you want strict failures for these parameters too, the next step is to add explicit validators in `pixture.lua` and then add matching rendered failure blocks in this test page.
+{{< pixture fail-empty-paths >}}
+
+### Invalid `slidesToShow`
+
+Error: `slidesToShow` in `carousel` must be `auto` or a number of at least 1.
+
+```markdown
+{{{< pixture fail-invalid-slides >}}}
+```
+
+{{< pixture fail-invalid-slides >}}
+
+### slidesToShow is not finite
+
+Error: `slidesToShow` in `carousel` must be `auto` or a number of at least 1.
+
+```markdown
+{{{< pixture fail-infinite-slides >}}}
+```
+
+{{< pixture fail-infinite-slides >}}
+
+### `slidesToShow: auto` without `itemWidth`
+
+Error: `itemWidth` in `carousel` must be a number larger than 0 if `slidesToShow` is `auto` or `exactWidth` is `true`.
+
+```markdown
+{{{< pixture fail-missing-item-width >}}}
+```
+
+{{< pixture fail-missing-item-width >}}
+
+### `responsive` is not a list
+
+Error: `responsive` in `carousel` must be a list, where each item has `breakpoint` and `settings`.
+
+```markdown
+{{{< pixture fail-invalid-responsive >}}}
+```
+
+{{< pixture fail-invalid-responsive >}}
+
+### Negative size
+
+Error: `h` cannot be negative.
+
+```markdown
+{{{< pixture fail-negative-size >}}}
+```
+
+{{< pixture fail-negative-size >}}
+
+### Several values in `h`
+
+Error: `h` must have one value.
+
+```markdown
+{{{< pixture fail-size-values >}}}
+```
+
+{{< pixture fail-size-values >}}
+
+### Space before the unit
+
+Error: `w` has a space between a number and its unit.
+
+```markdown
+{{{< pixture fail-size-space >}}}
+```
+
+{{< pixture fail-size-space >}}
+
+### Invalid `draggable`
+
+Error: `draggable` in `carousel` must be `true` or `false`.
+
+```markdown
+{{{< pixture fail-carousel-flag >}}}
+```
+
+{{< pixture fail-carousel-flag >}}
+
+### Unknown option
+
+Error: unknown option `layuot`.
+
+```markdown
+{{{< pixture fail-unknown-option >}}}
+```
+
+{{< pixture fail-unknown-option >}}
+
+### Unknown image option
+
+Error: unknown option `captoin`.
+
+```markdown
+{{{< pixture fail-unknown-image-option >}}}
+```
+
+{{< pixture fail-unknown-image-option >}}
+
+### Unknown gallery
+
+Error: gallery `no-such-gallery` not found.
+
+```markdown
+{{{< pixture no-such-gallery >}}}
+```
+
+{{< pixture no-such-gallery >}}
+
+## Wrong values without an error
+
+These values are not reported. The gallery is drawn with the default, or the browser ignores the value.
+
+| Option | Example | Result |
+|---|---|---|
+| `h`, `w` | `true` | default size |
+| `fit`, `position` | `abc` | ignored by the browser |
+| `gap`, `border-radius` | `abc` | ignored by the browser |
+| `width`, `height` | `abc` | ignored by the browser |
+| `shuffle` | `maybe` | not shuffled |
+| `carousel`, `lightbox` | text instead of options | default options |
+
+: {.responsive}
