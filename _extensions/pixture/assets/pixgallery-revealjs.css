@@ -1,0 +1,46 @@
+/* RevealJS adjustments for Quarto pixture galleries */
+
+.reveal .quarto-pixture {
+  width: 100%;
+  margin: 0.35em 0;
+}
+
+.reveal .quarto-pixture img {
+  display: block;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+}
+
+/* RevealJS positions links, which would cover the captions */
+.reveal .quarto-pixture a {
+  line-height: 0;
+  position: static;
+}
+
+.reveal .quarto-pixture-gallery {
+  margin: 0.25em 0;
+}
+
+.reveal .quarto-pixture-caption,
+.reveal .quarto-pixture-carousel-caption,
+.reveal .quarto-pixture-rhombus-caption-inner,
+.reveal .quarto-pixture-hexagon-caption-inner {
+  font-size: 0.55em;
+  line-height: 1.2;
+  padding: 0.55em;
+}
+
+.reveal .quarto-pixture-carousel-controls {
+  margin-top: 0.35em;
+}
+
+.reveal .quarto-pixture-carousel .glider-prev,
+.reveal .quarto-pixture-carousel .glider-next {
+  background: transparent;
+  box-shadow: none;
+}
+
+.reveal .quarto-pixture-error {
+  font-size: 0.7em;
+}

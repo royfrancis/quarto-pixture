@@ -1,43 +1,57 @@
-/* pixgallery.css — styles for Quarto pixture extension */
+/* pixgallery.css: styles for Quarto pixture extension */
 /* Adapted from the R pixture package */
 
 /* ── common ──────────────────────────────────────────────────────────────── */
 
-.pixgallery-gallery {
+.quarto-pixture {
+  margin-bottom: 1rem;
+}
+
+.quarto-pixture-gallery {
   margin: 0.5em 0;
 }
 
-.pixgallery-child {
+.quarto-pixture-child {
   transition: filter 0.25s, -webkit-filter 0.25s;
   -moz-column-break-inside: avoid;
   break-inside: avoid;
 }
 
-.pixgallery-child:hover,
-.pixgallery-child:focus,
-.pixgallery-child:active {
+.quarto-pixture-child:hover,
+.quarto-pixture-child:focus,
+.quarto-pixture-child:active {
   -webkit-filter: brightness(0.9) contrast(0.9);
   filter: brightness(0.9) contrast(0.9);
   transition: filter 0.25s, -webkit-filter 0.25s;
 }
 
-.pixgallery-child a.disabled {
+.quarto-pixture-child a.disabled {
   pointer-events: none;
   color: gray;
   text-decoration: none;
   cursor: default;
 }
 
+/* Error message shown in place of a gallery. Works on light and dark pages */
+.quarto-pixture-error {
+  display: block;
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(220, 53, 69, 0.45);
+  border-radius: 6px;
+  background-color: rgba(220, 53, 69, 0.12);
+}
+
 /* ── caption ─────────────────────────────────────────────────────────────── */
 
-.pixgallery-caption {
+.quarto-pixture-caption {
   white-space: normal;
   font-family: system-ui, sans-serif;
   font-weight: normal;
   padding: 1em;
 }
 
-.pixgallery-caption-top {
+.quarto-pixture-caption-top {
   grid-column: 1;
   grid-row: 1;
   align-self: start;
@@ -48,7 +62,7 @@
   background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
 }
 
-.pixgallery-caption-center {
+.quarto-pixture-caption-center {
   grid-column: 1;
   grid-row: 1;
   align-self: stretch;
@@ -61,7 +75,7 @@
   background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0));
 }
 
-.pixgallery-caption-bottom {
+.quarto-pixture-caption-bottom {
   grid-column: 1;
   grid-row: 1;
   align-self: end;
@@ -72,50 +86,76 @@
   background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
 }
 
-.pixgallery-caption-below {
+.quarto-pixture-caption-below {
   width: 100%;
   text-align: left;
   box-sizing: border-box;
-  color: #1c2833;
-  background: #eaecee;
+  background: rgba(128, 128, 128, 0.16);
+}
+
+/* The caption box of the lightbox is white, also on dark pages */
+.glightbox-clean .gslide-description {
+  color: #212529;
 }
 
 /* ── grid ────────────────────────────────────────────────────────────────── */
 
-.pixgallery-grid {
+.quarto-pixture-grid {
   display: grid;
 }
 
-.pixgallery-grid-image {
+.quarto-pixture-grid-image {
   object-fit: cover;
   width: 100%;
 }
 
-.pixgallery-child-over {
+/* Captions on an image are cut off at its corners, since a radius in percent or a large radius would give
+   the caption other corners than the image */
+.quarto-pixture-child-over {
   display: grid;
+  overflow: hidden;
+  overflow: clip; /* does not change the size of the rows */
 }
 
-.pixgallery-child-over a {
+.quarto-pixture-child-over a {
   grid-column: 1;
   grid-row: 1;
 }
 
-.pixgallery-grid-image-over {
+/* The outline would be cut off outside of the image */
+.quarto-pixture-child-over a,
+.quarto-pixture-justified-over-child a,
+.quarto-pixture-scroll-child a,
+.quarto-pixture-carousel-child a {
+  outline-offset: -2px;
+}
+
+.quarto-pixture-child-over a,
+.quarto-pixture-justified-over-child a {
+  border-radius: inherit;
+}
+
+/* No space for text below the images */
+.quarto-pixture-child > a > img {
+  display: block;
+}
+
+.quarto-pixture-grid-image-over {
   object-fit: cover;
   height: 100%;
   width: 100%;
 }
 
-.pixgallery-child-below {
+.quarto-pixture-child-below {
   display: grid;
 }
 
-.pixgallery-grid-child-below {
+.quarto-pixture-grid-child-below {
   display: grid;
   grid-template-rows: 250px auto;
 }
 
-.pixgallery-grid-image-below {
+.quarto-pixture-grid-image-below {
   object-fit: cover;
   height: 100%;
   width: 100%;
@@ -123,87 +163,98 @@
 
 /* ── mosaic ──────────────────────────────────────────────────────────────── */
 
-.pixgallery-mosaic {
+.quarto-pixture-mosaic {
   display: grid;
   grid-auto-flow: dense;
+  grid-auto-rows: minmax(200px, auto);
 }
 
-.pixgallery-mosaic-child-below {
+.quarto-pixture-mosaic-child-below {
   display: grid;
-  grid-template-rows: auto min-content;
+  grid-template-rows: minmax(200px, 1fr) min-content;
 }
 
-.pixgallery-mosaic-image {
+.quarto-pixture-mosaic-image {
   object-fit: cover;
   height: 100%;
   width: 100%;
 }
 
-.pixgallery-mosaic-child:nth-child(5n+1) {
+/* The image fills its cell, but does not make the row higher */
+.quarto-pixture-mosaic-image-caption {
+  height: 0;
+  min-height: 100%;
+}
+
+.quarto-pixture-mosaic-child:nth-child(5n+1) {
   grid-column: span 1;
   grid-row: span 1;
 }
 
-.pixgallery-mosaic-child:nth-child(5n+2) {
+.quarto-pixture-mosaic-child:nth-child(5n+2) {
   grid-column: span 2;
   grid-row: span 1;
 }
 
-.pixgallery-mosaic-child:nth-child(5n+3) {
+.quarto-pixture-mosaic-child:nth-child(5n+3) {
   grid-column: span 1;
   grid-row: span 2;
 }
 
-.pixgallery-mosaic-child:nth-child(7n+4) {
+.quarto-pixture-mosaic-child:nth-child(7n+4) {
   grid-column: span 2;
   grid-row: span 2;
 }
 
-.pixgallery-mosaic-child:nth-child(11n+5) {
+.quarto-pixture-mosaic-child:nth-child(11n+5) {
   grid-column: span 1;
   grid-row: span 1;
+}
+
+/* There is only space for one column */
+.quarto-pixture-mosaic-single > .quarto-pixture-mosaic-child:nth-child(n) {
+  grid-column: span 1;
 }
 
 /* ── masonry ─────────────────────────────────────────────────────────────── */
 
-.pixgallery-masonry {
-  display: column;
+.quarto-pixture-masonry {
   column-width: 200px;
   column-gap: 5px;
 }
 
-.pixgallery-masonry-child {
+.quarto-pixture-masonry-child {
   margin-bottom: 5px;
 }
 
-.pixgallery-masonry-image {
+.quarto-pixture-masonry-image {
   width: 100%;
 }
 
 /* ── justified ───────────────────────────────────────────────────────────── */
 
-.pixgallery-justified {
+.quarto-pixture-justified {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   gap: 5px;
 }
 
-.pixgallery-justified-child {
+.quarto-pixture-justified-child {
   flex-grow: 1;
 }
 
-.pixgallery-justified-over-child {
+.quarto-pixture-justified-over-child {
   position: relative;
   flex: 1 1 auto;
   overflow: hidden;
 }
 
-.pixgallery-justified-over-child a {
+.quarto-pixture-justified-over-child a {
   display: flex;
 }
 
-.pixgallery-justified-caption-top {
+.quarto-pixture-justified-caption-top {
   position: absolute;
   left: 0;
   right: 0;
@@ -215,7 +266,7 @@
   background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
 }
 
-.pixgallery-justified-caption-center {
+.quarto-pixture-justified-caption-center {
   position: absolute;
   left: 0;
   right: 0;
@@ -228,7 +279,7 @@
   background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0));
 }
 
-.pixgallery-justified-caption-bottom {
+.quarto-pixture-justified-caption-bottom {
   position: absolute;
   left: 0;
   right: 0;
@@ -240,21 +291,22 @@
   background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
 }
 
-.pixgallery-justified-over-image {
+.quarto-pixture-justified-over-image {
   flex: 1;
   object-fit: cover;
   height: 100%;
   width: auto;
+  min-width: 0; /* not wider than the gallery */
 }
 
-.pixgallery-justified-image {
+.quarto-pixture-justified-image {
   width: 100%;
   object-fit: cover;
 }
 
 /* ── elastic ─────────────────────────────────────────────────────────────── */
 
-.pixgallery-elastic {
+.quarto-pixture-elastic {
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
@@ -263,24 +315,24 @@
   gap: 5px;
 }
 
-.pixgallery-elastic-child {
+.quarto-pixture-elastic-child {
   transition: all 0.3s;
   height: 100%;
   flex: 1;
 }
 
-.pixgallery-elastic-child:hover {
+.quarto-pixture-elastic-child:hover {
   flex: 6;
   transition: all 0.3s;
 }
 
-.pixgallery-elastic-child a {
+.quarto-pixture-elastic-child a {
   display: block;
   width: 100%;
   height: 100%;
 }
 
-.pixgallery-elastic-image {
+.quarto-pixture-elastic-image {
   object-fit: cover;
   height: 100%;
   width: 100%;
@@ -289,40 +341,52 @@
 
 /* ── rhombus ─────────────────────────────────────────────────────────────── */
 
-.pixgallery-rhombus {
+.quarto-pixture-rhombus {
   display: flex;
 }
 
-.pixgallery-rhombus .pixgallery-rhombus-container {
+.quarto-pixture-rhombus .quarto-pixture-rhombus-container {
   font-size: 0;
 }
 
-.pixgallery-rhombus .pixgallery-rhombus-container::before {
+.quarto-pixture-rhombus .quarto-pixture-rhombus-container::before {
   content: "";
   float: left;
   height: 140%;
 }
 
-.pixgallery-rhombus-child {
+/* The script sets the font size, since it is 0 in the container */
+.quarto-pixture-rhombus-child {
   display: inline-block;
-  font-size: initial;
   background: lightgrey;
 }
 
-.pixgallery-rhombus-child a {
+.quarto-pixture-rhombus-child a {
   position: absolute;
   height: inherit;
   width: inherit;
   display: block;
 }
 
-.pixgallery-rhombus-image {
+/* The link is cut off at the edges of the shape, so the image gets smaller to show a line around it */
+.quarto-pixture-rhombus-child a:focus-visible {
+  clip-path: inherit;
+  outline: none;
+  background: #808080;
+}
+
+.quarto-pixture-rhombus-child a:focus-visible > img {
+  clip-path: inherit;
+  transform: scale(0.94);
+}
+
+.quarto-pixture-rhombus-image {
   object-fit: cover;
   height: 100%;
   width: 100%;
 }
 
-.pixgallery-rhombus-caption {
+.quarto-pixture-rhombus-caption {
   position: absolute;
   top: 0;
   left: 0;
@@ -332,67 +396,88 @@
   pointer-events: none;
 }
 
-.pixgallery-rhombus-caption-top {
+.quarto-pixture-rhombus-caption-top {
   align-items: flex-start;
   justify-content: center;
   background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
 }
 
-.pixgallery-rhombus-caption-center {
+.quarto-pixture-rhombus-caption-center {
   align-items: center;
   justify-content: center;
   background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0));
 }
 
-.pixgallery-rhombus-caption-bottom {
+.quarto-pixture-rhombus-caption-bottom {
   align-items: flex-end;
   justify-content: center;
   background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
 }
 
-.pixgallery-rhombus-caption-inner {
+.quarto-pixture-rhombus-caption-inner {
   color: white;
   font-family: system-ui, sans-serif;
   padding: 1em;
   pointer-events: auto;
+}
+
+/* The shape is narrow at the top and bottom, so the caption is moved to where it is visible */
+.quarto-pixture-rhombus .quarto-pixture-rhombus-caption-top .quarto-pixture-rhombus-caption-inner,
+.quarto-pixture-rhombus .quarto-pixture-rhombus-caption-bottom .quarto-pixture-rhombus-caption-inner {
+  width: 50%;
+  min-width: min-content;
+  margin: 25% 0;
+  padding: 0;
 }
 
 /* ── hexagon ─────────────────────────────────────────────────────────────── */
 
-.pixgallery-hexagon {
+.quarto-pixture-hexagon {
   display: flex;
 }
 
-.pixgallery-hexagon .pixgallery-hexagon-container {
+.quarto-pixture-hexagon .quarto-pixture-hexagon-container {
   font-size: 0;
 }
 
-.pixgallery-hexagon .pixgallery-hexagon-container::before {
+.quarto-pixture-hexagon .quarto-pixture-hexagon-container::before {
   content: "";
   float: left;
-  height: 140%;
+  height: 120%;
 }
 
-.pixgallery-hexagon-child {
+/* The script sets the font size, since it is 0 in the container */
+.quarto-pixture-hexagon-child {
   display: inline-block;
-  font-size: initial;
   background: lightgrey;
 }
 
-.pixgallery-hexagon-child a {
+.quarto-pixture-hexagon-child a {
   position: absolute;
   height: inherit;
   width: inherit;
   display: block;
 }
 
-.pixgallery-hexagon-image {
+/* The link is cut off at the edges of the shape, so the image gets smaller to show a line around it */
+.quarto-pixture-hexagon-child a:focus-visible {
+  clip-path: inherit;
+  outline: none;
+  background: #808080;
+}
+
+.quarto-pixture-hexagon-child a:focus-visible > img {
+  clip-path: inherit;
+  transform: scale(0.94);
+}
+
+.quarto-pixture-hexagon-image {
   object-fit: cover;
   height: 100%;
   width: 100%;
 }
 
-.pixgallery-hexagon-caption {
+.quarto-pixture-hexagon-caption {
   position: absolute;
   top: 0;
   left: 0;
@@ -402,34 +487,43 @@
   pointer-events: none;
 }
 
-.pixgallery-hexagon-caption-top {
+.quarto-pixture-hexagon-caption-top {
   align-items: flex-start;
   justify-content: center;
   background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
 }
 
-.pixgallery-hexagon-caption-center {
+.quarto-pixture-hexagon-caption-center {
   align-items: center;
   justify-content: center;
   background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0));
 }
 
-.pixgallery-hexagon-caption-bottom {
+.quarto-pixture-hexagon-caption-bottom {
   align-items: flex-end;
   justify-content: center;
   background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
 }
 
-.pixgallery-hexagon-caption-inner {
+.quarto-pixture-hexagon-caption-inner {
   color: white;
   font-family: system-ui, sans-serif;
   padding: 1em;
   pointer-events: auto;
 }
 
+/* The shape is narrow at the top and bottom, so the caption is moved to where it is visible */
+.quarto-pixture-hexagon .quarto-pixture-hexagon-caption-top .quarto-pixture-hexagon-caption-inner,
+.quarto-pixture-hexagon .quarto-pixture-hexagon-caption-bottom .quarto-pixture-hexagon-caption-inner {
+  width: 60%;
+  min-width: min-content;
+  margin: 17.5% 0;
+  padding: 0;
+}
+
 /* ── scroll ──────────────────────────────────────────────────────────────── */
 
-.pixgallery-scroll {
+.quarto-pixture-scroll {
   display: flex;
   gap: 5px;
   overflow-x: auto;
@@ -440,31 +534,40 @@
   user-select: none;
 }
 
-.pixgallery-scroll::-webkit-scrollbar {
+.quarto-pixture-scroll-dragged {
+  cursor: grabbing;
+}
+
+.quarto-pixture-scroll::-webkit-scrollbar {
   display: none;
 }
 
-.pixgallery-scroll-child {
+.quarto-pixture-scroll-child {
   flex-shrink: 0;
 }
 
-.pixgallery-scroll-image {
+/* Captions stay on their images if the images have different heights */
+.quarto-pixture-scroll > .quarto-pixture-child-over {
+  align-self: flex-start;
+}
+
+.quarto-pixture-scroll-image {
   object-fit: cover;
   width: 100%;
 }
 
-.pixgallery-scroll-image-over {
+.quarto-pixture-scroll-image-over {
   object-fit: cover;
   height: 100%;
   width: 100%;
 }
 
-.pixgallery-scroll-child-below {
+.quarto-pixture-scroll-child-below {
   display: grid;
   grid-template-rows: 250px auto;
 }
 
-.pixgallery-scroll-image-below {
+.quarto-pixture-scroll-image-below {
   object-fit: cover;
   height: 100%;
   width: 100%;
@@ -472,16 +575,24 @@
 
 /* ── carousel ───────────────────────────────────────────────────────────── */
 
-.pixcarousel .glider-contain {
-  width: auto;
-}
-
-.pixcarousel .glider {
-  overflow: hidden;
+/* Scrolls sideways on touch screens and touchpads */
+.quarto-pixture-carousel .glider {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
   position: relative;
 }
 
-.pixcarousel-child {
+.quarto-pixture-carousel .glider::-webkit-scrollbar {
+  display: none;
+}
+
+/* The script sets the width, also of narrow images */
+.quarto-pixture-carousel .glider-slide {
+  min-width: 0;
+}
+
+.quarto-pixture-carousel-child {
   transition: -webkit-filter 0.25s;
   transition: filter 0.25s;
   transition: filter 0.25s, -webkit-filter 0.25s;
@@ -489,9 +600,9 @@
   break-inside: avoid;
 }
 
-.pixcarousel-child:hover,
-.pixcarousel-child:focus,
-.pixcarousel-child:active {
+.quarto-pixture-carousel-child:hover,
+.quarto-pixture-carousel-child:focus,
+.quarto-pixture-carousel-child:active {
   -webkit-filter: brightness(0.9) contrast(0.9);
   filter: brightness(0.9) contrast(0.9);
   transition: -webkit-filter 0.25s;
@@ -499,17 +610,19 @@
   transition: filter 0.25s, -webkit-filter 0.25s;
 }
 
-.pixcarousel-image {
+.quarto-pixture-carousel-image {
+  display: block;
   -o-object-fit: cover;
   object-fit: cover;
+  box-sizing: border-box;
   width: 100%;
 }
 
-.pixcarousel-child a {
+.quarto-pixture-carousel-child a {
   display: block;
 }
 
-.pixcarousel-controls {
+.quarto-pixture-carousel-controls {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -517,8 +630,26 @@
   margin-top: 15px;
 }
 
-.glider-prev,
-.glider-next {
+/* The buttons and dots are below the images. Glider places them on the images */
+.quarto-pixture-carousel .glider-prev,
+.quarto-pixture-carousel .glider-next {
+  position: static;
+}
+
+.quarto-pixture-carousel .glider-dots {
+  align-items: center;
+  margin: 0;
+}
+
+/* Glider removes the outline */
+.quarto-pixture-carousel :is(.glider-prev, .glider-next, .glider-dot):focus-visible {
+  outline: 2px solid #808080;
+  outline-offset: 2px;
+}
+
+/* Only the carousels of this extension. ":where" does not change which style is used */
+:where(.quarto-pixture-carousel) .glider-prev,
+:where(.quarto-pixture-carousel) .glider-next {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -530,27 +661,27 @@
   z-index: 10;
 }
 
-.glider-next.disabled,
-.glider-prev.disabled,
-.glider-contain:hover .glider-prev.disabled,
-.glider-contain:hover .glider-next.disabled,
-.glider-prev.disabled:hover,
-.glider-next.disabled:hover {
+:where(.quarto-pixture-carousel) .glider-next.disabled,
+:where(.quarto-pixture-carousel) .glider-prev.disabled,
+:where(.quarto-pixture-carousel).glider-contain:hover .glider-prev.disabled,
+:where(.quarto-pixture-carousel).glider-contain:hover .glider-next.disabled,
+:where(.quarto-pixture-carousel) .glider-prev.disabled:hover,
+:where(.quarto-pixture-carousel) .glider-next.disabled:hover {
   opacity: 0.2;
 }
 
-.glider-contain:hover .glider-prev,
-.glider-contain:hover .glider-next {
+:where(.quarto-pixture-carousel).glider-contain:hover .glider-prev,
+:where(.quarto-pixture-carousel).glider-contain:hover .glider-next {
   opacity: 0.7;
 }
 
-.glider-prev:hover,
-.glider-next:hover {
+:where(.quarto-pixture-carousel) .glider-prev:hover,
+:where(.quarto-pixture-carousel) .glider-next:hover {
   opacity: 0.9;
 }
 
-.glider-prev svg,
-.glider-next svg {
+:where(.quarto-pixture-carousel) .glider-prev svg,
+:where(.quarto-pixture-carousel) .glider-next svg {
   width: 100%;
   height: 100%;
   fill: #808080;
@@ -561,45 +692,45 @@
   padding: 0;
 }
 
-.glider-dot {
+:where(.quarto-pixture-carousel) .glider-dot {
   width: 10px;
   height: 10px;
   margin: 6px;
 }
 
-.glider-dot:hover,
-.glider-dot.active {
+:where(.quarto-pixture-carousel) .glider-dot:hover,
+:where(.quarto-pixture-carousel) .glider-dot.active {
   background: #808080;
 }
 
 @media screen and (max-width: 576px) {
-  .glider-dots {
+  :where(.quarto-pixture-carousel) .glider-dots {
     display: none;
   }
 }
 
-.pixcarousel-caption {
+.quarto-pixture-carousel-caption {
   white-space: normal;
   font-family: system-ui, sans-serif;
   font-weight: normal;
   padding: 1em;
 }
 
-.pixcarousel-child-over {
+.quarto-pixture-carousel-child-over {
   display: -ms-grid;
   display: grid;
   -ms-grid-columns: 1fr;
   grid-template-columns: 1fr;
 }
 
-.pixcarousel-child-over a {
+.quarto-pixture-carousel-child-over a {
   -ms-grid-column: 1;
   grid-column: 1;
   -ms-grid-row: 1;
   grid-row: 1;
 }
 
-.pixcarousel-caption-top {
+.quarto-pixture-carousel-caption-top {
   -ms-grid-column: 1;
   grid-column: 1;
   -ms-grid-row: 1;
@@ -613,7 +744,7 @@
   background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.6));
 }
 
-.pixcarousel-caption-center {
+.quarto-pixture-carousel-caption-center {
   -ms-grid-column: 1;
   grid-column: 1;
   -ms-grid-row: 1;
@@ -630,7 +761,7 @@
   background: linear-gradient(to top, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0));
 }
 
-.pixcarousel-caption-bottom {
+.quarto-pixture-carousel-caption-bottom {
   -ms-grid-column: 1;
   grid-column: 1;
   -ms-grid-row: 1;
