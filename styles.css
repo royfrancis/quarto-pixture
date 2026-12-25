@@ -28,72 +28,47 @@
     hsl(207deg 74% 18%) 92%,
     hsl(206deg 74% 19%) 100%
   );
-  --pixture-contrast-text: #fff;
-  --pixture-hover-dim: brightness(80%);
+  /* The leaves of the kelp theme in the colors of the gradient */
+  --pixture-leaves: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 7'><path fill='%238c1f59' opacity='.2' d='M4 2a1 1 0 0 1 1 1a1 1 0 0 1-1-1M2 3a1 1 0 0 1 1 1a1 1 0 0 1-1-1M2 6a1 1 0 0 1-1 1a1 1 0 0 1 1-1M4 6a1 1 0 0 1 1 1a1 1 0 0 1-1-1'/><path fill='%238c1f59' opacity='.3' d='M4 2a1 1 0 0 1-1 1a1 1 0 0 1 1-1M2 4a1 1 0 0 1 1 1a1 1 0 0 1-1-1'/><path fill='%238c1f59' opacity='.5' d='M4 6a1 1 0 0 1-1 1a1 1 0 0 1 1-1'/><path fill='%238c1f59' opacity='.6' d='M6 3a1 1 0 0 1 1 1a1 1 0 0 1-1-1'/><path fill='%238c1f59' opacity='.7' d='M6 0a1 1 0 0 1 1 1a1 1 0 0 1-1-1M8 2a1 1 0 0 1-1 1a1 1 0 0 1 1-1M8 3a1 1 0 0 1 1 1a1 1 0 0 1-1-1M4 4a1 1 0 0 1 1 1a1 1 0 0 1-1-1'/><path fill='%238c1f59' opacity='.8' d='M6 3a1 1 0 0 1-1 1a1 1 0 0 1 1-1M8 6a1 1 0 0 1-1 1a1 1 0 0 1 1-1'/><path fill='%238c1f59' d='M8 0a1 1 0 0 1-1 1a1 1 0 0 1 1-1M6 1a1 1 0 0 1 1 1a1 1 0 0 1-1-1M10 3a1 1 0 0 1-1 1a1 1 0 0 1 1-1M8 4a1 1 0 0 1-1 1a1 1 0 0 1 1-1M6 5a1 1 0 0 1 1 1a1 1 0 0 1-1-1M8 5a1 1 0 0 1 1 1a1 1 0 0 1-1-1M10 6a1 1 0 0 1-1 1a1 1 0 0 1 1-1'/><path fill='%234b3569' opacity='.1' d='M2 2a1 1 0 0 1 1 1a1 1 0 0 1-1-1M2 3a1 1 0 0 1-1 1a1 1 0 0 1 1-1M0 4a1 1 0 0 1 1 1a1 1 0 0 1-1-1M4 4a1 1 0 0 1-1 1a1 1 0 0 1 1-1M0 6a1 1 0 0 1 1 1a1 1 0 0 1-1-1'/><path fill='%234b3569' opacity='.2' d='M2 5a1 1 0 0 1-1 1a1 1 0 0 1 1-1'/><path fill='%234b3569' opacity='.3' d='M4 3a1 1 0 0 1 1 1a1 1 0 0 1-1-1M4 5a1 1 0 0 1-1 1a1 1 0 0 1 1-1'/><path fill='%234b3569' opacity='.4' d='M4 3a1 1 0 0 1-1 1a1 1 0 0 1 1-1M4 5a1 1 0 0 1 1 1a1 1 0 0 1-1-1'/><path fill='%234b3569' opacity='.5' d='M6 4a1 1 0 0 1 1 1a1 1 0 0 1-1-1'/><path fill='%234b3569' opacity='.6' d='M6 2a1 1 0 0 1-1 1a1 1 0 0 1 1-1'/><path fill='%234b3569' opacity='.7' d='M8 1a1 1 0 0 1-1 1a1 1 0 0 1 1-1M8 5a1 1 0 0 1-1 1a1 1 0 0 1 1-1'/><path fill='%234b3569' opacity='.8' d='M8 4a1 1 0 0 1 1 1a1 1 0 0 1-1-1M6 6a1 1 0 0 1-1 1a1 1 0 0 1 1-1'/><path fill='%234b3569' d='M6 2a1 1 0 0 1 1 1a1 1 0 0 1-1-1M8 3a1 1 0 0 1-1 1a1 1 0 0 1 1-1M6 4a1 1 0 0 1-1 1a1 1 0 0 1 1-1M10 5a1 1 0 0 1-1 1a1 1 0 0 1 1-1M6 6a1 1 0 0 1 1 1a1 1 0 0 1-1-1M8 6a1 1 0 0 1 1 1a1 1 0 0 1-1-1'/><path fill='%23fff3b0' opacity='.1' d='M2 5a1 1 0 0 1 1 1a1 1 0 0 1-1-1'/><path fill='%23fff3b0' opacity='.8' d='M6 5a1 1 0 0 1-1 1a1 1 0 0 1 1-1'/><path fill='%23fff3b0' d='M10 4a1 1 0 0 1-1 1a1 1 0 0 1 1-1'/><path fill='%23fff3b0' d='M9.22 1.5a.28.28 0 0 1 .56 0a.28.28 0 0 1-.56 0'/></svg>");
 }
 
-/* Navbar colors matched to pixture pkgdown site */
-
-.navbar {
-  border-color: transparent;
-  background: var(--pixture-main-gradient);
+/* Replaces the colors of the kelp theme in the navbar and title banner, on light and dark pages */
+.navbar,
+header .quarto-title-banner {
+  background-image: var(--pixture-main-gradient);
 }
 
-.navbar .navbar-brand,
-.navbar .navbar-nav .nav-link,
-.navbar .navbar-nav .dropdown-toggle,
-.navbar .quarto-navbar-tools a,
-.navbar .quarto-navbar-tools a i,
-.navbar .navbar-toggler {
-  color: var(--pixture-contrast-text);
+@media (min-width: 768px) {
+  header .quarto-title-banner {
+    background-image: var(--pixture-leaves), var(--pixture-main-gradient);
+    background-position: right bottom, 0 0;
+    background-size: auto min(100%, 11rem, 18.5vw), auto;
+    background-repeat: no-repeat;
+  }
 }
 
-.navbar .navbar-nav .nav-link:hover,
-.navbar .navbar-nav .nav-link:focus,
-.navbar .navbar-nav .dropdown-toggle:hover,
-.navbar .navbar-nav .dropdown-toggle:focus,
-.navbar .quarto-navbar-tools a:hover,
-.navbar .quarto-navbar-tools a:focus {
-  color: var(--pixture-contrast-text);
-  filter: var(--pixture-hover-dim);
+/* Cover of presentations. The id is repeated so that this rule is always stronger than the one of the kelp theme */
+.reveal:has(#title-slide#title-slide[data-background-color="#0f766e"]) :is(.backgrounds, .pdf-page:first-child, .scroll-page:first-child .scroll-page-content) > .slide-background:first-child {
+  background-image: var(--pixture-leaves), var(--pixture-main-gradient);
+  background-position: right bottom, 0 0;
+  background-size: auto min(38%, 21rem), auto;
+  background-repeat: no-repeat;
 }
 
+/* Light text on the dark gradient of the dropdown menu, on light and dark pages */
 .navbar .dropdown-menu {
+  --bs-dropdown-color: hsl(210deg 40% 98%);
+  --bs-dropdown-bg: hsl(210deg 74% 16%);
+  --bs-dropdown-border-color: hsl(0deg 0% 100% / 0.15);
+  --bs-dropdown-link-color: hsl(210deg 40% 98%);
+  --bs-dropdown-link-hover-color: hsl(0deg 0% 100%);
+  --bs-dropdown-link-hover-bg: hsl(0deg 0% 100% / 0.15);
+  --bs-dropdown-link-active-color: hsl(0deg 0% 100%);
+  --bs-dropdown-link-active-bg: hsl(327deg 62% 32%);
   background-image: var(--pixture-dropdown-gradient);
 }
 
-.navbar .dropdown-menu .dropdown-item,
-.navbar .dropdown-menu .dropdown-item:visited {
-  color: var(--pixture-contrast-text);
-  background-color: transparent;
-}
-
-.navbar .dropdown-menu .dropdown-item:hover,
-.navbar .dropdown-menu .dropdown-item:focus,
-.navbar .dropdown-menu .dropdown-item.active,
-.navbar .dropdown-menu .dropdown-item:active {
-  color: var(--pixture-contrast-text);
-  background-color: transparent;
-  filter: var(--pixture-hover-dim);
-}
-
-/* Title block banner colors matched to pixture pkgdown site */
-
-.quarto-title-banner {
-  background: var(--pixture-main-gradient);
-}
-
-.quarto-title-banner,
-.quarto-title-banner .title,
-.quarto-title-banner .subtitle,
-.quarto-title-banner .description,
-.quarto-title-banner a,
-.quarto-title-banner a:visited {
-  color: var(--pixture-contrast-text);
-}
-
-.quarto-title-banner a:hover,
-.quarto-title-banner a:focus {
-  color: var(--pixture-contrast-text);
-  filter: var(--pixture-hover-dim);
+/* Keeps white text readable on the light end of the gradient */
+.quarto-title-banner :is(.title, .subtitle) {
+  text-shadow: 0 0 3px hsl(221deg 79% 9% / 0.7), 0 0 8px hsl(221deg 79% 9% / 0.35);
 }

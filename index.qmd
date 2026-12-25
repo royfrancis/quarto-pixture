@@ -1,50 +1,81 @@
 ---
-title: pixture
-subtitle: "Image Gallery Widget for Quarto"
+title: quarto-pixture
+subtitle: "Add image galleries to Quarto documents"
 format: html
----
-
-## Overview
-
-**pixture** is a Quarto shortcode extension for adding responsive image galleries to HTML documents. Configure a gallery in YAML metadata, then render it anywhere in your document with a shortcode.
-
-- Multiple layouts, including grid, fixed, mosaic, masonry, justified, elastic, scroll, rhombus, hexagon, and carousel
-- Thumbnail captions with top, center, bottom, below, or hidden placement
-- Optional GLightbox support for clickable full-size images
-- Per-image or gallery-level captions, links, and lightbox captions
-- YAML metadata configuration with a simple `{{{< pixture gallery-name >}}}` shortcode
-- HTML output for Quarto documents and websites
-
-::: {.callout-tip}
-For pixture R package with same functionality, go [here](https://github.com/royfrancis/pixture).
-:::
-
-## Quick Start
-
-1. Configure a gallery under `pixture` in YAML metadata.
-2. Call the shortcode with the gallery key.
-
-```yaml
----
 pixture:
   gallery-1:
-    layout: grid
-    h: "180px"
-    w: "220px"
-    gap: "8px"
-    border-radius: "8px"
-    caption-valign: below
-    caption-halign: center
+    layout: justified
+    h: 180px
+    caption-valign: bottom
     paths:
-      - path: "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Night sky"
-      - path: "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Forest path"
-      - path: "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
-        caption: "Blue water"
+      - path: images/pexels-photo-572897.jpg
+        caption: Night sky
+      - path: images/pexels-photo-7604425.jpg
+        caption: Forest
+      - path: images/pexels-photo-4666748.jpg
+        caption: Shark
+      - path: images/pexels-photo-4932184.jpg
+        caption: Palms
+      - path: images/pexels-photo-4210900.jpg
+        caption: Flowers
+      - path: images/pexels-photo-3126574.jpg
+        caption: Field
 ---
 
 {{< pixture gallery-1 >}}
+
+## Features
+
+- Ten layouts: grid, fixed, mosaic, masonry, justified, elastic, scroll, rhombus, hexagon and carousel
+- Captions over or below the images
+- Full-size images in a lightbox, with their own captions
+- Links to other pages
+- Galleries from YAML metadata or inline shortcode arguments
+- Local and online images
+- Seven of the layouts in Typst documents, and plain images with captions in Word documents
+
+::: {.callout-tip}
+The [pixture](https://github.com/royfrancis/pixture) R package makes the same galleries in R.
+:::
+
+## Install
+
+- Requires Quarto >= 1.9.36
+- In the root of the Quarto project, run in the terminal:
+
+```bash
+quarto add royfrancis/quarto-pixture
 ```
 
-See the [Usage page](usage.qmd) for detailed examples, or use the [Playground](playground.qmd) to experiment with gallery options interactively.
+This installs the extension in the `_extensions` folder.
+
+## Usage
+
+Define a gallery in the document YAML, then place it anywhere with the shortcode. This is the gallery at the top of this page:
+
+````markdown
+---
+pixture:
+  gallery-1:
+    layout: justified
+    h: 180px
+    caption-valign: bottom
+    paths:
+      - path: images/pexels-photo-572897.jpg
+        caption: Night sky
+      - path: images/pexels-photo-7604425.jpg
+        caption: Forest
+      - path: images/pexels-photo-4666748.jpg
+        caption: Shark
+      - path: images/pexels-photo-4932184.jpg
+        caption: Palms
+      - path: images/pexels-photo-4210900.jpg
+        caption: Flowers
+      - path: images/pexels-photo-3126574.jpg
+        caption: Field
+---
+
+{{{< pixture gallery-1 >}}}
+````
+
+See [Usage](usage.qmd) for all options and examples.

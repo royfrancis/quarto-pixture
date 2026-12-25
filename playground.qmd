@@ -1,269 +1,209 @@
 ---
-title: "Playground"
-subtitle: "Try out pixture options interactively"
+title: Playground
+subtitle: Try out the extension options interactively
 format:
   html:
     page-layout: full
     toc: false
-    include-in-header:
-      text: |
-        <link rel="stylesheet" href="_extensions/pixture/assets/glider.css">
-        <link rel="stylesheet" href="_extensions/pixture/assets/glightbox.min.css">
-        <link rel="stylesheet" href="_extensions/pixture/assets/pixgallery.css">
-        <script src="_extensions/pixture/assets/glider.js"></script>
-        <script src="_extensions/pixture/assets/glightbox.min.js"></script>
-        <script src="_extensions/pixture/assets/pixgallery.js"></script>
-execute:
-  enabled: false
-  echo: false
-jupyter: false
 ---
 
+<!-- Hidden gallery that loads the scripts and styles of the extension -->
+
+::: {.d-none}
+{{< pixture path="images/pexels-photo-572897.jpg" >}}
+:::
+
+```{=html}
 <style>
-.pixture-playground {
-  display: grid;
-  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
-  gap: 18px;
-  align-items: start;
-  margin-block: 1rem 2rem;
-}
-
-.pixture-controls,
-.pixture-preview {
-  border: 1px solid #d9dee7;
-  border-radius: 8px;
-  background: #ffffff;
-}
-
-.pixture-controls {
-  position: sticky;
-  top: 1rem;
-  max-height: calc(100vh - 2rem);
-  overflow: auto;
-  padding: 14px;
-}
-
-.pixture-preview {
-  min-height: 70vh;
-  padding: 14px;
-}
-
-.pixture-controls h2,
-.pixture-preview h2 {
-  font-size: 1rem;
-  margin: 0 0 0.75rem;
-}
-
-.pixture-controls .observablehq,
-.pixture-preview .observablehq {
-  margin: 0 0 0.85rem;
-}
-
-.pixture-controls label,
-.pixture-preview label {
-  font-size: 0.86rem;
-}
-
-.pixture-preview-shell {
-  min-height: 440px;
-}
-
-.pixture-status {
-  margin: 0 0 12px;
-  padding: 8px 10px;
-  border-radius: 6px;
-  background: #eef4ff;
-  color: #183252;
-  font-size: 0.88rem;
-}
-
-.pixture-error {
-  margin: 0 0 12px;
-  padding: 8px 10px;
-  border-radius: 6px;
-  background: #fff1f0;
-  color: #842029;
-  font-size: 0.88rem;
-}
-
-.pixture-code pre {
-  max-height: 320px;
-  overflow: auto;
-  margin: 0;
-  padding: 10px;
-  border-radius: 6px;
-  background: #f6f8fb;
-  font-size: 0.78rem;
-}
-
-.pixture-field {
-  display: grid;
-  gap: 4px;
-  margin: 0 0 0.85rem;
-}
-
-.pixture-field p {
-  margin: 0;
-}
-
-.pixture-field textarea,
-.pixture-field select,
-.pixture-field input[type="range"] {
-  width: 100%;
-}
-
-.pixture-checks {
-  display: grid;
-  gap: 8px;
-  margin: 0 0 0.85rem;
-}
-
-.pixture-checks .form-check {
-  margin: 0;
-}
-
-.pixture-range-value {
-  color: #5c6673;
-  font-size: 0.78rem;
-}
-
-#pixture-paths {
-  color: #6c757d;
-  font-size: 0.8rem;
-}
-
-@media (max-width: 860px) {
-  .pixture-playground {
-    grid-template-columns: 1fr;
+  .pg-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
   }
 
-  .pixture-controls {
-    position: static;
-    max-height: none;
+  .pg-controls,
+  .pg-output {
+    min-width: 0;
   }
-}
+
+  /* Dark date pickers and scrollbars */
+  .quarto-dark .pg-controls {
+    color-scheme: dark;
+  }
+
+  .pg-grid pre {
+    max-height: 20rem;
+    overflow: auto;
+  }
+
+  /* The default lines are almost the same color as the page */
+  #pg-form .form-range::-webkit-slider-runnable-track { background-color: var(--bs-border-color); }
+  #pg-form .form-range::-moz-range-track { background-color: var(--bs-border-color); }
+
+  /* The margins are part of the height, which is animated */
+  #pg-custom-field,
+  #pg-caption-fields {
+    display: flow-root;
+  }
+
+  #pg-preview > div,
+  #pg-preview .quarto-pixture-gallery {
+    margin: 0;
+  }
+
+  /* Images that move or fade out do not make the page wider or cover the text below.
+     The margin is for the outline of the selected image */
+  #pg-preview {
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    overflow-clip-margin: 0.25rem;
+  }
+
+  /* Parts of the previous gallery that fade out */
+  #pg-preview > .pg-leaving {
+    position: absolute;
+    box-sizing: border-box;
+    margin: 0 !important;
+    pointer-events: none;
+    transition: none !important;
+  }
+
+  @media (min-width: 992px) {
+    .pg-grid {
+      grid-template-columns: 280px minmax(0, 1fr);
+    }
+
+    /* Stays below the navbar and scrolls on its own */
+    .pg-controls {
+      position: sticky;
+      top: 4.75rem;
+      align-self: start;
+      max-height: calc(100vh - 5.5rem);
+      /* Room for the scrollbar and the outline of the selected input */
+      margin-left: -0.25rem;
+      padding: 0 0.5rem 0.25rem 0.25rem;
+      overflow: auto;
+    }
+  }
 </style>
 
-::: {.pixture-playground}
-::: {.pixture-controls}
-## Controls
-
-<div class="pixture-field">
-  <label class="form-label" for="pixture-paths">Image paths</label>
-  <textarea class="form-control" id="pixture-paths" rows="10"></textarea>
+<div class="pg-grid">
+  <form class="pg-controls" id="pg-form">
+    <label class="form-label" for="pg-paths">Image paths, one per line</label>
+    <textarea class="form-control form-control-sm mb-3" id="pg-paths" name="paths" rows="6" wrap="off" spellcheck="false"></textarea>
+    <label class="form-label" for="pg-captions">Captions</label>
+    <select class="form-select form-select-sm mb-3" id="pg-captions" name="captions">
+      <option value="">none</option>
+      <option value="short">short</option>
+      <option value="long">long</option>
+      <option value="custom">custom</option>
+    </select>
+    <div id="pg-custom-field" hidden inert>
+      <label class="form-label" for="pg-custom">Custom captions, one per image</label>
+      <textarea class="form-control form-control-sm mb-3" id="pg-custom" name="custom" rows="6" wrap="off"></textarea>
+    </div>
+    <label class="form-label" for="pg-layout">layout</label>
+    <select class="form-select form-select-sm mb-3" id="pg-layout" name="layout">
+      <option>grid</option>
+      <option>fixed</option>
+      <option>mosaic</option>
+      <option>masonry</option>
+      <option>justified</option>
+      <option>elastic</option>
+      <option>rhombus</option>
+      <option>hexagon</option>
+      <option>scroll</option>
+      <option>carousel</option>
+    </select>
+    <div id="pg-caption-fields" hidden inert>
+      <label class="form-label" for="pg-valign">caption-valign</label>
+      <select class="form-select form-select-sm mb-3" id="pg-valign" name="caption-valign">
+        <option>none</option>
+        <option>top</option>
+        <option>center</option>
+        <option>bottom</option>
+        <option selected>below</option>
+      </select>
+      <label class="form-label" for="pg-halign">caption-halign</label>
+      <select class="form-select form-select-sm mb-3" id="pg-halign" name="caption-halign">
+        <option>left</option>
+        <option>center</option>
+        <option>right</option>
+      </select>
+    </div>
+    <label class="form-label" for="pg-fit">fit</label>
+    <select class="form-select form-select-sm mb-3" id="pg-fit" name="fit">
+      <option>cover</option>
+      <option>contain</option>
+      <option>fill</option>
+      <option>none</option>
+      <option>scale-down</option>
+    </select>
+    <label class="form-label" for="pg-position">position</label>
+    <select class="form-select form-select-sm mb-3" id="pg-position" name="position">
+      <option>center</option>
+      <option>top</option>
+      <option>bottom</option>
+      <option>left</option>
+      <option>right</option>
+      <option>top left</option>
+      <option>top right</option>
+      <option>bottom left</option>
+      <option>bottom right</option>
+    </select>
+    <label class="form-label" for="pg-h">h: <output for="pg-h"></output></label>
+    <input class="form-range mb-2" id="pg-h" name="h" type="range" min="10" max="500" step="5" value="120">
+    <label class="form-label" for="pg-w">w: <output for="pg-w"></output></label>
+    <input class="form-range mb-2" id="pg-w" name="w" type="range" min="10" max="500" step="5" value="120">
+    <label class="form-label" for="pg-gap">gap: <output for="pg-gap"></output></label>
+    <input class="form-range mb-2" id="pg-gap" name="gap" type="range" min="0" max="30" value="5">
+    <label class="form-label" for="pg-radius">border-radius: <output for="pg-radius"></output></label>
+    <input class="form-range mb-2" id="pg-radius" name="border-radius" type="range" min="0" max="50" value="0">
+    <div class="form-check">
+      <input class="form-check-input" id="pg-link" name="link" type="checkbox" checked>
+      <label class="form-check-label" for="pg-link">link (open in the lightbox)</label>
+    </div>
+    <div class="form-check">
+      <input class="form-check-input" id="pg-lightbox" name="caption-lightbox" type="checkbox" checked>
+      <label class="form-check-label" for="pg-lightbox">caption-lightbox</label>
+    </div>
+    <div class="form-check">
+      <input class="form-check-input" id="pg-loop" name="loop" type="checkbox">
+      <label class="form-check-label" for="pg-loop">lightbox: loop</label>
+    </div>
+    <div class="form-check">
+      <input class="form-check-input" id="pg-shuffle" name="shuffle" type="checkbox">
+      <label class="form-check-label" for="pg-shuffle">shuffle</label>
+    </div>
+  </form>
+  <div class="pg-output">
+    <div id="pg-preview"></div>
+    <p class="mt-3">The code has the options that differ from the default.</p>
+    <h2 class="fs-5">YAML</h2>
+    <pre><code id="pg-yaml"></code></pre>
+    <h2 class="fs-5">Inline</h2>
+    <pre><code id="pg-inline"></code></pre>
+  </div>
 </div>
-
-<div class="pixture-field">
-  <label class="form-label" for="pixture-caption-mode">Use captions</label>
-  <select class="form-select" id="pixture-caption-mode">
-    <option>None</option>
-    <option>Short</option>
-    <option>Long</option>
-    <option>Custom</option>
-  </select>
-</div>
-
-<div class="pixture-field" id="pixture-custom-captions-field" hidden>
-  <label class="form-label" for="pixture-custom-captions">Caption</label>
-  <textarea class="form-control" id="pixture-custom-captions" rows="7"></textarea>
-</div>
-
-<div class="pixture-field">
-  <label class="form-label" for="pixture-caption-valign">Vertical alignment</label>
-  <select class="form-select" id="pixture-caption-valign">
-    <option>none</option>
-    <option>top</option>
-    <option>center</option>
-    <option>bottom</option>
-    <option selected>below</option>
-  </select>
-</div>
-
-<div class="pixture-field">
-  <label class="form-label" for="pixture-caption-halign">Horizontal alignment</label>
-  <select class="form-select" id="pixture-caption-halign">
-    <option>left</option>
-    <option>center</option>
-    <option>right</option>
-  </select>
-</div>
-
-<div class="pixture-field">
-  <label class="form-label" for="pixture-layout">Layout</label>
-  <select class="form-select" id="pixture-layout">
-    <option>grid</option>
-    <option>fixed</option>
-    <option>mosaic</option>
-    <option>masonry</option>
-    <option>justified</option>
-    <option>elastic</option>
-    <option>rhombus</option>
-    <option>hexagon</option>
-    <option>scroll</option>
-    <option>carousel</option>
-  </select>
-</div>
-
-<div class="pixture-field">
-  <label class="form-label" for="pixture-height">Height <span class="pixture-range-value" id="pixture-height-value"></span></label>
-  <input class="form-range" id="pixture-height" type="range" min="10" max="500" step="5" value="120">
-</div>
-
-<div class="pixture-field">
-  <label class="form-label" for="pixture-width">Width <span class="pixture-range-value" id="pixture-width-value"></span></label>
-  <input class="form-range" id="pixture-width" type="range" min="10" max="500" step="5" value="120">
-</div>
-
-<div class="pixture-field">
-  <label class="form-label" for="pixture-gap">Grid gap <span class="pixture-range-value" id="pixture-gap-value"></span></label>
-  <input class="form-range" id="pixture-gap" type="range" min="0" max="30" step="1" value="4">
-</div>
-
-<div class="pixture-field">
-  <label class="form-label" for="pixture-border-radius">Border radius <span class="pixture-range-value" id="pixture-border-radius-value"></span></label>
-  <input class="form-range" id="pixture-border-radius" type="range" min="0" max="50" step="1" value="0">
-</div>
-
-<div class="pixture-checks">
-  <div class="form-check"><input class="form-check-input" id="pixture-use-lightbox" type="checkbox" checked><label class="form-check-label" for="pixture-use-lightbox">Use lightbox</label></div>
-  <div class="form-check"><input class="form-check-input" id="pixture-use-lightbox-caption" type="checkbox" checked><label class="form-check-label" for="pixture-use-lightbox-caption">Use lightbox caption</label></div>
-  <div class="form-check"><input class="form-check-input" id="pixture-shuffle" type="checkbox"><label class="form-check-label" for="pixture-shuffle">Shuffle</label></div>
-  <div class="form-check"><input class="form-check-input" id="pixture-lightbox-loop" type="checkbox" checked><label class="form-check-label" for="pixture-lightbox-loop">Loop lightbox</label></div>
-</div>
-:::
-
-::: {.pixture-preview}
-## Preview
-
-<div class="pixture-preview-shell">
-  <div id="pixture-status" class="pixture-status"></div>
-  <div id="pixture-message"></div>
-  <div id="pixture-playground-gallery" style="width:100%;min-height:420px;"></div>
-</div>
-
-## Current config
-
-<div class="pixture-code"><pre id="pixture-config"></pre></div>
-:::
-:::
 
 <script>
-(function() {
-  var ids = [
+document.addEventListener("DOMContentLoaded", () => {
+  const ids = [
     "572897", "7604425", "4666748", "4932184", "4210900", "3126574", "167699",
     "1376201", "2437291", "1679772", "1183099", "1813513", "931018", "267074",
     "4622893", "10519597", "1717071", "1933239", "1374064", "2379653", "845619",
     "2854416", "3540375", "1142984", "1378723", "2033994", "1582818", "1535288"
   ];
 
-  var captionsShort = [
+  const captionsShort = [
     "night", "forest", "shark", "coconut trees", "flowers", "field", "misty", "leaves",
     "mountains", "swamp", "rainstorm", "leaves", "beach", "leopard", "sunflower", "homely",
     "countryside", "aurora", "cliff", "poppy", "swan", "aerial", "snowy", "beach",
     "hands", "glass", "autumn", "love"
   ];
 
-  var captionsLong = [
+  const captionsLong = [
     "The night sky blanketed the quiet village as stars twinkled in the peaceful darkness.",
     "A stroll through the forest reveals nature's hidden gems and the call of wild creatures.",
     "Snorkeling with a shark is an unforgettable experience for adventure seekers and marine life lovers.",
@@ -294,117 +234,303 @@ jupyter: false
     "Love blossoms in the most unexpected places, turning an adventure into a memorable journey."
   ];
 
-  var pathsDefault = ids.map(function(id) {
-    return "https://images.pexels.com/photos/" + id + "/pexels-photo-" + id + ".jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940";
-  }).join("\n");
+  const defaults = {
+    layout: "grid", "caption-valign": "none", "caption-halign": "left", fit: "cover", position: "center",
+    gap: "5px", "border-radius": "0px", link: true, "caption-lightbox": true, shuffle: false
+  };
+  const form = document.getElementById("pg-form");
+  const fields = form.elements;
+  const preview = document.getElementById("pg-preview");
+  const lines = (text) => text.split("\n").map((line) => line.trim()).filter(Boolean);
 
-  function byId(id) {
-    return document.getElementById(id);
+  /* The captions start again if there are more images */
+  const repeatTo = (texts, count) => Array.from({ length: count }, (_, i) => texts[i % texts.length]);
+
+  function readCaptions(count) {
+    switch (fields.captions.value) {
+      case "short": return repeatTo(captionsShort, count);
+      case "long": return repeatTo(captionsLong, count);
+      case "custom": return lines(fields.custom.value);
+      default: return null;
+    }
   }
 
-  function splitLines(text) {
-    return String(text || "").split(/\r?\n/).map(function(line) {
-      return line.trim();
-    }).filter(Boolean);
+  function readOptions(captions) {
+    const options = {};
+    for (const name of ["layout", "caption-valign", "caption-halign", "fit", "position"]) options[name] = fields[name].value;
+    for (const name of ["h", "w", "gap", "border-radius"]) options[name] = `${fields[name].value}px`;
+    for (const name of ["link", "caption-lightbox", "shuffle"]) options[name] = fields[name].checked;
+    if (!captions) options["caption-valign"] = "none";
+    if (options.layout === "carousel") options.carousel = { slidesToShow: 2 };
+    if (fields.loop.checked) options.lightbox = { loop: true };
+    return options;
   }
 
-  function selectedCaptions(mode) {
-    if (mode === "None") return [];
-    if (mode === "Short") return captionsShort.slice();
-    if (mode === "Long") return captionsLong.slice();
-    return splitLines(byId("pixture-custom-captions").value);
+  function writeCode(options, paths, captions) {
+    const open = "{{" + "<", close = ">" + "}}";
+    const yaml = ["---", "pixture:", "  gallery-1:"], inline = [];
+    // An apostrophe would end the shortcode argument
+    const json = (value) => JSON.stringify(value).replaceAll("'", "\\u0027");
+    for (const [name, value] of Object.entries(options)) {
+      if (value === defaults[name]) continue;
+      if (typeof value === "object") {
+        yaml.push(`    ${name}:`, ...Object.entries(value).map(([key, item]) => `      ${key}: ${item}`));
+        inline.push(`${name}='${json(value)}'`);
+      } else {
+        yaml.push(`    ${name}: ${value}`);
+        inline.push(`${name}="${value}"`);
+      }
+    }
+    yaml.push("    paths:");
+    paths.forEach((path, i) => {
+      yaml.push(`      - path: ${JSON.stringify(path)}`);
+      if (captions) yaml.push(`        caption: ${JSON.stringify(captions[i])}`);
+    });
+    inline.push(`path='${json(paths)}'`);
+    if (captions) inline.push(`caption='${json(captions)}'`);
+    yaml.push("---", "", `${open} pixture gallery-1 ${close}`);
+    document.getElementById("pg-yaml").textContent = yaml.join("\n");
+    document.getElementById("pg-inline").textContent = `${open} pixture\n  ${inline.join("\n  ")}\n${close}`;
   }
 
-  function setRangeText(id) {
-    byId(id + "-value").textContent = byId(id).value + "px";
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const timing = () => ({ duration: reducedMotion.matches ? 0 : 300, easing: "ease-out" });
+  const fadeIn = (element) => element.animate({ opacity: [0, 1] }, timing());
+
+  /* Keep an element of the previous gallery at its place until it is faded out */
+  function fadeOut(element, box, zIndex) {
+    const origin = preview.getBoundingClientRect();
+    element.getAnimations().forEach((animation) => animation.cancel());
+    element.classList.add("pg-leaving");
+    Object.assign(element.style, {
+      left: `${box.left - origin.left}px`,
+      top: `${box.top - origin.top}px`,
+      width: `${box.width}px`,
+      height: `${box.height}px`,
+      zIndex
+    });
+    preview.append(element);
+    element.animate({ opacity: [1, 0] }, { ...timing(), fill: "forwards" }).onfinish = () => element.remove();
   }
 
-  function showMessage(message) {
-    byId("pixture-message").innerHTML = message ? '<div class="pixture-error">' + message + '</div>' : "";
-  }
-
-  function renderGallery() {
-    var paths = splitLines(byId("pixture-paths").value);
-    var captionMode = byId("pixture-caption-mode").value;
-    var captions = selectedCaptions(captionMode);
-    var layout = byId("pixture-layout").value;
-    var gallery = byId("pixture-playground-gallery");
-    var captionProblem = captionMode !== "None" && captions.length !== paths.length;
-
-    byId("pixture-custom-captions-field").hidden = captionMode !== "Custom";
-    byId("pixture-caption-valign").disabled = captionMode === "None";
-
-    var config = {
-      path: paths,
-      caption: captionMode === "None" ? [] : captions,
-      caption_valign: captionMode === "None" ? "none" : byId("pixture-caption-valign").value,
-      caption_halign: byId("pixture-caption-halign").value,
-      link: [byId("pixture-use-lightbox").checked],
-      caption_lightbox: [byId("pixture-use-lightbox-caption").checked],
-      h: byId("pixture-height").value + "px",
-      w: byId("pixture-width").value + "px",
-      gap: byId("pixture-gap").value + "px",
-      border_radius: byId("pixture-border-radius").value + "px",
-      layout: layout,
-      shuffle: byId("pixture-shuffle").checked,
-      fit: "cover",
-      position: "center",
-      carousel: {
-        slidesToShow: 2,
-        slidesToScroll: 1,
-        draggable: true,
-        scrollLock: true
-      },
-      lightbox: {selector: ".glightbox", loop: byId("pixture-lightbox-loop").checked, touchNavigation: true}
+  /* Open or close a part of the form. It is inert as soon as it starts to close */
+  function toggleField(id, show) {
+    const field = document.getElementById(id);
+    if (field.inert === !show) return;
+    field.inert = !show;
+    const from = field.getBoundingClientRect().height;
+    field.getAnimations().forEach((animation) => animation.cancel());
+    field.hidden = false;
+    const to = show ? field.offsetHeight : 0;
+    field.animate({
+      height: [`${from}px`, `${to}px`],
+      opacity: show ? [0, 1] : [1, 0],
+      overflow: ["clip", "clip"]
+    }, { ...timing(), fill: show ? "none" : "forwards" }).onfinish = (event) => {
+      field.hidden = !show;
+      event.target.cancel();
     };
-
-    byId("pixture-status").textContent = paths.length + " image" + (paths.length === 1 ? "" : "s") + " loaded with the " + layout + " layout.";
-    byId("pixture-config").textContent = JSON.stringify(config, null, 2);
-    gallery.innerHTML = "";
-
-    if (!paths.length) {
-      showMessage("Add at least one image path.");
-      return;
-    }
-
-    if (captionProblem) {
-      showMessage("Caption count (" + captions.length + ") must match image count (" + paths.length + ").");
-      return;
-    }
-
-    if (typeof window.pixgallery_base !== "function" && typeof pixgallery_base !== "function") {
-      showMessage("pixgallery.js is not loaded.");
-      return;
-    }
-
-    showMessage("");
-    (window.pixgallery_base || pixgallery_base)(gallery, JSON.parse(JSON.stringify(config)));
   }
 
-  function initPlayground() {
-    byId("pixture-paths").value = pathsDefault;
-    byId("pixture-custom-captions").value = captionsShort.join("\n");
+  /* Position and look of each image of a gallery. The same address can be used more than once */
+  function snapshot(gallery) {
+    const bounds = gallery.getBoundingClientRect();
+    const counts = {};
+    return new Map(Array.from(gallery.querySelectorAll("a > img"), (image) => {
+      const src = image.getAttribute("src");
+      counts[src] = (counts[src] || 0) + 1;
+      const child = image.closest("a").parentElement;
+      const caption = child.querySelector("div[class*='caption']");
+      const box = child.getBoundingClientRect();
+      const style = getComputedStyle(image);
+      return [`${counts[src]} ${src}`, {
+        image, child, caption, box,
+        captionBox: caption && caption.getBoundingClientRect(),
+        captionLook: caption ? caption.className + caption.style.textAlign + caption.textContent : "",
+        fit: style.objectFit,
+        position: style.objectPosition,
+        /* Images outside of the gallery are hidden by the scroll and carousel layouts */
+        visible: box.width > 0 && box.right > bounds.left && box.left < bounds.right
+      }];
+    }));
+  }
 
-    ["pixture-height", "pixture-width", "pixture-gap", "pixture-border-radius"].forEach(function(id) {
-      setRangeText(id);
-      byId(id).addEventListener("input", function() {
-        setRangeText(id);
-        renderGallery();
+  /* The gallery or the error message that is shown */
+  let current = null;
+
+  /* Show new content without an empty page in between. 'draw' is run once the element is on the page */
+  function replaceContent(element, draw) {
+    const previous = current;
+    const height = preview.getBoundingClientRect().height;
+    preview.append(element);
+    current = element;
+    if (draw) draw(previous);
+    preview.getAnimations().forEach((animation) => animation.cancel());
+    if (!previous) return;
+    /* The animation starts before the previous content is removed, so that the page does not jump */
+    preview.animate({ height: [`${height}px`, `${element.offsetHeight}px`] }, timing());
+    previous.remove();
+  }
+
+  /* Draw the gallery. The images are kept and move to their new place */
+  let layout = null;
+  function drawGallery(gallery, config) {
+    const layoutChanged = config.layout !== layout;
+    layout = config.layout;
+    let before = null;
+    const findTrack = (element) => element.querySelector(".quarto-pixture-scroll, .glider");
+
+    replaceContent(gallery, (previous) => {
+      if (previous) before = snapshot(previous);
+      const oldTrack = previous && findTrack(previous);
+      const scrolled = oldTrack ? oldTrack.scrollLeft / oldTrack.scrollWidth : 0;
+      pixgallery_init(gallery.id, config);
+
+      /* Glider goes to the first image in the next frame, so the place is also set after that */
+      const track = findTrack(gallery);
+      if (track && oldTrack && !layoutChanged) {
+        const restore = () => { track.scrollLeft = scrolled * track.scrollWidth; };
+        restore();
+        requestAnimationFrame(restore);
+      }
+
+      /* Loaded images are used again, since new ones are empty until they are decoded */
+      if (!before) return;
+      snapshot(gallery).forEach(({ image }, key) => {
+        const old = before.get(key);
+        if (!old) return;
+        const copy = old.image.cloneNode();
+        copy.decoding = "sync";
+        old.image.replaceWith(copy);
+        for (const name of ["class", "style", "alt"]) old.image.setAttribute(name, image.getAttribute(name));
+        image.replaceWith(old.image);
       });
     });
+    if (!before) return;
+    /* There was an error message */
+    if (!before.size) return fadeIn(gallery);
 
-    document.querySelectorAll(".pixture-controls input, .pixture-controls select, .pixture-controls textarea").forEach(function(control) {
-      control.addEventListener("input", renderGallery);
-      control.addEventListener("change", renderGallery);
+    /* All positions are read before the first animation starts */
+    const after = snapshot(gallery);
+    before.forEach((old, key) => {
+      const item = after.get(key);
+      if (old.visible && (!item || (layoutChanged && !item.visible))) fadeOut(old.child, old.box, -1);
     });
 
-    renderGallery();
+    after.forEach((item, key) => {
+      const old = before.get(key);
+      if (!item.visible && !(old && old.visible && !layoutChanged)) return;
+      if (!old || !old.visible) return fadeIn(item.child);
+
+      const from = old.box, to = item.box;
+      if (!to.width || !to.height) return;
+      item.child.animate({
+        transformOrigin: ["0 0", "0 0"],
+        transform: [
+          `translate(${from.left - to.left}px, ${from.top - to.top}px) scale(${from.width / to.width}, ${from.height / to.height})`,
+          "none"
+        ]
+      }, timing());
+
+      /* The masonry layout does not crop the images, so they look the same */
+      if (item.fit !== old.fit && layout !== "masonry") {
+        fadeIn(item.image);
+        fadeOut(old.child, from, 1);
+      } else if (item.position !== old.position) {
+        item.image.animate({ objectPosition: [old.position, item.position] }, timing());
+      }
+      if (item.captionLook !== old.captionLook) {
+        if (item.caption) fadeIn(item.caption);
+        if (old.caption) fadeOut(old.caption, old.captionBox, 1);
+      }
+    });
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initPlayground);
-  } else {
-    initPlayground();
+  /* Order of the images. It only changes with the shuffle option and the number of images */
+  let order = [];
+  let shuffled = false;
+  function updateOrder(count, shuffle) {
+    if (order.length === count && shuffled === shuffle) return;
+    shuffled = shuffle;
+    order = Array.from({ length: count }, (_, i) => i);
+    if (!shuffle) return;
+    for (let i = count - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
   }
-})();
+
+  function showError(message) {
+    if (!current || current.textContent !== message) {
+      const error = document.createElement("div");
+      error.className = "quarto-pixture-error";
+      error.textContent = message;
+      replaceContent(error);
+      fadeIn(error);
+    }
+    document.getElementById("pg-yaml").textContent = "";
+    document.getElementById("pg-inline").textContent = "";
+  }
+
+  function update() {
+    for (const output of form.querySelectorAll("output")) {
+      output.value = `${document.getElementById(output.htmlFor.value).value}px`;
+    }
+    toggleField("pg-custom-field", fields.captions.value === "custom");
+    const paths = lines(fields.paths.value);
+    const captions = readCaptions(paths.length);
+    toggleField("pg-caption-fields", Boolean(captions));
+
+    if (!paths.length) return showError("Add at least one image path.");
+    if (captions && captions.length !== paths.length) {
+      return showError(`The number of captions (${captions.length}) must match the number of images (${paths.length}).`);
+    }
+
+    const options = readOptions(captions);
+    writeCode(options, paths, captions);
+    updateOrder(paths.length, options.shuffle);
+
+    /* The previous gallery is still on the page, so the new one has another id */
+    const gallery = document.createElement("div");
+    gallery.id = current && current.id === "pg-gallery-1" ? "pg-gallery-2" : "pg-gallery-1";
+    gallery.className = "quarto-pixture";
+    const sources = document.createElement("div");
+    sources.className = "quarto-pixture-sources";
+    sources.hidden = true;
+    for (const i of order) {
+      const image = document.createElement("img");
+      image.setAttribute("src", paths[i]);
+      sources.append(image);
+    }
+    gallery.append(sources);
+
+    const texts = order.map((i) => captions ? captions[i] : "");
+    drawGallery(gallery, {
+      caption: texts,
+      link: paths.map(() => options.link),
+      caption_lightbox: texts.map((text) => options["caption-lightbox"] ? text : ""),
+      caption_valign: options["caption-valign"],
+      caption_halign: options["caption-halign"],
+      layout: options.layout,
+      h: options.h,
+      w: options.w,
+      gap: options.gap,
+      border_radius: options["border-radius"],
+      shuffle: false,
+      fit: options.fit,
+      position: options.position,
+      carousel: { draggable: true, scrollLock: true, ...options.carousel },
+      lightbox: { ...options.lightbox }
+    });
+  }
+
+  fields.paths.value = ids
+    .map((id) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=900`)
+    .join("\n");
+  fields.custom.value = captionsShort.join("\n");
+  form.addEventListener("submit", (event) => event.preventDefault());
+  form.addEventListener("input", update);
+  update();
+});
 </script>
+```

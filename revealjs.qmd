@@ -1,0 +1,84 @@
+---
+title: Presentation
+format:
+  revealjs:
+    css: styles.css
+pixture:
+  base: &base
+    paths:
+      - path: images/pexels-photo-572897.jpg
+        caption: Night sky
+      - path: images/pexels-photo-7604425.jpg
+        caption: Forest
+      - path: images/pexels-photo-4666748.jpg
+        caption: Shark
+      - path: images/pexels-photo-4932184.jpg
+        caption: Palms
+      - path: images/pexels-photo-4210900.jpg
+        caption: Flowers
+      - path: images/pexels-photo-3126574.jpg
+        caption: Field
+  grid:
+    <<: *base
+    h: 180px
+    w: 280px
+    gap: 10px
+    border-radius: 8px
+    caption-valign: below
+  masonry:
+    <<: *base
+    layout: masonry
+    w: 240px
+    gap: 10px
+  hexagon:
+    <<: *base
+    layout: hexagon
+    h: 200px
+    gap: 10px
+  carousel:
+    <<: *base
+    layout: carousel
+    h: 420px
+    caption-valign: bottom
+    carousel:
+      slidesToShow: 1
+---
+
+## Usage
+
+Set sizes that fit the slide.
+
+```yaml
+pixture:
+  grid:
+    h: 180px
+    w: 280px
+    caption-valign: below
+    paths:
+      - path: images/pexels-photo-572897.jpg
+        caption: Night sky
+```
+
+```markdown
+{{{< pixture grid >}}}
+```
+
+## Grid
+
+{{< pixture grid >}}
+
+## Masonry
+
+{{< pixture masonry >}}
+
+## Hexagon
+
+{{< pixture hexagon >}}
+
+## Carousel
+
+{{< pixture carousel >}}
+
+## Dark background {background-color="#16161d"}
+
+{{< pixture grid >}}

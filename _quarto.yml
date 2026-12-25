@@ -3,48 +3,46 @@ project:
   output-dir: docs
 
 website:
-  title: pixture
+  title: quarto-pixture
   site-url: "https://royfrancis.github.io/quarto-pixture/"
-  description: A Quarto extension to generate HTML image galleries.
+  description: "A Quarto extension to add image galleries to HTML, RevealJS, Typst and Word documents"
   navbar:
-    left:
+    right:
       - href: index.qmd
         text: Home
         aria-label: Home
       - href: usage.qmd
         text: Usage
         aria-label: Usage
+      - href: revealjs.qmd
+        text: Presentation
+        aria-label: Presentation
+      - href: playground.qmd
+        text: Playground
+        aria-label: Playground
       - text: Test
         aria-label: Test
         menu:
           - href: test-inline.qmd
-            text: Test Inline
-            aria-label: Test Inline
+            text: "Test Inline"
+            aria-label: "Test Inline"
           - href: test-yaml.qmd
-            text: Test YAML
-            aria-label: Test YAML
-      - href: playground.qmd
-        text: Playground
-        aria-label: Playground
+            text: "Test YAML"
+            aria-label: "Test YAML"
+          - href: test-revealjs.qmd
+            text: "Test RevealJS"
+            aria-label: "Test RevealJS"
       - href: changelog.md
         text: Versions
         aria-label: Versions
-    right:
       - icon: github
         aria-label: GitHub
         href: https://github.com/royfrancis/quarto-pixture
   page-footer:
     border: false
-    left: "{{< meta current_year >}} Roy Francis • [MIT License](https://choosealicense.com/licenses/mit/)"
-    right: "Published with [Quarto](https://quarto.org/) v{{< meta quarto_version >}}"
+    left: "{{< current_year >}} Roy Francis • [MIT License](https://choosealicense.com/licenses/mit/)"
+    right: "Published with [Quarto](https://quarto.org/) {{< version >}}"
 
 format:
   html:
-    theme: pulse
     css: styles.css
-    toc: true
-    code-overflow: wrap
-    title-block-banner: true
-
-filters:
-  - custom.lua

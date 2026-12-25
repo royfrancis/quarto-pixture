@@ -1,8 +1,6 @@
 ---
 title: "Usage"
 subtitle: "How to use pixture in your Quarto documents"
-date: last-modified
-date-format: "DD-MMM-YYYY"
 format:
   html:
     toc: true
@@ -28,6 +26,8 @@ pixture:
         caption: "Palms"
   vector-captions:
     layout: "grid"
+    h: "160px"
+    w: "200px"
     caption-valign: "below"
     caption-halign: "left"
     path:
@@ -180,6 +180,21 @@ pixture:
     layout: "grid"
     h: "150px"
     w: "120px"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+  fit-contain:
+    fit: "contain"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+  position-top:
+    h: "100px"
+    position: "top"
     paths:
       - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
       - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
@@ -409,7 +424,7 @@ pixture:
         caption: "Flowers"
 ---
 
-This is a usage guide for the `pixture` Quarto shortcode extension. It creates HTML image galleries optionally with captions and lightbox. Define one or more galleries under the document-level `pixture` metadata key, then insert a gallery with a shortcode.
+Define one or more galleries under `pixture` in the document YAML, then place them with the shortcode. Galleries can also be defined [inline](#inline-arguments).
 
 ```yaml
 pixture:
@@ -426,7 +441,7 @@ pixture:
 {{{< pixture gallery-name >}}}
 ```
 
-The shortcode renders only for HTML output with JavaScript support.
+All options work in HTML and RevealJS documents. [Typst](#typst) documents have most of the layouts. Word documents get one image after the other, each with its caption, and the other options are ignored.
 
 ## Default gallery
 
@@ -446,7 +461,7 @@ pixture:
 
 ## Image input forms
 
-`paths` can be a list of records. Each record may use `path` or `src` and may include per-image options.
+`paths` can be a list of images with their own options: `path` (or `src`), `caption`, `link` and `caption-lightbox`.
 
 ```yaml
 pixture:
@@ -464,7 +479,7 @@ pixture:
 
 {{< pixture record-paths >}}
 
-`path` and `caption` can also be lists of strings.
+`path` and `caption` can also be lists of strings. If an image has its own `caption`, it is used instead of the one in the list.
 
 ```yaml
 pixture:
@@ -634,7 +649,7 @@ pixture:
 
 {{< pixture custom-links >}}
 
-You can also set `link` inside individual image records. Per-image values can be `true` or a URL. Use gallery-level `link: false` when every item should be disabled.
+`link` can also be set for single images, as `true`, `false` or a URL. Images without `link` use the `link` of the gallery, or open in the lightbox. In a website, links can also be pages of the project, such as `usage.qmd`.
 
 ```yaml
 pixture:
@@ -694,7 +709,7 @@ pixture:
 
 {{< pixture custom-lightbox-caption >}}
 
-Per-image `caption-lightbox` values are also accepted.
+`caption-lightbox` can also be set for single images. The others use their `caption`.
 
 ```yaml
 pixture:
@@ -715,7 +730,7 @@ pixture:
 
 ## Lightbox options
 
-The `lightbox` object is forwarded to GLightbox. The extension adds `selector: ".glightbox"` by default when no selector is provided. You can pass options to the lightbox using the `lightbox` parameter. The available options for glightbox can be found at [here](https://github.com/biati-digital/glightbox?tab=readme-ov-file#lightbox-options).
+The options in `lightbox` are passed on to GLightbox. See the [list of options](https://github.com/biati-digital/glightbox?tab=readme-ov-file#lightbox-options). The lightbox shows the images of one gallery at a time.
 
 ```yaml
 pixture:
@@ -738,7 +753,7 @@ pixture:
 
 ## Dimension
 
-Use `h` and `w` with valid CSS lengths. Their effect depends on the selected layout. See section **compatibility** below for more details.
+Use `h` and `w` with valid CSS lengths. Numbers without a unit are pixels. Percentages of both are relative to the width of the gallery. `h: auto` shows the natural height of the images, except in `elastic`, `rhombus`, `hexagon` and Typst documents, which use the default size. `w: auto` is the natural width of the images in `scroll`, and the default size in the other layouts. Negative sizes, several values in `h` or `w`, and a space before the unit show an error message. Their effect depends on the selected layout. See section **compatibility** below for more details.
 
 ```yaml
 pixture:
@@ -770,9 +785,44 @@ pixture:
 
 {{< pixture dimensions-width >}}
 
+## Fit and position
+
+By default, images fill their frame and are cropped. `fit` controls this using the CSS property [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit). With `contain`, the whole image is visible.
+
+```yaml
+pixture:
+  fit-contain:
+    fit: "contain"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+```
+
+{{< pixture fit-contain >}}
+
+`position` controls the part of the image that is visible using the CSS property [`object-position`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-position).
+
+```yaml
+pixture:
+  position-top:
+    h: "100px"
+    position: "top"
+    paths:
+      - "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/7604425/pexels-photo-7604425.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=900"
+      - "https://images.pexels.com/photos/4932184/pexels-photo-4932184.jpeg?auto=compress&cs=tinysrgb&w=900"
+```
+
+{{< pixture position-top >}}
+
+Both work in all layouts except `masonry`, where images keep their proportions. They are ignored in Typst documents.
+
 ## Gap and border radius
 
-`gap` controls spacing between thumbnails. `border-radius` controls thumbnail corner radius.
+`gap` controls spacing between thumbnails. Percentages are relative to the width of the gallery. Two values, such as `10px 20px`, set the space between rows and between columns. The `rhombus` and `hexagon` layouts use the first value, and `carousel` the second. In web pages, these three layouts also have half of the space at their outer edges. Use a single value in Typst documents. `border-radius` controls thumbnail corner radius. Captions on the images are cut off at the corners, so use `caption-halign: center` with a large radius, such as `50%`.
 
 ```yaml
 pixture:
@@ -790,7 +840,7 @@ pixture:
 
 ## Container size and element id
 
-Use `width` and `height` to size the gallery container, and `element-id` when you need a stable HTML id for styling or scripting.
+Use `width` and `height` to size the gallery container, and `element-id` when you need a stable HTML id for styling or scripting. If an id is used more than once in a document, a number is added to the later ones, such as `my-id-2`.
 
 ```yaml
 pixture:
@@ -839,7 +889,7 @@ The default layout is `grid`. All supported layouts are demonstrated below.
 
 ### Grid
 
-A responsive grid gallery. Width (`w`) is approximate as it fills the parent container; `h` can be set exactly.
+A responsive grid gallery. Width (`w`) is approximate as it fills the parent container; `h` can be set exactly. With captions over the images, `h` is the minimum height.
 
 ```yaml
 pixture:
@@ -888,7 +938,7 @@ pixture:
 
 ### Mosaic
 
-A grid with mixed-size cells.
+A grid with mixed-size cells. `h` is the height of one row, and `w` is approximate as in `grid`. With captions on or below the images, `h` is the minimum height, so that long captions fit.
 
 ```yaml
 pixture:
@@ -1004,7 +1054,7 @@ pixture:
 
 ### Elastic
 
-A single row where images expand on hover. `h`, `gap`, `border-radius`, `link`, `caption-lightbox`, and `shuffle` apply. Thumbnail captions are not displayed.
+A single row where images expand on hover. `h`, `gap`, `border-radius`, `fit`, `position`, `link`, `caption-lightbox`, `lightbox`, and `shuffle` apply. Thumbnail captions are not displayed.
 
 ```yaml
 pixture:
@@ -1033,7 +1083,7 @@ pixture:
 
 ### Rhombus
 
-A diamond-shaped layout. `h` controls tile size. `w` and `caption-valign: below` are inactive.
+A diamond-shaped layout. `h` controls tile size. `w` is inactive, and `caption-valign: below` is the same as `bottom`.
 
 ```yaml
 pixture:
@@ -1063,7 +1113,7 @@ pixture:
 
 ### Hexagon
 
-A hexagon-shaped layout. `h` controls tile size. `w` and `caption-valign: below` are inactive.
+A hexagon-shaped layout. `h` controls tile size. `w` is inactive, and `caption-valign: below` is the same as `bottom`.
 
 ```yaml
 pixture:
@@ -1126,34 +1176,85 @@ pixture:
 
 {{< pixture layout-carousel >}}
 
+`slidesToShow` must be `auto` or at least 1, and `slidesToScroll` must be `auto` or larger than 0. Options that turn something on or off, such as `draggable`, must be `true` or `false`, and times, such as `duration`, must be numbers. Other values show an error message, also inside `responsive`. With `slidesToShow: auto`, `itemWidth` is needed, which is the smallest width of an image in pixels. `responsive` is a list, where each item has `breakpoint` and `settings`. The options `dots`, `arrows`, `skipTrack` and `easing` are set by the extension and cannot be changed.
+
 ### Compatibility
 
-::: {.column-page}
+| Format | Layouts |
+|---|---|
+| HTML, RevealJS | All |
+| Typst | `grid`, `fixed`, `mosaic`, `masonry`, `justified`, `rhombus` and `hexagon` |
+| Word | None. One image after the other, each with its caption |
+
+: {.responsive}
+
+#### HTML and RevealJS
 
 | Argument | Grid | Fixed | Mosaic | Masonry | Justified | Elastic | Scroll | Rhombus | Hexagon | Carousel |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `caption` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ lightbox captions only | ✅ | ✅ | ✅ | ✅ |
-| `caption-valign: top/center/bottom` | ✅ | ✅, watch long captions | ✅ | ✅ | ✅, may clip long captions | ❌ | ✅, watch long captions | ✅, may clip long captions | ✅, may clip long captions | ✅, may clip long captions |
-| `caption-valign: below` | ✅ | ✅ | ✅, may stretch cells | ✅ | ✅, may stretch images | ❌ | ✅ | ❌ | ❌ | ❌ |
+| `caption` | ✅ | ✅ | ✅ | ✅ | ✅ | lightbox only | ✅ | ✅ | ✅ | ✅ |
+| `caption-valign: top/center/bottom` | ✅ | ✅, long captions go past the image | ✅ | ✅ | ✅, may clip long captions | ❌ | ✅, may clip long captions | ✅, `top` and `bottom` may be cut off | ✅, `top` and `bottom` may be cut off | ✅, long captions go past the image |
+| `caption-valign: below` | ✅ | ✅ | ✅ | ✅ | ✅, long captions make images wider | ❌ | ✅ | ❌, same as `bottom` | ❌, same as `bottom` | ❌, no caption |
 | `caption-halign` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
 | `link` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `caption-lightbox` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `h` | ✅, except overlay captions use fixed row behavior | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ tile size | ✅ tile size | ✅ |
-| `w` | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| `fit` | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| `position` | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| `caption-lightbox`, `lightbox` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `h` | ✅, minimum height with `caption-valign: top/center/bottom` | ✅ | ✅, minimum height with captions on or below the images | ❌ | ✅ | ✅ | ✅ | ✅ tile size | ✅ tile size | ✅ |
+| `w` | ✅, minimum width | ✅ | ✅, minimum width | ✅, minimum width | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| `fit`, `position` | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `carousel` | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | `gap` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `border-radius` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `border-radius` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅, corners of the whole carousel |
 | `shuffle` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `width` / `height` | container | container | container | container | container | container | container | container | container | container |
+| `width` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `height` | space only | space only | space only | space only | space only | space only | space only | ❌ | ❌ | space only |
 | `element-id` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-:::
+: {.responsive}
+
+- With `caption-valign: none`, captions are only shown in the lightbox and used as alternative text.
+- In `rhombus` and `hexagon` galleries, captions fit best with `caption-valign: center`. The images are not wider than the gallery, and are placed below each other if there is only space for one column.
+- `height` sets the space for the gallery on the page. The images keep their size, so they go past the gallery if it is too small.
+
+#### Typst
+
+The layouts `elastic`, `scroll` and `carousel` are interactive, so they are shown as one image after the other, each with its caption and without a figure number. All other options are ignored for them.
+
+| Argument | Grid | Fixed | Mosaic | Masonry | Justified | Rhombus | Hexagon |
+|---|---|---|---|---|---|---|---|
+| `caption` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `caption-valign: none` | alternative text only | alternative text only | alternative text only | alternative text only | alternative text only | alternative text only | alternative text only |
+| `caption-valign: top/center/bottom` | ✅ | ✅ | ✅ | ✅ | ✅, may clip long captions | ✅, may clip long captions | ✅, may clip long captions |
+| `caption-valign: below` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌, same as `bottom` | ❌, same as `bottom` |
+| `caption-halign` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `link` | URLs only | URLs only | URLs only | URLs only | URLs only | URLs only | URLs only |
+| `caption-lightbox`, `lightbox` | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| `h` | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ tile size | ✅ tile size |
+| `w` | ✅, minimum width | ✅ | ✅, minimum width | ✅, minimum width | ❌ | ❌ | ❌ |
+| `gap` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `border-radius` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `shuffle` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `width` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `height`, `element-id` | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| `fit`, `position`, `carousel` | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+: {.responsive}
+
+- `shuffle` gives a new order each time the document is rendered.
+- In `grid`, `fixed`, `mosaic` and `masonry` galleries, images are made higher to fit long captions over them.
+- Images are not larger than the page, and galleries are not wider than the text.
+- Sizes can be in `px`, `pt`, `pc`, `in`, `cm`, `mm`, `q`, `rem`, `em`, `%`, `vw` and `vh`. For other sizes, such as `calc()`, the default is used.
+- One pixel is 0.75 points. `%` and `vw` are shares of the width of the text, and `vh` is a share of the height of the page without margins.
+- Text is narrower on paper than on a screen, so there are fewer images next to each other. Set a smaller `w` or `h` to fit more.
+- Long galleries continue on the next page. Pages don't break inside an image.
+- If a `hexagon` gallery with `border-radius` is inside many other blocks, Typst can stop with "maximum show rule depth exceeded". Remove `border-radius` or move the gallery out.
+
+## Captions and paths in YAML
+
+Quarto reads text in YAML as Markdown. Straight quotes in captions become curly quotes, `--` becomes a dash, and formatting such as bold is removed. Paths, links, sizes and `element-id` are used as written. Inline captions are shown as written. Options without a value, such as `link:`, use the default.
 
 ## Inline arguments
 
-Galleries can also be defined and used completely inline without any YAML definitions. Gallery settings are passed inline as shortcode kwargs. Use JSON strings for array and object values.
+Galleries can also be defined in the shortcode, without YAML. Write lists and groups of options as JSON, where `null` is an empty value. A shortcode can use a gallery from the YAML or inline arguments, not both.
 
 ```markdown
 {{{< 
@@ -1183,7 +1284,6 @@ Galleries can also be defined and used completely inline without any YAML defini
 {{{< 
   pixture 
   layout="masonry" 
-  h="180px" 
   w="180px" 
   gap="8px" 
   border-radius="12px" 
@@ -1202,7 +1302,6 @@ Galleries can also be defined and used completely inline without any YAML defini
 {{< 
   pixture 
   layout="masonry" 
-  h="180px" 
   w="180px" 
   gap="8px" 
   border-radius="12px" 
