@@ -36,7 +36,7 @@ A new option typically touches three places: `normalize_gallery` in `pixture.lua
 - `test-inline.qmd`, `test-yaml.qmd`, `test-revealjs.qmd` are the manual test/coverage pages for the two input styles and RevealJS, across output formats.
 - `playground.qmd` is an interactive gallery-config sandbox for the docs site.
 - `revealjs.qmd` is a presentation with a few example galleries.
-- `styles.css` sets the gradient and the leaf colors of the documentation website and of the presentations. It overrides the kelp theme.
+- `styles.css` sets the gradient of the documentation website and of the presentations. It overrides the colors and the leaves of the kelp theme.
 - `_extensions/kelp/` is the theme of the documentation website. It is not in git, because the GitHub action adds it.
 
 ## Rules
