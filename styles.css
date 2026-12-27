@@ -72,3 +72,8 @@ header .quarto-title-banner {
 .quarto-title-banner :is(.title, .subtitle) {
   text-shadow: 0 0 3px hsl(221deg 79% 9% / 0.7), 0 0 8px hsl(221deg 79% 9% / 0.35);
 }
+
+/* Set logo height */
+.navbar-logo {
+  height: 1.2em;
+}

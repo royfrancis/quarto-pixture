@@ -4,9 +4,12 @@ project:
 
 website:
   title: quarto-pixture
+  favicon: assets/favicon.svg
   site-url: "https://royfrancis.github.io/quarto-pixture/"
   description: "A Quarto extension to add image galleries to HTML, RevealJS, Typst and Word documents"
   navbar:
+    logo: "assets/favicon.svg"
+    logo-alt: "pixture"
     right:
       - href: index.qmd
         text: Home
